@@ -11,8 +11,8 @@ export const personalInfo = {
   phone: "08123166173",
   formattedPhone: "+62 812-3166-173",
   whatsappUrl: "https://wa.me/628123166173?text=Halo%20Dika,%20saya%20tertarik%20untuk%20berkolaborasi%20mengenai...",
-  githubUrl: "https://github.com/dikarazan",
-  githubUsername: "dikarazan",
+  githubUrl: "https://github.com/dikarazan2-bit",
+  githubUsername: "dikarazan2-bit",
   linkedinUrl: "https://linkedin.com/in/dikarazan",
   status: "Available for opportunities",
   experienceYears: "3+",
@@ -171,7 +171,7 @@ export const projects = [
       { label: "Stock Opname", value: "<0.1% Discrepancy" }
     ],
     highlights: ["Otomasi alur batch First-In First-Out", "Manajemen plafon piutang toko mitra", "Laporan laba bersih & biaya operasional"],
-    githubUrl: "https://github.com/dikarazan/aoka-distribution-erp",
+    githubUrl: "https://github.com/dikarazan2-bit/aoka-distribution-erp",
     demoUrl: "#contact"
   },
   {
@@ -186,7 +186,7 @@ export const projects = [
       { label: "Routes Built", value: "24/24 Routes" }
     ],
     highlights: ["Sistem reservasi kelas mingguan realtime", "Staff admin live capacity tracker", "Integrasi payment gateway Midtrans"],
-    githubUrl: "https://github.com/dikarazan/iron-vault-gym",
+    githubUrl: "https://github.com/dikarazan2-bit/iron-vault-gym",
     demoUrl: "#contact"
   },
   {
@@ -201,7 +201,7 @@ export const projects = [
       { label: "Audit Precision", value: "99.9%" }
     ],
     highlights: ["Pencatatan kas masuk & kas keluar otomatis", "Alur reservasi & penjadwalan layanan", "Laporan keuangan komparatif bulanan"],
-    githubUrl: "https://github.com/dikarazan/zenitha-pos-system",
+    githubUrl: "https://github.com/dikarazan2-bit/zenitha-pos-system",
     demoUrl: "#contact"
   },
   {
@@ -216,7 +216,7 @@ export const projects = [
       { label: "Design System", value: "Luminous Editorial" }
     ],
     highlights: ["Dynamic blur & ambient light canvas", "Interactive Tri-Axis Venn Diagram", "Seamless touch-optimized mobile flow"],
-    githubUrl: "https://github.com/dikarazan/portfolio",
+    githubUrl: "https://github.com/dikarazan2-bit/portfolio",
     demoUrl: "#hero"
   },
   {
@@ -231,7 +231,7 @@ export const projects = [
       { label: "Cycle Time", value: "-45%" }
     ],
     highlights: ["Verifikasi invoice otomatis", "Laporan AR Aging real-time", "Ekspor format akuntansi terstandar"],
-    githubUrl: "https://github.com/dikarazan/financial-ar-ledger",
+    githubUrl: "https://github.com/dikarazan2-bit/financial-ar-ledger",
     demoUrl: "#contact"
   },
   {
@@ -246,7 +246,7 @@ export const projects = [
       { label: "Students Guided", value: "200+" }
     ],
     highlights: ["Sistem auto-layout fleksibel", "Variabel dark/light mode", "Dokumentasi usability guidelines"],
-    githubUrl: "https://github.com/dikarazan/telkom-uiux-design-system",
+    githubUrl: "https://github.com/dikarazan2-bit/telkom-uiux-design-system",
     demoUrl: "#projects"
   }
 ];
