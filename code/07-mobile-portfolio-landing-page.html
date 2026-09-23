@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>ATELIER // 01 — Dr. Dika | Systems Architect &amp; Product Designer</title>
+<!-- Typography: Bricolage Grotesque, DM Sans, JetBrains Mono -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&amp;family=JetBrains+Mono:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration Verbatim from System -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-lowest": "#090e1c",
+            "on-error": "#690005",
+            "on-secondary": "#003640",
+            "surface-variant": "#2f3445",
+            "primary-container": "#8083ff",
+            "error": "#ffb4ab",
+            "outline-variant": "#464554",
+            "on-tertiary-fixed-variant": "#5516be",
+            "on-tertiary": "#3c0091",
+            "primary-fixed": "#e1e0ff",
+            "error-container": "#93000a",
+            "on-surface": "#dee1f7",
+            "inverse-surface": "#dee1f7",
+            "on-secondary-container": "#00424e",
+            "secondary-fixed-dim": "#4cd7f6",
+            "primary-fixed-dim": "#c0c1ff",
+            "surface-container-low": "#161b2b",
+            "inverse-on-surface": "#2b3040",
+            "tertiary-fixed-dim": "#d0bcff",
+            "secondary-container": "#03b5d3",
+            "on-primary": "#1000a9",
+            "surface-container-high": "#25293a",
+            "on-primary-container": "#0d0096",
+            "background": "#0e1322",
+            "tertiary": "#d0bcff",
+            "on-tertiary-container": "#340080",
+            "on-error-container": "#ffdad6",
+            "on-surface-variant": "#c7c4d7",
+            "inverse-primary": "#494bd6",
+            "on-background": "#dee1f7",
+            "on-secondary-fixed-variant": "#004e5c",
+            "on-tertiary-fixed": "#23005c",
+            "secondary": "#4cd7f6",
+            "surface-dim": "#0e1322",
+            "outline": "#908fa0",
+            "surface": "#0e1322",
+            "secondary-fixed": "#acedff",
+            "on-secondary-fixed": "#001f26",
+            "on-primary-fixed": "#07006c",
+            "surface-container": "#1a1f2f",
+            "surface-container-highest": "#2f3445",
+            "tertiary-fixed": "#e9ddff",
+            "tertiary-container": "#a078ff",
+            "surface-tint": "#c0c1ff",
+            "primary": "#c0c1ff",
+            "on-primary-fixed-variant": "#2f2ebe",
+            "surface-bright": "#343949"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.75rem",
+            "margin-mobile": "1.25rem",
+            "space-3xl": "4.5rem",
+            "gutter-mobile": "1rem",
+            "space-2xl": "3rem",
+            "space-md": "1rem",
+            "margin-tablet": "2rem",
+            "margin": "4rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Bricolage Grotesque"],
+            "headline-lg": ["Bricolage Grotesque"],
+            "body-sm": ["DM Sans"],
+            "display": ["Bricolage Grotesque"],
+            "display-mobile": ["Bricolage Grotesque"],
+            "headline-sm": ["Bricolage Grotesque"],
+            "headline-lg-mobile": ["Bricolage Grotesque"],
+            "title": ["DM Sans"],
+            "label-code": ["JetBrains Mono"],
+            "body-md": ["DM Sans"],
+            "body-lg": ["DM Sans"],
+            "label-caps": ["JetBrains Mono"],
+            "headline-md-mobile": ["Bricolage Grotesque"]
+          },
+          "fontSize": {
+            "headline-md": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.025em", "fontWeight": "700" }],
+            "headline-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "display": ["80px", { "lineHeight": "88px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "display-mobile": ["48px", { "lineHeight": "54px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "headline-sm": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "title": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-code": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "headline-md-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    /* Custom optical glass physics and subtle animations */
+    .glass-canvas {
+      background: radial-gradient(circle at 15% 15%, rgba(99, 102, 241, 0.15) 0%, transparent 45%),
+                  radial-gradient(circle at 85% 65%, rgba(6, 182, 212, 0.12) 0%, transparent 50%),
+                  radial-gradient(circle at 50% 90%, rgba(139, 92, 246, 0.12) 0%, transparent 45%),
+                  #090e1c;
+    }
+    .glass-card-subtle {
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    }
+    .glass-card-active {
+      background: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+    .aura-indigo {
+      box-shadow: 0 10px 30px rgba(99, 102, 241, 0.22);
+    }
+    .aura-cyan {
+      box-shadow: 0 10px 30px rgba(6, 182, 212, 0.22);
+    }
+    .aura-violet {
+      box-shadow: 0 10px 30px rgba(139, 92, 246, 0.22);
+    }
+    /* Hide scrollbar for category filter swipe */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface antialiased font-body-sm selection:bg-primary-container selection:text-on-primary-container min-h-screen relative overflow-x-hidden glass-canvas">
+<!-- ========================================================================= -->
+<!-- 1. COMPACT MOBILE HEADER (TopAppBar Shared Component Instance)            -->
+<!-- ========================================================================= -->
+<header class="fixed top-4 left-4 right-4 rounded-xl z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border border-outline-variant/30 shadow-2xl shadow-surface-container-lowest/80">
+<div class="flex justify-between items-center px-space-md py-space-xs max-w-lg mx-auto">
+<!-- Leading Monogram & Terminal Anchor -->
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="terminal">terminal</span>
+<span class="text-headline-sm font-headline-sm tracking-tight text-on-surface">ATELIER // 01</span>
+</div>
+<!-- Live Pulse Status Indicator -->
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low/90 border border-outline-variant/40">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+</span>
+<span class="font-label-code text-[11px] text-emerald-400 font-medium">OPEN</span>
+</div>
+<!-- Trailing Action: CV link -->
+<a class="flex items-center justify-center font-label-code text-label-code px-3 py-1.5 rounded-lg bg-surface-variant/40 border border-outline-variant/30 text-primary hover:text-secondary hover:border-secondary transition-all duration-200 active:scale-95" href="#contact">
+        CV
+      </a>
+</div>
+</header>
+<!-- MAIN SCROLL CONTAINER -->
+<main class="w-full max-w-md mx-auto px-margin-mobile pt-24 pb-32 space-y-space-3xl">
+<!-- ========================================================================= -->
+<!-- 2. SECTION 01: HERO SECTION                                               -->
+<!-- ========================================================================= -->
+<section class="relative pt-6 flex flex-col items-start gap-space-md" id="hero">
+<!-- Architectural Tag -->
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container/60 border border-outline-variant/30 backdrop-blur-md">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span class="font-label-code text-[11px] text-primary tracking-wider uppercase">SYSTEMS ARCHITECT &amp; PRODUCT DESIGNER</span>
+</div>
+<!-- Hero Headline (Mobile Variant) -->
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface text-balance font-extrabold tracking-tight">
+        Engineering systems, auditing data, crafting human experiences.
+      </h1>
+<!-- Bio Subtext -->
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Bridging IT infrastructure reliability, accounting quantitative precision, and ergonomic interface design into unified, high-integrity digital products.
+      </p>
+<!-- Metrics Ribbon (3 compact frosted glass pills) -->
+<div class="grid grid-cols-3 gap-2 w-full pt-2">
+<div class="glass-card-subtle rounded-xl p-3 text-center border-l-2 border-l-[#6366f1]">
+<span class="block font-headline-sm text-lg text-on-surface font-bold">99.99%</span>
+<span class="block font-label-code text-[10px] text-on-surface-variant mt-0.5">Uptime SLA</span>
+</div>
+<div class="glass-card-subtle rounded-xl p-3 text-center border-l-2 border-l-[#06b6d4]">
+<span class="block font-headline-sm text-lg text-secondary font-bold">$4.2M</span>
+<span class="block font-label-code text-[10px] text-on-surface-variant mt-0.5">Reconciled</span>
+</div>
+<div class="glass-card-subtle rounded-xl p-3 text-center border-l-2 border-l-[#8b5cf6]">
+<span class="block font-headline-sm text-lg text-tertiary font-bold">&lt;100ms</span>
+<span class="block font-label-code text-[10px] text-on-surface-variant mt-0.5">Interaction</span>
+</div>
+</div>
+<!-- Interactive Call to Action Row -->
+<div class="flex items-center gap-3 w-full pt-3">
+<a class="flex-1 flex items-center justify-center gap-2 h-12 rounded-lg bg-[#6366f1] text-white font-title text-sm tracking-wide aura-indigo hover:brightness-110 active:scale-98 transition-all" href="#work">
+<span>Explore Work</span>
+<span class="material-symbols-outlined text-base" data-icon="arrow_downward">arrow_downward</span>
+</a>
+<a class="flex-1 flex items-center justify-center h-12 rounded-lg glass-card-subtle text-on-surface font-title text-sm hover:border-outline transition-all active:scale-98" href="#contact">
+          Let's Talk
+        </a>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 3. SECTION 02: ABOUT ME — TRIPLE INTERSECTION                             -->
+<!-- ========================================================================= -->
+<section class="space-y-space-lg pt-4" id="about">
+<!-- Section Metadata Header -->
+<div class="space-y-1">
+<span class="font-label-code text-xs text-secondary tracking-widest uppercase">ABOUT // 02</span>
+<h2 class="font-headline-md-mobile text-headline-md-mobile text-on-surface font-bold">
+          Not just a designer. Not just tech support.
+        </h2>
+</div>
+<!-- Narrative -->
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Modern digital solutions break down at discipline handoffs. As a hybrid polymath across IT architecture, forensic accounting, and product UX, I eliminate silos before code is written.
+      </p>
+<!-- Tri-Axis Glass Diagram (Mobile Stacked Refractive Cards) -->
+<div class="relative glass-card-active rounded-2xl p-5 overflow-hidden">
+<!-- Subtle ambient internal highlight -->
+<div class="absolute -top-12 -right-12 w-32 h-32 rounded-full bg-secondary/15 blur-2xl pointer-events-none"></div>
+<div class="space-y-3 relative z-10">
+<!-- Node 1: IT & Systems -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low/80 border border-[#6366f1]/30">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-[#6366f1]/20 flex items-center justify-center text-[#c0c1ff]">
+<span class="material-symbols-outlined text-base" data-icon="dns">dns</span>
+</div>
+<div>
+<h4 class="font-title text-sm text-on-surface font-semibold">IT &amp; Infrastructure</h4>
+<p class="font-label-code text-[11px] text-on-surface-variant">Active Directory · Linux · Uptime</p>
+</div>
+</div>
+<span class="font-label-code text-xs text-[#c0c1ff]">SYS.01</span>
+</div>
+<!-- Convergence Link Pip -->
+<div class="flex justify-center -my-1">
+<div class="w-0.5 h-3 bg-outline-variant/50"></div>
+</div>
+<!-- Node 2: Finance & Data -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low/80 border border-[#06b6d4]/30">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-[#06b6d4]/20 flex items-center justify-center text-[#4cd7f6]">
+<span class="material-symbols-outlined text-base" data-icon="account_balance">account_balance</span>
+</div>
+<div>
+<h4 class="font-title text-sm text-on-surface font-semibold">Finance &amp; Accounting</h4>
+<p class="font-label-code text-[11px] text-on-surface-variant">General Ledger · Audit · Quantitative</p>
+</div>
+</div>
+<span class="font-label-code text-xs text-[#4cd7f6]">FIN.02</span>
+</div>
+<!-- Convergence Link Pip -->
+<div class="flex justify-center -my-1">
+<div class="w-0.5 h-3 bg-outline-variant/50"></div>
+</div>
+<!-- Node 3: Design & UX -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low/80 border border-[#8b5cf6]/30">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-[#8b5cf6]/20 flex items-center justify-center text-[#d0bcff]">
+<span class="material-symbols-outlined text-base" data-icon="palette">palette</span>
+</div>
+<div>
+<h4 class="font-title text-sm text-on-surface font-semibold">Design &amp; Interaction UX</h4>
+<p class="font-label-code text-[11px] text-on-surface-variant">Design Tokens · Ergonomics · Flow</p>
+</div>
+</div>
+<span class="font-label-code text-xs text-[#d0bcff]">DES.03</span>
+</div>
+</div>
+<!-- Center Convergence Badge -->
+<div class="mt-4 pt-3 border-t border-outline-variant/30 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-code text-xs text-on-surface font-semibold">Center Convergence</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary/15 text-secondary font-label-code text-[10px] uppercase font-bold tracking-wider">Where I Live</span>
+</div>
+</div>
+<!-- Mobile Timeline Card: My Journey -->
+<div class="glass-card-subtle rounded-2xl p-5 space-y-4">
+<div class="flex items-center justify-between border-b border-outline-variant/20 pb-2">
+<span class="font-title text-sm font-semibold text-on-surface">Career Path Trajectory</span>
+<span class="font-label-code text-xs text-on-surface-variant">2019 — PRES</span>
+</div>
+<div class="relative pl-6 space-y-5 before:content-[''] before:absolute before:left-2 before:top-2 before:bottom-2 before:w-[1.5px] before:bg-gradient-to-b before:from-[#6366f1] before:via-[#06b6d4] before:to-[#8b5cf6]">
+<!-- 2019 -->
+<div class="relative">
+<span class="absolute -left-[23px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#6366f1] border-2 border-surface-container-lowest"></span>
+<div class="font-label-code text-[11px] text-[#c0c1ff]">2019 · Foundation</div>
+<div class="font-title text-sm text-on-surface font-medium">Systems &amp; Infrastructure Engineer</div>
+<p class="font-body-sm text-xs text-on-surface-variant mt-0.5">High-availability networking, hardware triage, Active Directory forest migrations.</p>
+</div>
+<!-- 2021 -->
+<div class="relative">
+<span class="absolute -left-[23px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#06b6d4] border-2 border-surface-container-lowest"></span>
+<div class="font-label-code text-[11px] text-[#4cd7f6]">2021 · Quantitative Pivot</div>
+<div class="font-title text-sm text-on-surface font-medium">Financial Systems Analyst</div>
+<p class="font-body-sm text-xs text-on-surface-variant mt-0.5">Automating multi-currency reconciliation sheets and compliance audit pipelines.</p>
+</div>
+<!-- 2023 -->
+<div class="relative">
+<span class="absolute -left-[23px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#8b5cf6] border-2 border-surface-container-lowest"></span>
+<div class="font-label-code text-[11px] text-[#d0bcff]">2023 · Interface Synthesis</div>
+<div class="font-title text-sm text-on-surface font-medium">UI/UX &amp; Operations Designer</div>
+<p class="font-body-sm text-xs text-on-surface-variant mt-0.5">Translating dense data sheets into low-latency, intuitive software frontends.</p>
+</div>
+<!-- Present -->
+<div class="relative">
+<span class="absolute -left-[23px] top-1.5 w-2.5 h-2.5 rounded-full bg-emerald-400 border-2 border-surface-container-lowest animate-pulse"></span>
+<div class="font-label-code text-[11px] text-emerald-400">Present · Full Convergence</div>
+<div class="font-title text-sm text-on-surface font-semibold">Product Designer &amp; Systems Architect</div>
+<p class="font-body-sm text-xs text-on-surface-variant mt-0.5">Directing end-to-end design systems backed by architectural and financial precision.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 4. SECTION 03: SELECTED WORK (PROJECTS)                                   -->
+<!-- ========================================================================= -->
+<section class="space-y-space-lg pt-4" id="work">
+<!-- Section Metadata -->
+<div class="space-y-1">
+<span class="font-label-code text-xs text-secondary tracking-widest uppercase">SELECTED WORK // 03</span>
+<h2 class="font-headline-md-mobile text-headline-md-mobile text-on-surface font-bold">
+          Projects that solve real problems
+        </h2>
+</div>
+<!-- Horizontal Filter Pills (Scrollable Mobile Glass) -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 -mx-margin-mobile px-margin-mobile">
+<button class="px-4 py-1.5 rounded-full bg-primary/20 border border-primary/40 text-primary font-label-code text-xs whitespace-nowrap active:scale-95 transition-all">All (04)</button>
+<button class="px-4 py-1.5 rounded-full glass-card-subtle text-on-surface-variant font-label-code text-xs whitespace-nowrap hover:text-on-surface active:scale-95 transition-all">IT &amp; Systems</button>
+<button class="px-4 py-1.5 rounded-full glass-card-subtle text-on-surface-variant font-label-code text-xs whitespace-nowrap hover:text-on-surface active:scale-95 transition-all">Finance &amp; Data</button>
+<button class="px-4 py-1.5 rounded-full glass-card-subtle text-on-surface-variant font-label-code text-xs whitespace-nowrap hover:text-on-surface active:scale-95 transition-all">UI/UX Design</button>
+</div>
+<!-- FEATURED PROJECT 01: Enterprise Ledger & Dispatch -->
+<article class="glass-card-active rounded-2xl p-5 space-y-4 border-t-2 border-t-[#6366f1] relative">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-xs text-[#c0c1ff]">CASE STUDY 01</span>
+<span class="px-2 py-0.5 rounded bg-[#6366f1]/20 text-[#c0c1ff] font-label-code text-[10px]">ENTERPRISE</span>
+</div>
+<h3 class="font-headline-sm text-xl text-on-surface font-bold leading-snug">
+          Enterprise Ledger &amp; Dispatch Engine
+        </h3>
+<p class="font-body-sm text-sm text-on-surface-variant">
+          Complete rebuild of an internal logistical routing tool merging relational financial databases with real-time fleet dispatch telemetry.
+        </p>
+<!-- Abstract Glass Sparkline & Live Telemetry Panel -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest/80 border border-outline-variant/30 space-y-3">
+<div class="flex items-center justify-between text-xs">
+<span class="font-label-code text-on-surface-variant">THROUGHPUT</span>
+<span class="font-label-code text-emerald-400">OPTIMIZED · 1,420 TPS</span>
+</div>
+<!-- Sparkline SVG -->
+<svg class="w-full h-10 stroke-[#4cd7f6] fill-none" stroke-linecap="round" stroke-width="2" viewbox="0 0 200 40">
+<path d="M 0 32 Q 30 35, 50 20 T 100 15 T 150 28 T 200 6"></path>
+</svg>
+<!-- Metric pills -->
+<div class="grid grid-cols-2 gap-2 pt-1 border-t border-outline-variant/20">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-secondary font-bold text-base">↓ 64%</span>
+<span class="font-label-code text-[11px] text-on-surface-variant">Support Tickets</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-[#c0c1ff] font-bold text-base">↑ 92%</span>
+<span class="font-label-code text-[11px] text-on-surface-variant">Reconcile Speed</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-variant/40 font-label-code text-[10px] text-on-surface-variant">React</span>
+<span class="px-2 py-0.5 rounded bg-surface-variant/40 font-label-code text-[10px] text-on-surface-variant">PostgreSQL</span>
+</div>
+<a class="flex items-center gap-1 font-label-code text-xs text-secondary hover:underline" href="#contact">
+<span>View Case Study</span>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- PROJECT 02: Telemetry Hub (IT & Systems) -->
+<article class="glass-card-subtle rounded-2xl p-5 space-y-3 border-l-4 border-l-[#6366f1]">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-xs text-[#c0c1ff]">IT &amp; INFRASTRUCTURE</span>
+<span class="font-label-code text-[11px] text-emerald-400 font-semibold">99.99% SLA</span>
+</div>
+<h3 class="font-title text-lg text-on-surface font-bold">
+          Telemetry Hub &amp; Automated Fault Triage
+        </h3>
+<p class="font-body-sm text-sm text-on-surface-variant">
+          Daemon-driven system monitoring 84 multi-region hypervisors with zero-trust automated remediation scripting.
+        </p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-label-code text-[11px] text-on-surface-variant">PowerShell · Docker · Linux</span>
+<span class="material-symbols-outlined text-primary text-lg" data-icon="terminal">terminal</span>
+</div>
+</article>
+<!-- PROJECT 03: Algorithmic Margin Suite (Finance & Data) -->
+<article class="glass-card-subtle rounded-2xl p-5 space-y-3 border-l-4 border-l-[#06b6d4]">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-xs text-secondary">FINANCE &amp; DATA</span>
+<span class="font-label-code text-[11px] text-secondary font-semibold">$4.2M Audited</span>
+</div>
+<h3 class="font-title text-lg text-on-surface font-bold">
+          Algorithmic Margin &amp; Reconciliation Suite
+        </h3>
+<p class="font-body-sm text-sm text-on-surface-variant">
+          Statistical discrepancy engine parsing unstructured vendor invoices into standardized double-entry ledgers.
+        </p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-label-code text-[11px] text-on-surface-variant">Python · ETL · Excel Matrix</span>
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="calculate">calculate</span>
+</div>
+</article>
+<!-- PROJECT 04: Nexus Design Token System (UI/UX) -->
+<article class="glass-card-subtle rounded-2xl p-5 space-y-3 border-l-4 border-l-[#8b5cf6]">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-xs text-tertiary">UI/UX DESIGN</span>
+<span class="font-label-code text-[11px] text-tertiary font-semibold">Figma &amp; Code Sync</span>
+</div>
+<h3 class="font-title text-lg text-on-surface font-bold">
+          Nexus Design Token Architecture
+        </h3>
+<p class="font-body-sm text-sm text-on-surface-variant">
+          A multi-brand, cross-platform styling engine guaranteeing WCAG AAA contrast with optical glass physics tokens.
+        </p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-label-code text-[11px] text-on-surface-variant">Figma · Tailwind · TypeScript</span>
+<span class="material-symbols-outlined text-tertiary text-lg" data-icon="category">category</span>
+</div>
+</article>
+</section>
+<!-- ========================================================================= -->
+<!-- 5. SECTION 04: SKILLS & EXPERTISE                                         -->
+<!-- ========================================================================= -->
+<section class="space-y-space-lg pt-4" id="expertise">
+<!-- Section Metadata -->
+<div class="space-y-1">
+<span class="font-label-code text-xs text-secondary tracking-widest uppercase">EXPERTISE // 04</span>
+<h2 class="font-headline-md-mobile text-headline-md-mobile text-on-surface font-bold">
+          A toolkit built across disciplines
+        </h2>
+</div>
+<!-- Discipline 1: IT & Infrastructure (Weighted Glass Tag Cloud) -->
+<div class="glass-card-subtle rounded-2xl p-5 space-y-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#6366f1]" data-icon="storage">storage</span>
+<h3 class="font-title text-base text-on-surface font-semibold">IT &amp; Infrastructure</h3>
+</div>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-3 py-1.5 rounded-lg bg-surface-container/80 border border-[#6366f1]/30 text-on-surface font-label-code text-xs">Network Troubleshooting</span>
+<span class="px-3 py-1.5 rounded-lg bg-[#6366f1]/15 border border-[#6366f1]/40 text-primary font-label-code text-xs font-semibold">Windows Server</span>
+<span class="px-3 py-1.5 rounded-lg bg-surface-container/80 border border-outline-variant/30 text-on-surface font-label-code text-xs">Active Directory</span>
+<span class="px-3 py-1.5 rounded-lg bg-[#6366f1]/15 border border-[#6366f1]/40 text-primary font-label-code text-xs font-semibold">VPN Setup</span>
+<span class="px-3 py-1.5 rounded-lg bg-surface-container/80 border border-outline-variant/30 text-on-surface font-label-code text-xs">Linux Shell</span>
+<span class="px-3 py-1.5 rounded-lg bg-surface-container/80 border border-outline-variant/30 text-on-surface font-label-code text-xs">PowerShell Scripting</span>
+</div>
+</div>
+<!-- Discipline 2: Finance & Accounting (Competency Ledger with Dots) -->
+<div class="glass-card-subtle rounded-2xl p-5 space-y-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#06b6d4]" data-icon="receipt_long">receipt_long</span>
+<h3 class="font-title text-base text-on-surface font-semibold">Finance &amp; Accounting</h3>
+</div>
+<div class="space-y-2.5 pt-1">
+<div class="flex items-center justify-between text-xs">
+<span class="font-label-code text-on-surface">Financial Reporting</span>
+<span class="text-[#06b6d4] tracking-widest text-sm">●●●●●</span>
+</div>
+<div class="flex items-center justify-between text-xs">
+<span class="font-label-code text-on-surface">General Ledger Bookkeeping</span>
+<span class="text-[#06b6d4] tracking-widest text-sm">●●●●●</span>
+</div>
+<div class="flex items-center justify-between text-xs">
+<span class="font-label-code text-on-surface">Tax Compliance &amp; Withholding</span>
+<span class="text-[#06b6d4] tracking-widest text-sm">●●●●<span class="opacity-30">○</span></span>
+</div>
+<div class="flex items-center justify-between text-xs">
+<span class="font-label-code text-on-surface">Variance &amp; Budget Analysis</span>
+<span class="text-[#06b6d4] tracking-widest text-sm">●●●●●</span>
+</div>
+<div class="flex items-center justify-between text-xs">
+<span class="font-label-code text-on-surface">Complex Excel Automation</span>
+<span class="text-[#06b6d4] tracking-widest text-sm">●●●●●</span>
+</div>
+</div>
+</div>
+<!-- Discipline 3: Design & UX (Modular Glass Grid) -->
+<div class="glass-card-subtle rounded-2xl p-5 space-y-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#8b5cf6]" data-icon="layers">layers</span>
+<h3 class="font-title text-base text-on-surface font-semibold">Design &amp; Ergonomics</h3>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<div class="p-2.5 rounded-xl bg-surface-container-low/70 border border-outline-variant/30 text-center">
+<span class="block font-title text-xs font-semibold text-on-surface">User Research</span>
+<span class="block font-label-code text-[10px] text-on-surface-variant">Cognitive Walkthrough</span>
+</div>
+<div class="p-2.5 rounded-xl bg-surface-container-low/70 border border-outline-variant/30 text-center">
+<span class="block font-title text-xs font-semibold text-on-surface">Wireframing</span>
+<span class="block font-label-code text-[10px] text-on-surface-variant">Low/High Fidelity</span>
+</div>
+<div class="p-2.5 rounded-xl bg-surface-container-low/70 border border-outline-variant/30 text-center">
+<span class="block font-title text-xs font-semibold text-on-surface">Design Systems</span>
+<span class="block font-label-code text-[10px] text-on-surface-variant">Atomic Architecture</span>
+</div>
+<div class="p-2.5 rounded-xl bg-surface-container-low/70 border border-outline-variant/30 text-center">
+<span class="block font-title text-xs font-semibold text-on-surface">WCAG AAA</span>
+<span class="block font-label-code text-[10px] text-on-surface-variant">Deep Accessibility</span>
+</div>
+</div>
+</div>
+<!-- Soft Skills That Matter (Swipeable Row) -->
+<div class="space-y-2">
+<span class="font-label-code text-[11px] text-on-surface-variant tracking-wider uppercase">Soft Skills That Matter</span>
+<div class="flex items-center gap-2.5 overflow-x-auto no-scrollbar py-1 -mx-margin-mobile px-margin-mobile">
+<div class="glass-card-subtle px-4 py-2.5 rounded-xl whitespace-nowrap">
+<span class="font-title text-xs text-on-surface font-medium">Problem Solving Under Pressure</span>
+</div>
+<div class="glass-card-subtle px-4 py-2.5 rounded-xl whitespace-nowrap">
+<span class="font-title text-xs text-on-surface font-medium">Cross-Functional Sync</span>
+</div>
+<div class="glass-card-subtle px-4 py-2.5 rounded-xl whitespace-nowrap">
+<span class="font-title text-xs text-on-surface font-medium">Technical Documentation</span>
+</div>
+<div class="glass-card-subtle px-4 py-2.5 rounded-xl whitespace-nowrap">
+<span class="font-title text-xs text-on-surface font-medium">Mentorship &amp; Training</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 6. SECTION 05: CONTACT & CLOSING                                          -->
+<!-- ========================================================================= -->
+<section class="space-y-space-lg pt-4 relative" id="contact">
+<!-- Subtle Muted Typographic Backdrop -->
+<div class="absolute -top-6 right-0 font-headline-lg text-6xl font-extrabold text-surface-variant/20 select-none pointer-events-none -z-10">
+        LET'S WORK
+      </div>
+<!-- Section Metadata -->
+<div class="space-y-1">
+<span class="font-label-code text-xs text-secondary tracking-widest uppercase">COLLABORATION // 05</span>
+<h2 class="font-headline-md-mobile text-headline-md-mobile text-on-surface font-bold">
+          Ready to build something that actually works?
+        </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Whether you need IT infrastructure that doesn't bottleneck, accounting systems that survive audit rigor, or product interfaces that users cherish.
+      </p>
+<!-- Stacked Mobile Engagement Cards -->
+<div class="space-y-3">
+<!-- Card 1: Full-time Roles -->
+<div class="glass-card-active rounded-2xl p-5 space-y-3 border-l-4 border-l-[#6366f1]">
+<div class="flex items-center justify-between">
+<span class="font-title text-base font-bold text-on-surface">Join Your Team</span>
+<span class="flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 font-label-code text-[10px]">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+              OPEN TO ROLES
+            </span>
+</div>
+<p class="font-body-sm text-xs text-on-surface-variant">
+            Full-time Systems Architect, Technical Product Designer, or Senior UI/UX Engineer positions.
+          </p>
+<a class="w-full flex items-center justify-center gap-2 h-11 rounded-lg bg-[#6366f1] text-white font-title text-sm aura-indigo active:scale-98 transition-transform" href="mailto:dika@atelier01.internal">
+<span>View Resume &amp; Dossier (PDF)</span>
+<span class="material-symbols-outlined text-sm" data-icon="file_download">file_download</span>
+</a>
+</div>
+<!-- Card 2: Advisory / Freelance -->
+<div class="glass-card-subtle rounded-2xl p-5 space-y-3 border-l-4 border-l-[#06b6d4]">
+<div class="flex items-center justify-between">
+<span class="font-title text-base font-bold text-on-surface">Work Together</span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary/15 text-secondary font-label-code text-[10px]">
+              ADVISORY / SPRINT
+            </span>
+</div>
+<p class="font-body-sm text-xs text-on-surface-variant">
+            High-leverage technical design sprints, design system audits, and ledger automation architecture.
+          </p>
+<a class="w-full flex items-center justify-center gap-2 h-11 rounded-lg bg-surface-variant/40 border border-outline-variant/40 text-on-surface font-title text-sm hover:border-secondary active:scale-98 transition-all" href="mailto:dika@atelier01.internal">
+<span>Start a Conversation</span>
+<span class="material-symbols-outlined text-sm" data-icon="mail">mail</span>
+</a>
+</div>
+</div>
+<!-- Direct Contact Chips -->
+<div class="pt-2 flex flex-col gap-2">
+<a class="glass-card-subtle p-3 rounded-xl flex items-center justify-between group active:scale-98 transition-all" href="mailto:dika@atelier01.internal">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-base" data-icon="alternate_email">alternate_email</span>
+<span class="font-label-code text-xs text-on-surface">dika@atelier01.internal</span>
+</div>
+<span class="font-label-code text-[10px] text-on-surface-variant group-hover:text-secondary">TAP TO COPY</span>
+</a>
+<div class="flex items-center justify-between px-3 py-2 rounded-xl bg-surface-container-lowest/50 border border-outline-variant/20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-base" data-icon="location_on">location_on</span>
+<span class="font-label-code text-xs text-on-surface-variant">Indonesia 🇮🇩 · Remote Worldwide</span>
+</div>
+<span class="font-label-code text-[10px] text-emerald-400">UTC+7</span>
+</div>
+</div>
+</section>
+</main>
+<!-- ========================================================================= -->
+<!-- 7. FOOTER (Shared Component Blueprint Instance)                           -->
+<!-- ========================================================================= -->
+<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="flex flex-col gap-space-lg px-margin-mobile pt-space-2xl pb-space-3xl w-full max-w-md mx-auto">
+<!-- Brand & Manifesto -->
+<div class="space-y-2">
+<div class="text-headline-sm font-headline-sm text-on-surface dark:text-on-surface">ATELIER // 01</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+          Crafted under architectural rigor. Built with intention, not generic SaaS templates.
+        </p>
+</div>
+<!-- Footer Links Array (From JSON Source of Truth) -->
+<div class="flex flex-wrap items-center gap-4 text-label-code font-label-code">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#hero">GITHUB</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#about">LABS</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#work">COLOPHON</a>
+<a class="text-secondary dark:text-secondary font-medium" href="#contact">CONTACT</a>
+</div>
+<!-- Copyright Metadata -->
+<div class="text-label-code font-label-code text-[11px] text-on-surface-variant/70 border-t border-outline-variant/20 pt-4">
+        © 2025 ATELIER // 01 — DR. DIKA. CRAFTED UNDER ARCHITECTURAL RIGOR.
+      </div>
+</div>
+</footer>
+<!-- ========================================================================= -->
+<!-- 8. FLOATING DOCK / BOTTOM NAVIGATION (BottomNavBar Component Instance)     -->
+<!-- ========================================================================= -->
+<nav aria-label="Mobile Navigation Dock" class="fixed bottom-6 left-0 right-0 mx-auto w-fit flex items-center gap-space-sm z-50 rounded-full px-4 py-2 bg-surface-container-low/85 dark:bg-surface-container-low/85 backdrop-blur-2xl border border-outline-variant/40 shadow-[0_10px_30px_rgba(6,182,212,0.15)]">
+<!-- Destination 1: View Quilt / Work (Active Anchor) -->
+<a aria-label="Selected Work" class="flex items-center justify-center p-2.5 rounded-full bg-surface-variant/60 text-secondary dark:text-secondary shadow-sm active:scale-90 transition-transform duration-150" href="#work">
+<span class="material-symbols-outlined text-xl" data-icon="view_quilt">view_quilt</span>
+</a>
+<!-- Destination 2: Code Blocks / IT & Systems -->
+<a aria-label="Skills &amp; Infrastructure" class="flex items-center justify-center p-2.5 rounded-full text-on-surface-variant dark:text-on-surface-variant hover:text-secondary hover:bg-surface-variant/40 transition-colors duration-200 active:scale-90" href="#expertise">
+<span class="material-symbols-outlined text-xl" data-icon="code_blocks">code_blocks</span>
+</a>
+<!-- Destination 3: Psychology / About -->
+<a aria-label="About Dr. Dika" class="flex items-center justify-center p-2.5 rounded-full text-on-surface-variant dark:text-on-surface-variant hover:text-secondary hover:bg-surface-variant/40 transition-colors duration-200 active:scale-90" href="#about">
+<span class="material-symbols-outlined text-xl" data-icon="psychology">psychology</span>
+</a>
+<!-- Destination 4: Alternate Email / Contact -->
+<a aria-label="Contact" class="flex items-center justify-center p-2.5 rounded-full text-on-surface-variant dark:text-on-surface-variant hover:text-secondary hover:bg-surface-variant/40 transition-colors duration-200 active:scale-90" href="#contact">
+<span class="material-symbols-outlined text-xl" data-icon="alternate_email">alternate_email</span>
+</a>
+</nav>
+<!-- Interactive Script for Smooth Scroll Highlighting & Micro-interactions -->
+<script>
+    // Micro-interaction for Copy Email feedback
+    document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        // Subtle haptic-like pulse
+        link.classList.add('scale-95');
+        setTimeout(() => link.classList.remove('scale-95'), 150);
+      });
+    });
+  </script>
+</body></html>

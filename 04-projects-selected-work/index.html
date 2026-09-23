@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ATELIER // 01 — Selected Projects &amp; Systems</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;700;800&amp;family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 with Forms & Container Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration verbatim as mandated -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-highest": "#2f3445",
+            "tertiary": "#d0bcff",
+            "on-surface": "#dee1f7",
+            "error": "#ffb4ab",
+            "on-background": "#dee1f7",
+            "on-primary": "#1000a9",
+            "surface-variant": "#2f3445",
+            "on-primary-fixed-variant": "#2f2ebe",
+            "on-tertiary": "#3c0091",
+            "surface": "#0e1322",
+            "on-primary-fixed": "#07006c",
+            "secondary": "#4cd7f6",
+            "primary": "#c0c1ff",
+            "on-secondary-fixed-variant": "#004e5c",
+            "surface-container-high": "#25293a",
+            "inverse-primary": "#494bd6",
+            "on-tertiary-container": "#340080",
+            "primary-fixed-dim": "#c0c1ff",
+            "outline-variant": "#464554",
+            "on-secondary": "#003640",
+            "on-error": "#690005",
+            "on-tertiary-fixed": "#23005c",
+            "error-container": "#93000a",
+            "surface-container-lowest": "#090e1c",
+            "on-secondary-fixed": "#001f26",
+            "inverse-on-surface": "#2b3040",
+            "surface-tint": "#c0c1ff",
+            "on-tertiary-fixed-variant": "#5516be",
+            "secondary-container": "#03b5d3",
+            "primary-fixed": "#e1e0ff",
+            "inverse-surface": "#dee1f7",
+            "on-error-container": "#ffdad6",
+            "surface-container-low": "#161b2b",
+            "primary-container": "#8083ff",
+            "background": "#0e1322",
+            "outline": "#908fa0",
+            "tertiary-container": "#a078ff",
+            "on-secondary-container": "#00424e",
+            "surface-dim": "#0e1322",
+            "tertiary-fixed-dim": "#d0bcff",
+            "on-primary-container": "#0d0096",
+            "on-surface-variant": "#c7c4d7",
+            "tertiary-fixed": "#e9ddff",
+            "surface-bright": "#343949",
+            "secondary-fixed-dim": "#4cd7f6",
+            "surface-container": "#1a1f2f",
+            "secondary-fixed": "#acedff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter-mobile": "1rem",
+            "space-3xl": "4.5rem",
+            "space-xl": "2rem",
+            "space-2xl": "3rem",
+            "margin": "4rem",
+            "space-xs": "0.5rem",
+            "space-lg": "1.5rem",
+            "margin-tablet": "2rem",
+            "space-sm": "0.75rem",
+            "margin-mobile": "1.25rem",
+            "gutter": "1.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "display-mobile": [
+              "Bricolage Grotesque"
+            ],
+            "body-sm": [
+              "DM Sans"
+            ],
+            "headline-lg": [
+              "Bricolage Grotesque"
+            ],
+            "body-lg": [
+              "DM Sans"
+            ],
+            "headline-sm": [
+              "Bricolage Grotesque"
+            ],
+            "label-code": [
+              "JetBrains Mono"
+            ],
+            "headline-lg-mobile": [
+              "Bricolage Grotesque"
+            ],
+            "headline-md-mobile": [
+              "Bricolage Grotesque"
+            ],
+            "body-md": [
+              "DM Sans"
+            ],
+            "headline-md": [
+              "Bricolage Grotesque"
+            ],
+            "label-caps": [
+              "JetBrains Mono"
+            ],
+            "title": [
+              "DM Sans"
+            ],
+            "display": [
+              "Bricolage Grotesque"
+            ]
+          },
+          "fontSize": {
+            "display-mobile": [
+              "48px",
+              {
+                "lineHeight": "54px",
+                "letterSpacing": "-0.025em",
+                "fontWeight": "800"
+              }
+            ],
+            "body-sm": [
+              "14px",
+              {
+                "lineHeight": "22px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg": [
+              "56px",
+              {
+                "lineHeight": "64px",
+                "letterSpacing": "-0.03em",
+                "fontWeight": "700"
+              }
+            ],
+            "body-lg": [
+              "18px",
+              {
+                "lineHeight": "28px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-code": [
+              "13px",
+              {
+                "lineHeight": "18px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg-mobile": [
+              "36px",
+              {
+                "lineHeight": "42px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "headline-md-mobile": [
+              "28px",
+              {
+                "lineHeight": "34px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "body-md": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-md": [
+              "40px",
+              {
+                "lineHeight": "48px",
+                "letterSpacing": "-0.025em",
+                "fontWeight": "700"
+              }
+            ],
+            "label-caps": [
+              "11px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.08em",
+                "fontWeight": "600"
+              }
+            ],
+            "title": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "display": [
+              "80px",
+              {
+                "lineHeight": "88px",
+                "letterSpacing": "-0.03em",
+                "fontWeight": "800"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    /* Dot Grid Background */
+    .bg-dot-grid {
+      background-image: radial-gradient(rgba(192, 193, 255, 0.08) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    
+    /* Optical Glass Surface Utilities */
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+    
+    .glass-card-hover {
+      transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 300ms cubic-bezier(0.16, 1, 0.3, 1), border-color 300ms cubic-bezier(0.16, 1, 0.3, 1), background 300ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .glass-card-hover:hover {
+      transform: translateY(-3px);
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    /* Ambient Glows */
+    .glow-indigo {
+      box-shadow: 0 10px 30px rgba(99, 102, 241, 0.22);
+    }
+    .glow-cyan {
+      box-shadow: 0 10px 30px rgba(6, 182, 212, 0.22);
+    }
+    .glow-violet {
+      box-shadow: 0 10px 30px rgba(139, 92, 246, 0.22);
+    }
+
+    /* Pulse animations */
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+    .animate-pulse-dot {
+      animation: pulse-dot 2.4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-[#0a0f1e] text-on-surface font-body-md text-body-md min-h-screen relative selection:bg-secondary selection:text-on-secondary antialiased overflow-x-hidden">
+<!-- Atmospheric Midnight Gradient & Diffuse Ambient Glows -->
+<div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+<div class="absolute inset-0 bg-dot-grid opacity-60"></div>
+<div class="absolute -top-40 left-1/4 w-[600px] h-[600px] rounded-full bg-[#6366f1]/10 blur-[130px]"></div>
+<div class="absolute top-[35%] right-10 w-[650px] h-[650px] rounded-full bg-[#06b6d4]/10 blur-[150px]"></div>
+<div class="absolute bottom-20 left-1/3 w-[500px] h-[500px] rounded-full bg-[#8083ff]/08 blur-[120px]"></div>
+</div>
+<!-- SHARED COMPONENT: TopNavBar (Rendered via JSON Source of Truth) -->
+<nav class="fixed top-4 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-7xl rounded-xl z-50 bg-surface-container-low/40 backdrop-blur-md border border-outline-variant/30 shadow-[0_8px_32px_rgba(0,0,0,0.35)]">
+<div class="flex justify-between items-center px-6 py-3 w-full">
+<!-- Brand Logo / Identity -->
+<a class="font-label-code text-label-code tracking-widest text-on-surface uppercase font-bold flex items-center gap-2 group" href="#work">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_#4cd7f6] animate-pulse-dot"></span>
+<span>ATELIER // 01</span>
+</a>
+<!-- Center Navigation Cluster (Desktop) -->
+<div class="hidden md:flex items-center space-x-8 font-body-md text-body-md">
+<!-- 'Work' is the active section based on semantic context & prompt mandate -->
+<a class="text-secondary font-medium transition-all duration-300 relative py-1 flex items-center gap-1.5" href="#work">
+<span>Work</span>
+<span class="inline-block w-1 h-1 rounded-full bg-secondary"></span>
+</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#systems">
+          Systems
+        </a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#artifacts">
+          Artifacts
+        </a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#about">
+          About
+        </a>
+</div>
+<!-- Trailing Action Cluster -->
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-code text-label-code transition-colors bg-surface-container-highest/30 border border-outline-variant/20 hover:border-outline-variant/50 active:scale-95 duration-200" href="#resume">
+<span class="material-symbols-outlined text-[16px] text-secondary">description</span>
+<span>Resume (PDF)</span>
+</a>
+<button class="bg-[#6366f1] hover:bg-primary-container text-white px-4 py-2 rounded-lg font-title text-body-sm font-medium transition-all duration-200 active:scale-95 shadow-[0_10px_24px_rgba(99,102,241,0.25)] hover:shadow-[0_14px_32px_rgba(99,102,241,0.40)] flex items-center gap-2">
+<span>Initiate Project</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Canvas Canvas Container -->
+<main class="relative z-10 pt-32 pb-24 max-w-7xl mx-auto px-6 sm:px-8">
+<!-- SECTION HEADER -->
+<header class="mb-14">
+<!-- Tag with glowing cyan dot -->
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-surface-container-high/60 border border-outline-variant/30 backdrop-blur-md mb-5">
+<span class="w-2 h-2 rounded-full bg-[#06b6d4] shadow-[0_0_8px_#06b6d4] animate-pulse-dot"></span>
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">SELECTED WORK // 03</span>
+</div>
+<!-- Bold Editorial Headline -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight max-w-2xl">
+            Projects that solve <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary via-primary to-tertiary">real problems</span>
+</h1>
+<p class="mt-3 font-body-md text-body-md text-on-surface-variant max-w-xl">
+            High-integrity production architectures, zero-downtime engineering, and dense editorial design tokens engineered for mission-critical operations.
+          </p>
+</div>
+<!-- Filter Pills in Horizontal Glass Pill Row -->
+<div class="flex flex-wrap items-center gap-2 p-1.5 rounded-xl bg-surface-container-low/70 border border-outline-variant/30 backdrop-blur-md">
+<!-- All (Active) -->
+<button class="px-4 py-1.5 rounded-lg font-label-code text-label-code text-on-surface bg-surface-container-high/90 border border-secondary/40 shadow-[0_0_15px_rgba(6,182,212,0.2)] flex items-center gap-2 transition-all">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>All</span>
+</button>
+<!-- IT & Systems -->
+<button class="px-3.5 py-1.5 rounded-lg font-label-code text-label-code text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/40 transition-colors flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-[#6366f1]"></span>
+<span>IT &amp; Systems</span>
+</button>
+<!-- UI/UX Design -->
+<button class="px-3.5 py-1.5 rounded-lg font-label-code text-label-code text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/40 transition-colors flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-[#8b5cf6]"></span>
+<span>UI/UX Design</span>
+</button>
+<!-- Finance & Data -->
+<button class="px-3.5 py-1.5 rounded-lg font-label-code text-label-code text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/40 transition-colors flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-[#06b6d4]"></span>
+<span>Finance &amp; Data</span>
+</button>
+</div>
+</div>
+</header>
+<!-- PROJECTS GRID (Asymmetric Editorial Layout) -->
+<div class="space-y-12">
+<!-- ========================================================================= -->
+<!-- ROW 1 — FEATURED PROJECT (Full Width Architectural Glass Card)             -->
+<!-- ========================================================================= -->
+<article class="glass-panel glass-card-hover rounded-2xl p-8 lg:p-12 relative overflow-hidden group border border-outline-variant/40 hover:border-secondary/50 shadow-[0_16px_48px_rgba(0,0,0,0.45)]">
+<!-- Top Edge Specular Highlight -->
+<div class="absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-secondary/40 to-transparent"></div>
+<!-- Ambient corner aura -->
+<div class="absolute -right-20 -bottom-20 w-96 h-96 rounded-full bg-[#06b6d4]/10 blur-[100px] pointer-events-none group-hover:bg-[#06b6d4]/15 transition-all duration-500"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+<!-- Left Column (50% Spanning 6 cols) -->
+<div class="lg:col-span-6 flex flex-col justify-between">
+<div>
+<!-- Featured Category Tag -->
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-code text-label-code text-secondary tracking-wider uppercase font-semibold">
+                  FEATURED CASE STUDY
+                </span>
+<span class="text-outline-variant">/</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Q4 DEPLOYMENT</span>
+</div>
+<!-- Project Title -->
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight mb-4 group-hover:text-primary transition-colors">
+                Enterprise Ledger &amp; Dispatch Engine
+              </h2>
+<!-- Description -->
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                Re-architected internal legacy logistics ledger bridging multi-tenant ERP databases with real-time driver dispatch. Eliminated asynchronous sync failures and streamlined mission-critical exception workflows for 4,000+ daily operational transactions.
+              </p>
+<!-- Category / Skill tags in glass pills -->
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="px-3 py-1 rounded-lg bg-surface-container-high/60 border border-outline-variant/30 font-label-code text-label-code text-on-surface">Figma</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-high/60 border border-outline-variant/30 font-label-code text-label-code text-on-surface">React</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-high/60 border border-outline-variant/30 font-label-code text-label-code text-on-surface">User Research</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-high/60 border border-outline-variant/30 font-label-code text-label-code text-on-surface">PostgreSQL</span>
+</div>
+</div>
+<!-- Metrics display (two distinct bold callout blocks in JetBrains Mono) -->
+<div class="grid grid-cols-2 gap-6 pt-6 border-t border-outline-variant/20 mb-8">
+<div class="bg-surface-container-low/40 p-4 rounded-xl border border-outline-variant/20">
+<div class="font-label-code text-3xl font-bold text-secondary tracking-tight">↓ 64%</div>
+<div class="font-label-code text-xs text-on-surface-variant mt-1">Support Tickets &amp; Escalations</div>
+</div>
+<div class="bg-surface-container-low/40 p-4 rounded-xl border border-outline-variant/20">
+<div class="font-label-code text-3xl font-bold text-[#6366f1] tracking-tight">↑ 92%</div>
+<div class="font-label-code text-xs text-on-surface-variant mt-1">Dispatcher Task Completion Speed</div>
+</div>
+</div>
+<!-- CTA Link -->
+<div>
+<a class="inline-flex items-center gap-2 font-label-code text-label-code text-secondary group-hover:text-primary transition-all duration-300 font-semibold py-1 border-b border-secondary/30 hover:border-secondary hover:shadow-[0_2px_12px_rgba(76,215,246,0.3)]" href="#case-study-dispatch">
+<span>View Case Study</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1.5 duration-200">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Right Column (50% Spanning 6 cols) — Pure Architectural Glass UI Dashboard Construct -->
+<div class="lg:col-span-6">
+<div class="rounded-xl bg-surface-container-lowest/80 border border-outline-variant/40 p-6 backdrop-blur-xl shadow-2xl relative overflow-hidden">
+<!-- Subtle inner glow line -->
+<div class="absolute top-0 right-0 w-48 h-48 bg-secondary/5 rounded-full blur-3xl"></div>
+<!-- Top UI Telemetry Bar -->
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant/20 mb-5">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-secondary shadow-[0_0_8px_#4cd7f6]"></div>
+<span class="font-label-code text-xs font-semibold text-on-surface tracking-wider">SYNCED // 99.98%</span>
+</div>
+<div class="font-label-code text-xs text-on-surface-variant flex items-center gap-2">
+<span class="text-outline-variant">CLUSTER:</span>
+<span class="text-secondary font-mono">US-EAST-01A</span>
+</div>
+</div>
+<!-- Top KPI Micro Modules -->
+<div class="grid grid-cols-3 gap-3 mb-5">
+<div class="p-3 rounded-lg bg-surface-container-low/50 border border-outline-variant/20">
+<span class="font-label-code text-[11px] text-on-surface-variant uppercase block">THROUGHPUT</span>
+<span class="font-label-code text-base font-bold text-on-surface mt-1 block">4,281 /s</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low/50 border border-outline-variant/20">
+<span class="font-label-code text-[11px] text-on-surface-variant uppercase block">LATENCY</span>
+<span class="font-label-code text-base font-bold text-secondary mt-1 block">14.2 ms</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low/50 border border-outline-variant/20">
+<span class="font-label-code text-[11px] text-on-surface-variant uppercase block">QUEUED EXCEP.</span>
+<span class="font-label-code text-base font-bold text-primary mt-1 block">00 ERR</span>
+</div>
+</div>
+<!-- Sparkline SVG & Telemetry Graph Container -->
+<div class="p-4 rounded-lg bg-surface-container-low/40 border border-outline-variant/20 mb-5">
+<div class="flex justify-between items-center mb-3">
+<span class="font-label-code text-[11px] text-on-surface-variant tracking-wider uppercase">LEDGER SYNC VELOCITY (T-24H)</span>
+<span class="font-label-code text-[11px] text-secondary font-semibold">+18.4% PEAK</span>
+</div>
+<!-- Inline SVG Sparkline Graph -->
+<div class="h-20 w-full relative">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 400 80">
+<defs>
+<lineargradient id="ledgerGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#4cd7f6" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#4cd7f6" stop-opacity="0.0"></stop>
+</lineargradient>
+<lineargradient id="indigoStroke" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#6366f1"></stop>
+<stop offset="70%" stop-color="#4cd7f6"></stop>
+<stop offset="100%" stop-color="#a078ff"></stop>
+</lineargradient>
+</defs>
+<!-- Background Grid Lines -->
+<line stroke="rgba(255,255,255,0.05)" stroke-dasharray="3 3" x1="0" x2="400" y1="20" y2="20"></line>
+<line stroke="rgba(255,255,255,0.05)" stroke-dasharray="3 3" x1="0" x2="400" y1="40" y2="40"></line>
+<line stroke="rgba(255,255,255,0.05)" stroke-dasharray="3 3" x1="0" x2="400" y1="60" y2="60"></line>
+<!-- Area Fill -->
+<path d="M0,65 Q50,60 100,35 T200,45 T300,15 T400,28 L400,80 L0,80 Z" fill="url(#ledgerGradient)"></path>
+<!-- Data Curve Line -->
+<path d="M0,65 Q50,60 100,35 T200,45 T300,15 T400,28" fill="none" stroke="url(#indigoStroke)" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Data Point Node -->
+<circle cx="300" cy="15" fill="#0e1322" r="4" stroke="#4cd7f6" stroke-width="2.5"></circle>
+</svg>
+</div>
+</div>
+<!-- Mock Transaction Line-Items -->
+<div class="space-y-2">
+<div class="font-label-code text-[11px] text-on-surface-variant uppercase tracking-wider mb-2">LIVE DISPATCH PIPELINE</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-high/40 border border-outline-variant/15 text-xs font-label-code">
+<div class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="text-on-surface font-medium">TRX-9482 // ROUTE #8841</span>
+</div>
+<span class="text-on-surface-variant font-mono">$18,450.00</span>
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary border border-secondary/30 text-[10px]">COMMITTED</span>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-high/40 border border-outline-variant/15 text-xs font-label-code">
+<div class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-[#6366f1]"></span>
+<span class="text-on-surface font-medium">TRX-9481 // RECONCILE_EXP</span>
+</div>
+<span class="text-on-surface-variant font-mono">$3,120.40</span>
+<span class="px-2 py-0.5 rounded bg-[#6366f1]/20 text-[#c0c1ff] border border-[#6366f1]/30 text-[10px]">AUTO-PARSED</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- ========================================================================= -->
+<!-- ROW 2 — TWO EQUAL CARDS (50/50 Split)                                      -->
+<!-- ========================================================================= -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- CARD 1 (IT & Systems — Indigo Theme with 4px top accent border #6366f1) -->
+<article class="glass-panel glass-card-hover rounded-2xl p-8 relative overflow-hidden group border border-outline-variant/30 flex flex-col justify-between">
+<!-- Top 4px Accent Border -->
+<div class="absolute inset-x-0 top-0 h-1 bg-[#6366f1] shadow-[0_0_12px_#6366f1]"></div>
+<div>
+<!-- Top Category Tag -->
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#6366f1] shadow-[0_0_8px_#6366f1]"></span>
+<span class="font-label-code text-label-code text-primary uppercase font-semibold">IT &amp; SYSTEMS</span>
+</div>
+<span class="font-label-code text-xs text-on-surface-variant">INFRASTRUCTURE</span>
+</div>
+<!-- Title -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 group-hover:text-primary transition-colors">
+              Telemetry Hub &amp; Automated Fault Triage
+            </h3>
+<!-- 2-line Description -->
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">
+              Designed automated server health monitoring and zero-downtime clustering telemetry dashboard for enterprise infrastructure.
+            </p>
+<!-- Tech Tags -->
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high/60 border border-outline-variant/20 font-label-code text-xs text-on-surface">Prometheus</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high/60 border border-outline-variant/20 font-label-code text-xs text-on-surface">Grafana</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high/60 border border-outline-variant/20 font-label-code text-xs text-on-surface">TypeScript</span>
+</div>
+</div>
+<!-- Bottom Metric & Action Anchor -->
+<div class="pt-6 border-t border-outline-variant/20 flex items-end justify-between">
+<div>
+<div class="font-headline-md text-headline-md text-[#6366f1] font-bold leading-none">99.99%</div>
+<div class="font-label-code text-xs text-on-surface-variant mt-1.5">Infrastructure Uptime SLA</div>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-code text-label-code text-primary hover:text-white transition-colors duration-200 group-hover:underline" href="#system-telemetry">
+<span>Inspect System Architecture</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- CARD 2 (Finance & Data — Cyan Theme with 4px top accent border #06b6d4) -->
+<article class="glass-panel glass-card-hover rounded-2xl p-8 relative overflow-hidden group border border-outline-variant/30 flex flex-col justify-between">
+<!-- Top 4px Accent Border -->
+<div class="absolute inset-x-0 top-0 h-1 bg-[#06b6d4] shadow-[0_0_12px_#06b6d4]"></div>
+<div>
+<!-- Top Category Tag -->
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#06b6d4] shadow-[0_0_8px_#06b6d4]"></span>
+<span class="font-label-code text-label-code text-secondary uppercase font-semibold">FINANCE &amp; DATA</span>
+</div>
+<span class="font-label-code text-xs text-on-surface-variant">LEDGER ENGINE</span>
+</div>
+<!-- Title -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 group-hover:text-secondary transition-colors">
+              Algorithmic Margin &amp; Reconciliation Suite
+            </h3>
+<!-- 2-line Description -->
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">
+              Built automated GAAP-compliant variance reconciliation tool parsing complex transactional ledgers into real-time margin alerts.
+            </p>
+<!-- Tech Tags -->
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high/60 border border-outline-variant/20 font-label-code text-xs text-on-surface">Python</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high/60 border border-outline-variant/20 font-label-code text-xs text-on-surface">SQL</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high/60 border border-outline-variant/20 font-label-code text-xs text-on-surface">Financial Modeling</span>
+</div>
+</div>
+<!-- Bottom Metric & Action Anchor -->
+<div class="pt-6 border-t border-outline-variant/20 flex items-end justify-between">
+<div>
+<div class="font-headline-md text-headline-md text-secondary font-bold leading-none">$4.2M</div>
+<div class="font-label-code text-xs text-on-surface-variant mt-1.5">Variance Reconciled Monthly</div>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-code text-label-code text-secondary hover:text-white transition-colors duration-200 group-hover:underline" href="#financial-model">
+<span>Explore Financial Model</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+<!-- ========================================================================= -->
+<!-- ROW 3 — THREE COMPACT BREADTH CARDS (3-Column Grid)                        -->
+<!-- ========================================================================= -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Compact Card 1 (UI/UX Design — Violet Accent #8b5cf6) -->
+<article class="glass-panel glass-card-hover rounded-xl p-6 border border-outline-variant/30 flex flex-col justify-between group relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-[2px] bg-[#8b5cf6]/40"></div>
+<div>
+<!-- Top Tag -->
+<div class="flex items-center gap-2 mb-3">
+<span class="w-1.5 h-1.5 rounded-full bg-[#8b5cf6]"></span>
+<span class="font-label-code text-xs text-tertiary uppercase font-semibold">UI/UX DESIGN</span>
+</div>
+<!-- Title -->
+<h4 class="font-title text-title font-bold text-on-surface mb-2 group-hover:text-tertiary transition-colors">
+              Nexus Design Token System
+            </h4>
+<!-- 1-line Description -->
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5 line-clamp-2">
+              Multi-platform unified Figma &amp; Tailwind token repository across 14 enterprise web products.
+            </p>
+<!-- Tags -->
+<div class="flex flex-wrap gap-1.5 mb-6">
+<span class="px-2 py-0.5 rounded bg-surface-container-high/40 border border-outline-variant/20 font-label-code text-[11px] text-on-surface-variant">Figma Tokens</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high/40 border border-outline-variant/20 font-label-code text-[11px] text-on-surface-variant">Tailwind</span>
+</div>
+</div>
+<!-- Arrow Link -->
+<div class="pt-4 border-t border-outline-variant/15 flex justify-end">
+<a class="inline-flex items-center gap-1 font-label-code text-xs text-tertiary group-hover:translate-x-0.5 transition-all" href="#spec-nexus">
+<span>Read Spec</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Compact Card 2 (IT & Systems — Indigo Accent #6366f1) -->
+<article class="glass-panel glass-card-hover rounded-xl p-6 border border-outline-variant/30 flex flex-col justify-between group relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-[2px] bg-[#6366f1]/40"></div>
+<div>
+<!-- Top Tag -->
+<div class="flex items-center gap-2 mb-3">
+<span class="w-1.5 h-1.5 rounded-full bg-[#6366f1]"></span>
+<span class="font-label-code text-xs text-primary uppercase font-semibold">IT &amp; SYSTEMS</span>
+</div>
+<!-- Title -->
+<h4 class="font-title text-title font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">
+              Zero-Trust IAM Provisioning Flow
+            </h4>
+<!-- 1-line Description -->
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5 line-clamp-2">
+              Streamlined role-based directory onboarding workflow reducing manual IT security tickets.
+            </p>
+<!-- Tags -->
+<div class="flex flex-wrap gap-1.5 mb-6">
+<span class="px-2 py-0.5 rounded bg-surface-container-high/40 border border-outline-variant/20 font-label-code text-[11px] text-on-surface-variant">Active Directory</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high/40 border border-outline-variant/20 font-label-code text-[11px] text-on-surface-variant">Okta API</span>
+</div>
+</div>
+<!-- Arrow Link -->
+<div class="pt-4 border-t border-outline-variant/15 flex justify-end">
+<a class="inline-flex items-center gap-1 font-label-code text-xs text-primary group-hover:translate-x-0.5 transition-all" href="#spec-iam">
+<span>Read Spec</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Compact Card 3 (Finance & Data — Cyan Accent #06b6d4) -->
+<article class="glass-panel glass-card-hover rounded-xl p-6 border border-outline-variant/30 flex flex-col justify-between group relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-[2px] bg-[#06b6d4]/40"></div>
+<div>
+<!-- Top Tag -->
+<div class="flex items-center gap-2 mb-3">
+<span class="w-1.5 h-1.5 rounded-full bg-[#06b6d4]"></span>
+<span class="font-label-code text-xs text-secondary uppercase font-semibold">FINANCE &amp; DATA</span>
+</div>
+<!-- Title -->
+<h4 class="font-title text-title font-bold text-on-surface mb-2 group-hover:text-secondary transition-colors">
+              Multi-Currency Liquidity Forecaster
+            </h4>
+<!-- 1-line Description -->
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5 line-clamp-2">
+              Dynamic cashflow stress-testing simulation engine with real-time FX hedging scenario modeling.
+            </p>
+<!-- Tags -->
+<div class="flex flex-wrap gap-1.5 mb-6">
+<span class="px-2 py-0.5 rounded bg-surface-container-high/40 border border-outline-variant/20 font-label-code text-[11px] text-on-surface-variant">Data Modeling</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high/40 border border-outline-variant/20 font-label-code text-[11px] text-on-surface-variant">D3.js</span>
+</div>
+</div>
+<!-- Arrow Link -->
+<div class="pt-4 border-t border-outline-variant/15 flex justify-end">
+<a class="inline-flex items-center gap-1 font-label-code text-xs text-secondary group-hover:translate-x-0.5 transition-all" href="#spec-forecaster">
+<span>Read Spec</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</div>
+<!-- Live Artifacts Terminal Strip -->
+<div class="mt-16 p-6 rounded-xl bg-surface-container-lowest/60 border border-outline-variant/25 backdrop-blur-md flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-outline-variant/40"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-outline-variant/40"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-outline-variant/40"></span>
+</div>
+<div class="font-label-code text-xs text-on-surface-variant">
+<span class="text-secondary font-semibold">git status:</span> branch <span class="text-on-surface">production-v2.8</span> — Clean tree, 6 artifacts verified
+        </div>
+</div>
+<a class="font-label-code text-xs text-on-surface hover:text-secondary flex items-center gap-1 transition-colors" href="#artifacts">
+<span>Explore Raw Schematics</span>
+<span class="material-symbols-outlined text-[14px]">terminal</span>
+</a>
+</div>
+</main>
+<!-- SHARED COMPONENT: Footer (Rendered via JSON Source of Truth) -->
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant/20 mt-20 relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 max-w-7xl mx-auto gap-4">
+<!-- Brand & Copyright -->
+<div class="flex flex-col sm:flex-row items-center gap-4">
+<div class="font-headline-sm text-headline-sm text-on-surface">
+          ATELIER // 01
+        </div>
+<span class="hidden sm:inline text-outline-variant">|</span>
+<p class="font-label-code text-label-code text-on-surface-variant text-center sm:text-left">
+          © 2025 ATELIER. Crafted with precision &amp; optical refraction.
+        </p>
+</div>
+<!-- Footer Links Array -->
+<div class="flex items-center gap-6 font-label-code text-label-code">
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200 transition-opacity hover:opacity-80" href="#source">
+          Source
+        </a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200 transition-opacity hover:opacity-80" href="#colophon">
+          Colophon
+        </a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200 transition-opacity hover:opacity-80" href="#privacy">
+          Privacy
+        </a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200 transition-opacity hover:opacity-80" href="#index">
+          Index
+        </a>
+</div>
+</div>
+</footer>
+</body></html>

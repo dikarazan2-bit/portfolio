@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ATELIER // 01 — Portfolio Hero</title>
+<!-- Typography: Bricolage Grotesque, DM Sans, JetBrains Mono -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;700;800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;500;600;700;1,400&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined (Literal transcription requirement) -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration Verbatim from Spec -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#ffdad6",
+            "on-secondary": "#003640",
+            "on-primary": "#1000a9",
+            "surface-bright": "#343949",
+            "surface-tint": "#c0c1ff",
+            "on-surface-variant": "#c7c4d7",
+            "surface-container-lowest": "#090e1c",
+            "error-container": "#93000a",
+            "primary-fixed": "#e1e0ff",
+            "secondary": "#4cd7f6",
+            "on-tertiary-fixed-variant": "#5516be",
+            "surface-container-highest": "#2f3445",
+            "secondary-fixed-dim": "#4cd7f6",
+            "surface-dim": "#0e1322",
+            "on-tertiary": "#3c0091",
+            "on-primary-fixed": "#07006c",
+            "tertiary-container": "#a078ff",
+            "on-tertiary-container": "#340080",
+            "secondary-container": "#03b5d3",
+            "primary": "#c0c1ff",
+            "inverse-surface": "#dee1f7",
+            "background": "#0e1322",
+            "outline-variant": "#464554",
+            "secondary-fixed": "#acedff",
+            "on-secondary-fixed": "#001f26",
+            "tertiary-fixed": "#e9ddff",
+            "surface-container-high": "#25293a",
+            "inverse-primary": "#494bd6",
+            "on-background": "#dee1f7",
+            "surface-container-low": "#161b2b",
+            "primary-fixed-dim": "#c0c1ff",
+            "primary-container": "#8083ff",
+            "on-secondary-container": "#00424e",
+            "inverse-on-surface": "#2b3040",
+            "on-error": "#690005",
+            "surface-variant": "#2f3445",
+            "outline": "#908fa0",
+            "on-surface": "#dee1f7",
+            "surface-container": "#1a1f2f",
+            "on-primary-container": "#0d0096",
+            "error": "#ffb4ab",
+            "on-tertiary-fixed": "#23005c",
+            "tertiary-fixed-dim": "#d0bcff",
+            "on-primary-fixed-variant": "#2f2ebe",
+            "on-secondary-fixed-variant": "#004e5c",
+            "tertiary": "#d0bcff",
+            "surface": "#0e1322"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.5rem",
+            "space-xl": "2rem",
+            "margin-mobile": "1.25rem",
+            "space-md": "1rem",
+            "space-2xl": "3rem",
+            "gutter-mobile": "1rem",
+            "margin": "4rem",
+            "gutter": "1.5rem",
+            "space-lg": "1.5rem",
+            "margin-tablet": "2rem",
+            "space-sm": "0.75rem",
+            "space-3xl": "4.5rem"
+          },
+          "fontFamily": {
+            "label-code": ["JetBrains Mono"],
+            "title": ["DM Sans"],
+            "headline-sm": ["Bricolage Grotesque"],
+            "display-mobile": ["Bricolage Grotesque"],
+            "display": ["Bricolage Grotesque"],
+            "body-lg": ["DM Sans"],
+            "headline-md-mobile": ["Bricolage Grotesque"],
+            "body-md": ["DM Sans"],
+            "label-caps": ["JetBrains Mono"],
+            "body-sm": ["DM Sans"],
+            "headline-lg": ["Bricolage Grotesque"],
+            "headline-md": ["Bricolage Grotesque"],
+            "headline-lg-mobile": ["Bricolage Grotesque"]
+          },
+          "fontSize": {
+            "label-code": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "title": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-sm": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "display-mobile": ["48px", { "lineHeight": "54px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "display": ["80px", { "lineHeight": "88px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "headline-md": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.025em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    @keyframes floatCard {
+      0%, 100% {
+        transform: rotate(8deg) translateY(0px);
+      }
+      50% {
+        transform: rotate(6.5deg) translateY(-14px);
+      }
+    }
+    .animate-float-card {
+      animation: floatCard 6s ease-in-out infinite;
+    }
+    .grid-dots-pattern {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="bg-[#0a0f1e] text-on-surface antialiased min-h-screen relative overflow-x-hidden selection:bg-primary-container selection:text-white flex flex-col justify-between">
+<!-- ================= AMBIENT ATMOSPHERIC BACKGROUND ================= -->
+<div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+<!-- Top-Right Indigo Glow Orb -->
+<div class="absolute -top-[15%] -right-[10%] w-[650px] h-[650px] rounded-full bg-[#6366f1] opacity-15 blur-[120px]"></div>
+<!-- Bottom-Left Cyan Glow Orb -->
+<div class="absolute -bottom-[10%] -left-[10%] w-[600px] h-[600px] rounded-full bg-secondary opacity-10 blur-[130px]"></div>
+<!-- Architectural Radial Dot Grid Overlay -->
+<div class="absolute inset-0 grid-dots-pattern opacity-60"></div>
+</div>
+<!-- ================= TOP NAVIGATION BAR (Shared Anchor Component) ================= -->
+<header class="fixed top-4 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-7xl rounded-xl z-50 bg-surface-container-low/40 dark:bg-surface-container-low/40 backdrop-blur-md border border-outline-variant/30 shadow-[0_8px_32px_rgba(0,0,0,0.35)]">
+<div class="flex justify-between items-center px-6 py-3 w-full">
+<!-- Brand Logo Anchor -->
+<a class="flex items-center gap-2 group" href="#">
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-white group-hover:text-primary transition-colors">
+          DR<span class="text-[#6366f1]">.</span>
+</span>
+<span class="hidden sm:inline-block font-label-code text-label-code tracking-widest text-on-surface-variant/80 border-l border-outline-variant/40 pl-3 ml-2 uppercase">
+          ATELIER // 01
+        </span>
+</a>
+<!-- Navigation Links Cluster (Desktop) -->
+<nav class="hidden md:flex items-center space-x-7 font-body-md text-body-md">
+<a class="text-secondary dark:text-secondary font-medium hover:text-secondary transition-all duration-300 active:scale-95 transition-transform duration-200" href="#work">Work</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface hover:text-secondary transition-all duration-300 active:scale-95 transition-transform duration-200" href="#systems">Systems</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface hover:text-secondary transition-all duration-300 active:scale-95 transition-transform duration-200" href="#artifacts">Artifacts</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface hover:text-secondary transition-all duration-300 active:scale-95 transition-transform duration-200" href="#about">About</a>
+</nav>
+<!-- Trailing CTAs -->
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center font-label-code text-label-code text-slate-300 hover:text-white px-3 py-1.5 transition-colors duration-200" href="#resume">
+          Resume (PDF)
+        </a>
+<a class="inline-flex items-center justify-center border border-white/20 hover:border-indigo-400 text-white font-title text-body-sm px-5 py-2 rounded-full backdrop-blur-sm bg-white/5 hover:bg-white/10 hover:shadow-[0_0_15px_rgba(99,102,241,0.25)] transition-all duration-300 active:scale-95" href="#contact">
+          Initiate Project
+        </a>
+</div>
+</div>
+</header>
+<!-- ================= MAIN CONTENT: EDITORIAL HERO ================= -->
+<main class="relative z-10 flex-grow flex items-center justify-center pt-28 pb-16 md:py-0 min-h-screen">
+<div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 my-auto">
+<!-- Asymmetrical 12-Column Hero Grid (7 Left / 5 Right ~ 60% / 40%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- LEFT COLUMN: Editorial Typography & Intent (~60%) -->
+<div class="lg:col-span-7 flex flex-col justify-center">
+<!-- Refined Status Pill Badge -->
+<div class="inline-flex items-center self-start gap-2.5 bg-white/5 border border-white/10 px-3.5 py-1.5 rounded-full text-xs font-label-code text-slate-300 tracking-wider shadow-sm backdrop-blur-md mb-8">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500 shadow-[0_0_8px_#10b981]"></span>
+</span>
+<span>Available for opportunities</span>
+</div>
+<!-- Main Headline (Tight Editorial Stacking) -->
+<h1 class="font-headline-lg lg:font-display text-4xl sm:text-6xl lg:text-[76px] leading-[1.05] tracking-tight font-bold text-slate-100 mb-6">
+<span class="block">I bridge the gap</span>
+<span class="block text-slate-300/90 font-medium">between systems,</span>
+<span class="block bg-gradient-to-r from-slate-100 via-secondary to-[#8083ff] bg-clip-text text-transparent">
+              people &amp; pixels.
+            </span>
+</h1>
+<!-- Editorial Subheadline -->
+<p class="font-body-lg text-body-lg text-slate-400 max-w-xl leading-relaxed mb-10">
+            IT Support specialist, accounting mindset, and UI/UX sensibility — I make technology work beautifully for real humans.
+          </p>
+<!-- Action Cluster -->
+<div class="flex flex-wrap items-center gap-4 mb-12">
+<!-- Primary Action with Indigo Aura Glow -->
+<a class="inline-flex items-center justify-center gap-2 bg-[#6366f1] text-white font-title text-body-md px-7 py-3.5 rounded-xl shadow-[0_0_25px_rgba(99,102,241,0.45)] hover:scale-[1.02] hover:shadow-[0_0_35px_rgba(99,102,241,0.6)] active:scale-95 transition-all duration-300 group" href="#work">
+<span>View My Work</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<!-- Secondary Action: Glass Recessed Button -->
+<a class="inline-flex items-center justify-center gap-2 bg-white/5 hover:bg-white/10 border border-white/15 text-slate-200 hover:text-white px-7 py-3.5 rounded-xl backdrop-blur-md active:scale-95 transition-all duration-200" href="#download">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span>
+<span class="font-title text-body-md">Download CV</span>
+</a>
+</div>
+<!-- Quantitative Editorial Metrics Bar -->
+<div class="pt-8 border-t border-white/10 flex flex-wrap items-center gap-8 sm:gap-12">
+<!-- Metric 1 -->
+<div class="flex flex-col">
+<span class="font-label-code text-3xl sm:text-4xl font-extrabold text-indigo-400 tracking-tight">3+</span>
+<span class="font-label-code text-label-caps uppercase tracking-wider text-slate-400 mt-1">Years Experience</span>
+</div>
+<div class="h-10 w-[1px] bg-white/10 hidden sm:block"></div>
+<!-- Metric 2 -->
+<div class="flex flex-col">
+<span class="font-label-code text-3xl sm:text-4xl font-extrabold text-secondary tracking-tight">20+</span>
+<span class="font-label-code text-label-caps uppercase tracking-wider text-slate-400 mt-1">Projects Delivered</span>
+</div>
+<div class="h-10 w-[1px] bg-white/10 hidden sm:block"></div>
+<!-- Metric 3 -->
+<div class="flex flex-col">
+<span class="font-label-code text-3xl sm:text-4xl font-extrabold text-indigo-400 tracking-tight">100%</span>
+<span class="font-label-code text-label-caps uppercase tracking-wider text-slate-400 mt-1">Client Satisfaction</span>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Abstract Architectural Glass Artifact (~40%) -->
+<div class="lg:col-span-5 relative flex items-center justify-center py-8 lg:py-0">
+<!-- Back-Orb Lighting Core -->
+<div class="absolute w-80 h-80 rounded-full bg-gradient-to-tr from-[#6366f1] to-secondary opacity-30 blur-3xl pointer-events-none"></div>
+<!-- Main Floating Glass Panel -->
+<div class="relative w-full max-w-md bg-white/[0.06] backdrop-blur-xl border border-white/15 rounded-3xl p-8 shadow-[0_20px_50px_rgba(0,0,0,0.5),inset_0_1px_0_rgba(255,255,255,0.15)] animate-float-card transition-all duration-500">
+<!-- Window Bar / Header Status -->
+<div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-white/20"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-white/20"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-white/20"></div>
+</div>
+<span class="font-label-code text-label-caps text-secondary/90 tracking-widest uppercase">
+                SYS_ID // 8492-X
+              </span>
+</div>
+<!-- Geometric Avatar Construct: Hexagonal Prismatic Wireframe -->
+<div class="relative w-full aspect-square rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] border border-white/10 flex items-center justify-center overflow-hidden mb-6 p-6 group">
+<!-- Geometric Prism SVG Graphic -->
+<svg class="w-full h-full max-w-[220px] text-white/90 drop-shadow-[0_0_20px_rgba(76,215,246,0.3)] transition-transform duration-700 group-hover:scale-105" fill="none" viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="facetGrad1" x1="50" x2="150" y1="20" y2="180">
+<stop stop-color="#6366f1" stop-opacity="0.8"></stop>
+<stop offset="1" stop-color="#4cd7f6" stop-opacity="0.2"></stop>
+</lineargradient>
+<lineargradient gradientunits="userSpaceOnUse" id="facetGrad2" x1="100" x2="100" y1="20" y2="180">
+<stop stop-color="#4cd7f6" stop-opacity="0.7"></stop>
+<stop offset="1" stop-color="#8083ff" stop-opacity="0.1"></stop>
+</lineargradient>
+</defs>
+<!-- Wireframe Outer Prism -->
+<polygon points="100,20 170,60 170,140 100,180 30,140 30,60" stroke="rgba(255,255,255,0.4)" stroke-dasharray="4 2" stroke-width="1.5"></polygon>
+<!-- Inner Facets with Optical Gradients -->
+<polygon fill="url(#facetGrad1)" points="100,20 100,100 30,60" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"></polygon>
+<polygon fill="url(#facetGrad2)" points="100,20 170,60 100,100" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"></polygon>
+<polygon fill="rgba(99,102,241,0.15)" points="30,60 100,100 30,140" stroke="rgba(255,255,255,0.2)" stroke-width="1"></polygon>
+<polygon fill="rgba(76,215,246,0.15)" points="170,60 170,140 100,100" stroke="rgba(255,255,255,0.2)" stroke-width="1"></polygon>
+<polygon fill="url(#facetGrad1)" points="100,100 170,140 100,180" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"></polygon>
+<polygon fill="url(#facetGrad2)" points="100,100 100,180 30,140" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"></polygon>
+<!-- Center Core Node -->
+<circle class="animate-pulse" cx="100" cy="100" fill="#ffffff" r="4"></circle>
+<circle cx="100" cy="100" r="12" stroke="#4cd7f6" stroke-opacity="0.6" stroke-width="0.75"></circle>
+</svg>
+<!-- Technical Scanlines & Grid Coordinates -->
+<div class="absolute bottom-3 left-4 font-label-code text-[10px] text-slate-400/80">
+                LOC: 37.7749° N, 122.4194° W
+              </div>
+<div class="absolute top-3 right-4 font-label-code text-[10px] text-secondary/70">
+                LUMEN // 0.941
+              </div>
+</div>
+<!-- Terminal Metadata Metrics -->
+<div class="space-y-2 font-label-code text-label-code">
+<div class="flex items-center justify-between text-slate-300">
+<span class="text-slate-400">OPERATING_SYSTEM</span>
+<span class="text-white">UNIX // HYBRID_CORE</span>
+</div>
+<div class="flex items-center justify-between text-slate-300">
+<span class="text-slate-400">LATENCY_INDEX</span>
+<span class="text-emerald-400 flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                  12ms (NOMINAL)
+                </span>
+</div>
+</div>
+</div>
+<!-- Orbitally Positioned Floating Mini Badges -->
+<!-- Mini Badge 1: React -->
+<div class="absolute -top-4 -left-4 z-20 bg-white/10 backdrop-blur-md border border-white/20 text-xs font-label-code text-slate-200 px-3.5 py-1.5 rounded-full shadow-[0_10px_20px_rgba(0,0,0,0.3)] flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_#4cd7f6]"></span>
+<span>React</span>
+</div>
+<!-- Mini Badge 2: Figma -->
+<div class="absolute top-1/4 -right-6 z-20 bg-white/10 backdrop-blur-md border border-white/20 text-xs font-label-code text-slate-200 px-3.5 py-1.5 rounded-full shadow-[0_10px_20px_rgba(0,0,0,0.3)] flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#a078ff] shadow-[0_0_8px_#a078ff]"></span>
+<span>Figma</span>
+</div>
+<!-- Mini Badge 3: SQL -->
+<div class="absolute -bottom-4 left-6 z-20 bg-white/10 backdrop-blur-md border border-white/20 text-xs font-label-code text-slate-200 px-3.5 py-1.5 rounded-full shadow-[0_10px_20px_rgba(0,0,0,0.3)] flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#6366f1] shadow-[0_0_8px_#6366f1]"></span>
+<span>SQL</span>
+</div>
+<!-- Mini Badge 4: ITIL -->
+<div class="absolute bottom-16 -right-5 z-20 bg-white/10 backdrop-blur-md border border-white/20 text-xs font-label-code text-slate-200 px-3.5 py-1.5 rounded-full shadow-[0_10px_20px_rgba(0,0,0,0.3)] flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span>
+<span>ITIL</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- ================= FOOTER (Shared Anchor Component) ================= -->
+<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/20 relative z-20">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 max-w-7xl mx-auto gap-4 font-label-code text-label-code">
+<!-- Footer Copyright Identity -->
+<div class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant">
+<span class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface font-bold">ATELIER // 01</span>
+<span class="hidden sm:inline text-outline-variant">|</span>
+<span class="text-xs text-on-surface-variant/70">
+          © 2025 ATELIER. Crafted with precision &amp; optical refraction.
+        </span>
+</div>
+<!-- Footer Structural Links -->
+<div class="flex items-center space-x-6 text-on-surface-variant dark:text-on-surface-variant">
+<a class="hover:text-secondary dark:hover:text-secondary transition-colors duration-200 hover:opacity-80" href="#source">Source</a>
+<a class="hover:text-secondary dark:hover:text-secondary transition-colors duration-200 hover:opacity-80" href="#colophon">Colophon</a>
+<a class="hover:text-secondary dark:hover:text-secondary transition-colors duration-200 hover:opacity-80" href="#privacy">Privacy</a>
+<a class="text-primary dark:text-primary hover:text-secondary transition-colors duration-200 hover:opacity-80" href="#index">Index</a>
+</div>
+</div>
+</footer>
+</body></html>

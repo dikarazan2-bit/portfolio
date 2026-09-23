@@ -1,0 +1,175 @@
+{
+  "colorMode": "DARK",
+  "font": "BRICOLAGE_GROTESQUE",
+  "roundness": "ROUND_EIGHT",
+  "customColor": "#6366f1",
+  "headlineFont": "BRICOLAGE_GROTESQUE",
+  "bodyFont": "DM_SANS",
+  "labelFont": "JETBRAINS_MONO",
+  "namedColors": {
+    "primary_fixed_dim": "#c0c1ff",
+    "surface_container": "#1a1f2f",
+    "surface_container_low": "#161b2b",
+    "inverse_primary": "#494bd6",
+    "tertiary_fixed_dim": "#d0bcff",
+    "surface_variant": "#2f3445",
+    "error_container": "#93000a",
+    "on_primary": "#1000a9",
+    "error": "#ffb4ab",
+    "surface_dim": "#0e1322",
+    "secondary": "#4cd7f6",
+    "on_primary_container": "#0d0096",
+    "on_secondary_fixed_variant": "#004e5c",
+    "inverse_on_surface": "#2b3040",
+    "tertiary_fixed": "#e9ddff",
+    "surface_container_highest": "#2f3445",
+    "primary_fixed": "#e1e0ff",
+    "secondary_container": "#03b5d3",
+    "tertiary": "#d0bcff",
+    "surface_container_high": "#25293a",
+    "on_tertiary_fixed_variant": "#5516be",
+    "background": "#0e1322",
+    "outline": "#908fa0",
+    "on_error_container": "#ffdad6",
+    "outline_variant": "#464554",
+    "on_tertiary": "#3c0091",
+    "on_background": "#dee1f7",
+    "on_tertiary_container": "#340080",
+    "secondary_fixed_dim": "#4cd7f6",
+    "primary": "#c0c1ff",
+    "secondary_fixed": "#acedff",
+    "on_tertiary_fixed": "#23005c",
+    "on_primary_fixed": "#07006c",
+    "tertiary_container": "#a078ff",
+    "on_secondary_fixed": "#001f26",
+    "surface_container_lowest": "#090e1c",
+    "primary_container": "#8083ff",
+    "inverse_surface": "#dee1f7",
+    "on_surface_variant": "#c7c4d7",
+    "on_secondary_container": "#00424e",
+    "surface_tint": "#c0c1ff",
+    "surface": "#0e1322",
+    "on_surface": "#dee1f7",
+    "on_secondary": "#003640",
+    "on_primary_fixed_variant": "#2f2ebe",
+    "surface_bright": "#343949",
+    "on_error": "#690005"
+  },
+  "designMd": "---\nname: Luminous Editorial\ncolors:\n  surface: '#0e1322'\n  surface-dim: '#0e1322'\n  surface-bright: '#343949'\n  surface-container-lowest: '#090e1c'\n  surface-container-low: '#161b2b'\n  surface-container: '#1a1f2f'\n  surface-container-high: '#25293a'\n  surface-container-highest: '#2f3445'\n  on-surface: '#dee1f7'\n  on-surface-variant: '#c7c4d7'\n  inverse-surface: '#dee1f7'\n  inverse-on-surface: '#2b3040'\n  outline: '#908fa0'\n  outline-variant: '#464554'\n  surface-tint: '#c0c1ff'\n  primary: '#c0c1ff'\n  on-primary: '#1000a9'\n  primary-container: '#8083ff'\n  on-primary-container: '#0d0096'\n  inverse-primary: '#494bd6'\n  secondary: '#4cd7f6'\n  on-secondary: '#003640'\n  secondary-container: '#03b5d3'\n  on-secondary-container: '#00424e'\n  tertiary: '#d0bcff'\n  on-tertiary: '#3c0091'\n  tertiary-container: '#a078ff'\n  on-tertiary-container: '#340080'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#e1e0ff'\n  primary-fixed-dim: '#c0c1ff'\n  on-primary-fixed: '#07006c'\n  on-primary-fixed-variant: '#2f2ebe'\n  secondary-fixed: '#acedff'\n  secondary-fixed-dim: '#4cd7f6'\n  on-secondary-fixed: '#001f26'\n  on-secondary-fixed-variant: '#004e5c'\n  tertiary-fixed: '#e9ddff'\n  tertiary-fixed-dim: '#d0bcff'\n  on-tertiary-fixed: '#23005c'\n  on-tertiary-fixed-variant: '#5516be'\n  background: '#0e1322'\n  on-background: '#dee1f7'\n  surface-variant: '#2f3445'\ntypography:\n  display:\n    fontFamily: Bricolage Grotesque\n    fontSize: 80px\n    fontWeight: '800'\n    lineHeight: 88px\n    letterSpacing: -0.03em\n  display-mobile:\n    fontFamily: Bricolage Grotesque\n    fontSize: 48px\n    fontWeight: '800'\n    lineHeight: 54px\n    letterSpacing: -0.025em\n  headline-lg:\n    fontFamily: Bricolage Grotesque\n    fontSize: 56px\n    fontWeight: '700'\n    lineHeight: 64px\n    letterSpacing: -0.03em\n  headline-lg-mobile:\n    fontFamily: Bricolage Grotesque\n    fontSize: 36px\n    fontWeight: '700'\n    lineHeight: 42px\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: Bricolage Grotesque\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 48px\n    letterSpacing: -0.025em\n  headline-md-mobile:\n    fontFamily: Bricolage Grotesque\n    fontSize: 28px\n    fontWeight: '700'\n    lineHeight: 34px\n    letterSpacing: -0.02em\n  headline-sm:\n    fontFamily: Bricolage Grotesque\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n    letterSpacing: -0.02em\n  title:\n    fontFamily: DM Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n    letterSpacing: -0.01em\n  body-lg:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n    letterSpacing: 0em\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 26px\n    letterSpacing: 0em\n  body-sm:\n    fontFamily: DM Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 22px\n    letterSpacing: 0em\n  label-code:\n    fontFamily: JetBrains Mono\n    fontSize: 13px\n    fontWeight: '500'\n    lineHeight: 18px\n    letterSpacing: 0.02em\n  label-caps:\n    fontFamily: JetBrains Mono\n    fontSize: 11px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.08em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  gutter: 1.5rem\n  gutter-mobile: 1rem\n  margin: 4rem\n  margin-tablet: 2rem\n  margin-mobile: 1.25rem\n  space-xs: 0.5rem\n  space-sm: 0.75rem\n  space-md: 1rem\n  space-lg: 1.5rem\n  space-xl: 2rem\n  space-2xl: 3rem\n  space-3xl: 4.5rem\n---\n\n## Brand & Style\n\nThis design system delivers an elevated, dark-mode-first digital atelier for senior designers, creative engineers, and technical leaders. The aesthetic merges the sharp editorial rigor of print typography with cutting-edge optical glass physics. It establishes an immersive, anti-generic personal presence that feels authored rather than assembled.\n\nKey creative philosophies:\n- **Atmospheric Depth:** Visual layers emerge from deep midnight gradients through luminous refraction and variable diffusion instead of flat card containers.\n- **Editorial Contrast:** Expressive, tightly tracked display typography sets an uncompromising tone, offset by precise geometric sans body copy and technical monospaced indices.\n- **Controlled Luminescence:** Color is deployed as light—subtle tinted radial glows, edge highlights, and refractive glass panels that respond organically to interaction.\n- **Content Authenticity:** Avoid generic placeholder imagery. Visual assets lean into live interactive code modules, generative ambient canvases, tactile vector artifacts, and typographic scale.\n\n## Colors\n\nThe palette operates under an optical luminescence model where dark spatial planes are illuminated by concentrated spectrum accents.\n\n### Canvas & Backgrounds\n- **Primary Canvas Base:** `#0a0f1e`\n- **Primary Canvas Depth:** `#0d1b2a` (composed as an organic 135-degree radial gradient with anchor points shifted dynamically toward the viewports corners)\n- **Overlay Tints:** `rgba(10, 15, 30, 0.75)` for backdrops behind active sheets and drawer layers.\n\n### Accents & Illumination\n- **Electric Indigo (`#6366f1`):** Primary action vector, interactive focus rings, prominent status indicators, and dominant ambient light sources.\n- **Cyan-Teal (`#06b6d4`):** Secondary accent reserved for live systems, deployment metadata, terminal status metrics, and link decorations.\n- **Soft Violet (`#8b5cf6`):** Tertiary accent for tags, secondary visual anchors, and harmonic chromatic gradients when paired with Electric Indigo.\n\n### Glass Surfaces & Translucency\n- **Subtle Surface:** `rgba(255, 255, 255, 0.03)` with `backdrop-filter: blur(12px)` for secondary containers and inactive states.\n- **Default Surface:** `rgba(255, 255, 255, 0.05)` with `backdrop-filter: blur(20px)`.\n- **Raised / Card Surface:** `rgba(255, 255, 255, 0.06)` with `backdrop-filter: blur(16px)`.\n- **Interactive Surface Hover:** `rgba(255, 255, 255, 0.10)`.\n- **Active / Depressed Surface:** `rgba(255, 255, 255, 0.14)`.\n- **Translucent Structural Border:** `rgba(255, 255, 255, 0.12)` for standard boundaries, scaling to `rgba(255, 255, 255, 0.24)` on focus or interactive hover.\n\n### Typography & Iconography\n- **Primary Text:** `#f1f5f9` (Slate 100) — high-contrast clarity for all headings and active states.\n- **Secondary / Body Text:** `#cbd5e1` (Slate 300) — effortless readability against low-opacity frosted surfaces.\n- **Muted / Caption Text:** `#94a3b8` (Slate 400) — secondary metadata, timestamps, and utility indices.\n- **Ghost Text:** `#475569` (Slate 600) — disabled attributes and watermarks.\n\n## Typography\n\nThe typographic strategy balances raw graphic intent with hyper-legibility.\n\n- **Bricolage Grotesque** anchors the editorial identity. Its expressive ink traps and condensed geometric structure provide an immediate visual punch. Display weights must always maintain tight negative letter-spacing (`-0.03em` down to `-0.02em`) to deliver intentional compactness.\n- **DM Sans** delivers neutral, highly legible copy that recedes gracefully against complex blurred glass planes without causing visual strain.\n- **JetBrains Mono** introduces precision engineering aesthetics. Use it for metadata chips, chronological timelines, KPI metrics, terminal blocks, and index tags.\n- Large quantitative proof points (e.g., \"99.9%\", \"10x\", \"01\") must pair display sizing with monospace subtitles to reinforce technical execution.\n\n## Layout & Spacing\n\nThis design system uses an asymmetric 12-column grid balanced on an 8px rhythmic sub-grid.\n\n### Layout Principles\n- **Desktop (1200px+):** 12 columns with 24px (`1.5rem`) gutters and generous 64px (`4rem`) outer margins. Content spreads with deliberate editorial negative space; asymmetrical spans (e.g., 5-column descriptor beside a 7-column interactive preview) disrupt monolithic SaaS grids.\n- **Tablet (768px - 1199px):** 8 columns with 20px gutters and 32px (`2rem`) margins. Multi-column editorial blocks collapse gracefully into 4-column balanced modules.\n- **Mobile (< 768px):** 4 columns with 16px (`1rem`) gutters and 20px (`1.25rem`) margins. Content arranges strictly into vertical flow stacks.\n\n### Internal Spacing Rhythm\n- **Component Padding:** Standard cards utilize `space-2xl` (32px / 2rem) internal padding to maintain breathing room between text and frosted borders.\n- **Hero & Section Breaks:** Sections must use `space-3xl` or double `space-3xl` top/bottom offsets to evoke editorial spread dynamics rather than dense utility dashboards.\n\n## Elevation & Depth\n\nVisual hierarchy does not rely on opaque stacking; instead, it relies on light refraction, chromatic diffusion, and back-surface layering.\n\n### The Glass System\n- **Layer 0 (Base Canvas):** Midnight gradient plane housing ambient radial blurs (color nodes of `#6366f1` and `#06b6d4` set at 15–20% opacity with 120px Gaussian blur).\n- **Layer 1 (Recessed/Passive):** Background chips, code panels, and tab wells. `background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.06);`.\n- **Layer 2 (Primary Glass Cards):** Content panels, project case studies, and navigation bars. `background: rgba(255, 255, 255, 0.06); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.12); box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.10);`.\n- **Layer 3 (Floating Modals & Flyouts):** `background: rgba(255, 255, 255, 0.09); backdrop-filter: blur(24px); border: 1px solid rgba(255, 255, 255, 0.20); box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.20);`.\n\n### Ambient Accent Glows\nInteractive and highlighted components project tinted light onto the plane behind them:\n- **Indigo Aura:** `box-shadow: 0 10px 30px rgba(99, 102, 241, 0.20);`\n- **Cyan Aura:** `box-shadow: 0 10px 30px rgba(6, 182, 212, 0.20);`\n- **Hover Transitions:** All glass card elevation shifts must animate smoothly using a cubic-bezier timing curve (`cubic-bezier(0.16, 1, 0.3, 1)`) across 300ms, lifting 2px along the Y-axis while brightening the frosted surface to `rgba(255, 255, 255, 0.10)`.\n\n## Shapes\n\nThe design system maintains strict geometric harmony: rounded contours counter the sharp mechanical nature of typography and borders.\n\n- **Standard Elements (Buttons, Inputs, Metric Chips, Pills):** 8px border-radius (`rounded-md`). Creates concise, clickable entities that read as compact physical keys.\n- **Card Containers & Visual Modules:** 16px border-radius (`rounded-lg`). Provides comfortable framing for case studies, media containers, and editorial blocks.\n- **Overlays, Modals & Floating Shelves:** 24px border-radius (`rounded-xl`). Reinforces a soft, lens-like floating presence above the canvas.\n- **Nested Border Curvature Rule:** When placing elements inside parent glass containers, maintain concentricity: child border radius equals parent radius minus internal padding.\n\n## Components\n\n### Buttons\n- **Primary Action:** Solid electric indigo background (`#6366f1`) with primary white text (`#ffffff`), 8px corner radius, font: `DM Sans` Medium (15px). Height: 44px. Box shadow: `0 10px 24px rgba(99, 102, 241, 0.25)`. Hover state triggers scale `1.01` and an elevated glow shadow (`0 14px 32px rgba(99, 102, 241, 0.40)`).\n- **Secondary Glass Action:** `rgba(255, 255, 255, 0.06)` background with 1px border `rgba(255, 255, 255, 0.14)`. Text: `#f1f5f9`. Hover shifts background to `rgba(255, 255, 255, 0.12)` and border to `rgba(255, 255, 255, 0.25)`.\n- **Tertiary Ghost Action:** Transparent background with no border, muted text `#94a3b8`. Hover transitions to `#f1f5f9` with an underline glow accent.\n\n### Chips & Metadata Tags\n- **Design:** Compact height (26px), 8px corner radius, horizontal padding 10px.\n- **Style:** Mono typography (`label-code`), `rgba(255, 255, 255, 0.04)` background, 1px border `rgba(255, 255, 255, 0.10)`, text color `#cbd5e1`.\n- **Status Indicator:** Features an optional 6px luminous dot with a matching radial pulse (e.g., `#06b6d4` with `box-shadow: 0 0 8px #06b6d4`).\n\n### Cards & Project Showcases\n- **Structure:** 16px corner radius, internal padding of 32px (`space-2xl`). \n- **Surface:** `rgba(255, 255, 255, 0.06)` background with `backdrop-filter: blur(16px)` and border `1px solid rgba(255, 255, 255, 0.12)`.\n- **Internal Spec:** Prominent display of metadata in `JetBrains Mono` at the card top, followed by `headline-sm` title, rich editorial description in `body-md`, and live anchor links at the footer.\n- **Top Border Specular Highlight:** Inset shadow `inset 0 1px 0 rgba(255, 255, 255, 0.12)` simulates light catching the top beveled edge of cut glass.\n\n### Input Fields & Controls\n- **Text Inputs:** Height 48px, 8px radius, `rgba(255, 255, 255, 0.03)` surface with 1px `rgba(255, 255, 255, 0.12)` border. Text in `#f1f5f9`, placeholder in `#475569`. Focus state applies a 1px border `#6366f1` and an outer glow `0 0 0 3px rgba(99, 102, 241, 0.20)`.\n- **Checkboxes & Radios:** 18px dimensions, 4px radius (checkbox) or 50% pill (radio). Inactive: transparent with 1.5px `rgba(255, 255, 255, 0.25)` border. Checked: `#6366f1` fill with crisp white check/pip icon and subtle indigo aura glow.\n\n### Lists & Activity Feeds\n- **Style:** Borderless rows separated by `1px solid rgba(255, 255, 255, 0.06)` horizontal dividing rules.\n- **Hover:** Entire row transitions to `rgba(255, 255, 255, 0.03)` on hover with an indented 4px primary-accent indicator bar on the far-left border.\n\n### Portfolio-Specific Components\n- **Code Artifacts Panel:** Dark glass terminal frame with faux macOS traffic light buttons (`rgba(255, 255, 255, 0.15)`), active syntax highlighting using secondary and tertiary accents against deep canvas tones.\n- **Metric Anchor:** Standalone numerical blocks displaying a massive numeric KPI in `Bricolage Grotesque` Display size with a low-opacity trailing label in `JetBrains Mono`.",
+  "colorVariant": "FIDELITY",
+  "overridePrimaryColor": "#6366f1",
+  "overrideSecondaryColor": "#06b6d4",
+  "overrideTertiaryColor": "#8b5cf6",
+  "overrideNeutralColor": "#0a0f1e",
+  "spacingScale": 2,
+  "typography": {
+    "label-code": {
+      "fontFamily": "JetBrains Mono",
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "lineHeight": "18px",
+      "letterSpacing": "0.02em"
+    },
+    "label-caps": {
+      "fontFamily": "JetBrains Mono",
+      "fontSize": "11px",
+      "fontWeight": "600",
+      "lineHeight": "16px",
+      "letterSpacing": "0.08em"
+    },
+    "body-sm": {
+      "fontFamily": "DM Sans",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "22px",
+      "letterSpacing": "0em"
+    },
+    "headline-lg-mobile": {
+      "fontFamily": "Bricolage Grotesque",
+      "fontSize": "36px",
+      "fontWeight": "700",
+      "lineHeight": "42px",
+      "letterSpacing": "-0.02em"
+    },
+    "headline-sm": {
+      "fontFamily": "Bricolage Grotesque",
+      "fontSize": "28px",
+      "fontWeight": "600",
+      "lineHeight": "36px",
+      "letterSpacing": "-0.02em"
+    },
+    "body-md": {
+      "fontFamily": "DM Sans",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "26px",
+      "letterSpacing": "0em"
+    },
+    "display-mobile": {
+      "fontFamily": "Bricolage Grotesque",
+      "fontSize": "48px",
+      "fontWeight": "800",
+      "lineHeight": "54px",
+      "letterSpacing": "-0.025em"
+    },
+    "headline-lg": {
+      "fontFamily": "Bricolage Grotesque",
+      "fontSize": "56px",
+      "fontWeight": "700",
+      "lineHeight": "64px",
+      "letterSpacing": "-0.03em"
+    },
+    "headline-md-mobile": {
+      "fontFamily": "Bricolage Grotesque",
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "lineHeight": "34px",
+      "letterSpacing": "-0.02em"
+    },
+    "body-lg": {
+      "fontFamily": "DM Sans",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "28px",
+      "letterSpacing": "0em"
+    },
+    "headline-md": {
+      "fontFamily": "Bricolage Grotesque",
+      "fontSize": "40px",
+      "fontWeight": "700",
+      "lineHeight": "48px",
+      "letterSpacing": "-0.025em"
+    },
+    "display": {
+      "fontFamily": "Bricolage Grotesque",
+      "fontSize": "80px",
+      "fontWeight": "800",
+      "lineHeight": "88px",
+      "letterSpacing": "-0.03em"
+    },
+    "title": {
+      "fontFamily": "DM Sans",
+      "fontSize": "20px",
+      "fontWeight": "600",
+      "lineHeight": "28px",
+      "letterSpacing": "-0.01em"
+    }
+  },
+  "spacing": {
+    "margin-tablet": "2rem",
+    "space-sm": "0.75rem",
+    "margin": "4rem",
+    "space-xl": "2rem",
+    "space-xs": "0.5rem",
+    "space-3xl": "4.5rem",
+    "gutter": "1.5rem",
+    "space-md": "1rem",
+    "space-2xl": "3rem",
+    "margin-mobile": "1.25rem",
+    "gutter-mobile": "1rem",
+    "space-lg": "1.5rem"
+  },
+  "headlineFontFamily": "Bricolage Grotesque",
+  "bodyFontFamily": "DM Sans",
+  "labelFontFamily": "JetBrains Mono"
+}
