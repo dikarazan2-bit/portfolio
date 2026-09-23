@@ -161,6 +161,66 @@ export const certifications = [
 export const projects = [
   {
     id: "proj-1",
+    title: "Aoka Distribution & FIFO ERP System",
+    subtitle: "Enterprise Bakery Distribution & Inventory Management",
+    category: "finance",
+    tags: ["Laravel 12", "FIFO Batch", "Stock Opname", "AR Receivables", "Tailwind"],
+    description: "Sistem ERP komprehensif untuk distribusi roti Aoka (Arra Niaga). Mengelola antrean batch FIFO otomatis, harga tiering toko mitra, monitoring piutang, retur barang, stock opname nir-selisih, hingga katalog e-commerce terintegrasi Midtrans.",
+    metrics: [
+      { label: "Batch Accuracy", value: "100% FIFO" },
+      { label: "Stock Opname", value: "<0.1% Discrepancy" }
+    ],
+    highlights: ["Otomasi alur batch First-In First-Out", "Manajemen plafon piutang toko mitra", "Laporan laba bersih & biaya operasional"],
+    githubUrl: "https://github.com/dikarazan/aoka-distribution-erp",
+    demoUrl: "#contact"
+  },
+  {
+    id: "proj-2",
+    title: "Iron Vault Gym — Management & Booking System",
+    subtitle: "Modern Fitness Club Platform & Member Portal",
+    category: "systems",
+    tags: ["Next.js 14", "TypeScript", "Tailwind CSS", "Midtrans Payment", "Portal Member"],
+    description: "Platform web manajemen gym terpadu bergaya brutalist modern. Dilengkapi live telemetry stats fasilitas, modul booking kelas terjadwal, portal profil & perpanjangan member, serta konsol staf command dashboard.",
+    metrics: [
+      { label: "Architecture", value: "Next.js 14" },
+      { label: "Routes Built", value: "24/24 Routes" }
+    ],
+    highlights: ["Sistem reservasi kelas mingguan realtime", "Staff admin live capacity tracker", "Integrasi payment gateway Midtrans"],
+    githubUrl: "https://github.com/dikarazan/iron-vault-gym",
+    demoUrl: "#contact"
+  },
+  {
+    id: "proj-3",
+    title: "Zenitha — POS, Reservation & Ledger System",
+    subtitle: "Point of Sales & Comprehensive Business Bookkeeping",
+    category: "finance",
+    tags: ["Laravel", "Point of Sale", "Ledger Accounting", "Reservation", "Analytics"],
+    description: "Aplikasi kasir (POS), pencatatan transaksi pembelian/penjualan, manajemen reservasi pelanggan, serta pembukuan laporan pendapatan dan pengeluaran operasional dengan kalkulasi laba rugi otomatis.",
+    metrics: [
+      { label: "Financial Log", value: "Realtime" },
+      { label: "Audit Precision", value: "99.9%" }
+    ],
+    highlights: ["Pencatatan kas masuk & kas keluar otomatis", "Alur reservasi & penjadwalan layanan", "Laporan keuangan komparatif bulanan"],
+    githubUrl: "https://github.com/dikarazan/zenitha-pos-system",
+    demoUrl: "#contact"
+  },
+  {
+    id: "proj-4",
+    title: "Luminous Editorial — Glassmorphism Portfolio",
+    subtitle: "Modern Digital Atelier Design Implementation",
+    category: "design",
+    tags: ["React 18", "Vite", "Tailwind CSS", "Optical Physics", "Mobile First"],
+    description: "Website portofolio yang menerapkan prinsip optical glass physics, diffuse midnight gradient orbs, font Bricolage Grotesque, diagram konvergensi tri-axis responsif, dan layout asimetris editorial.",
+    metrics: [
+      { label: "Performance Score", value: "100" },
+      { label: "Design System", value: "Luminous Editorial" }
+    ],
+    highlights: ["Dynamic blur & ambient light canvas", "Interactive Tri-Axis Venn Diagram", "Seamless touch-optimized mobile flow"],
+    githubUrl: "https://github.com/dikarazan/portfolio",
+    demoUrl: "#hero"
+  },
+  {
+    id: "proj-5",
     title: "Financial Ledger & AR Management Portal",
     subtitle: "Enterprise Account Receivable Reconciliation Module",
     category: "finance",
@@ -175,22 +235,7 @@ export const projects = [
     demoUrl: "#contact"
   },
   {
-    id: "proj-2",
-    title: "Warehouse Stock Opname & Inventory Controller",
-    subtitle: "Sistem Administrasi Arra Niaga",
-    category: "systems",
-    tags: ["Stock Management", "Inventory Opname", "Data Integrity", "Automation"],
-    description: "Sistem pencatatan logistik keluar-masuk komoditas pangan untuk Arra Niaga. Mengurangi risiko 'dead stock' dan deviasi stok fisik dengan dashboard ringkasan status stok harian.",
-    metrics: [
-      { label: "Stock Accuracy", value: "99.8%" },
-      { label: "Discrepancy", value: "<0.2%" }
-    ],
-    highlights: ["Alert batas minimum stok", "Pencatatan mutasi barang", "Format pelaporan audit harian/mingguan"],
-    githubUrl: "https://github.com/dikarazan/warehouse-inventory-system",
-    demoUrl: "#contact"
-  },
-  {
-    id: "proj-3",
+    id: "proj-6",
     title: "Academic UI/UX Practicum Design System",
     subtitle: "Design System & Figma Component Library",
     category: "design",
@@ -203,51 +248,6 @@ export const projects = [
     highlights: ["Sistem auto-layout fleksibel", "Variabel dark/light mode", "Dokumentasi usability guidelines"],
     githubUrl: "https://github.com/dikarazan/telkom-uiux-design-system",
     demoUrl: "#projects"
-  },
-  {
-    id: "proj-4",
-    title: "Interactive Web Programming Learning Platform",
-    subtitle: "Web Practicum Interactive Module",
-    category: "systems",
-    tags: ["Web Programming", "JavaScript", "Responsive UI", "Student Portal"],
-    description: "Platform praktikum interaktif yang memfasilitasi mahasiswa dalam memahami konsep pemrograman web, pengujian algoritma frontend, serta submisi tugas praktikum terstruktur.",
-    metrics: [
-      { label: "Active Cohort", value: "150+" },
-      { label: "Lab Modules", value: "14 Weeks" }
-    ],
-    highlights: ["Interactive syntax examples", "Responsive grading view", "Clear troubleshooting documentation"],
-    githubUrl: "https://github.com/dikarazan/web-programming-lab",
-    demoUrl: "#contact"
-  },
-  {
-    id: "proj-5",
-    title: "Luminous Editorial — Glassmorphism Portfolio",
-    subtitle: "Modern Digital Atelier Design Implementation",
-    category: "design",
-    tags: ["React", "Tailwind CSS", "Glassmorphism", "CSS Physics"],
-    description: "Website portofolio yang menerapkan prinsip optical glass physics, diffuse midnight gradient orbs, font Bricolage Grotesque, dan layout asimetris editorial 12-kolom.",
-    metrics: [
-      { label: "Performance Score", value: "100" },
-      { label: "Design Fidelity", value: "Pixel-Perfect" }
-    ],
-    highlights: ["Dynamic blur effects", "Interactive Venn diagram", "Seamless mobile experience"],
-    githubUrl: "https://github.com/dikarazan/portfolio",
-    demoUrl: "#hero"
-  },
-  {
-    id: "proj-6",
-    title: "SAP & Excel Accounting Automation Suite",
-    subtitle: "Financial Modeling & Transaction Audit Scripts",
-    category: "finance",
-    tags: ["SAP AC010", "Excel VBA/Formula", "General Ledger", "Audit Scripts"],
-    description: "Rangkaian template dan formula automasi pemrosesan jurnal akuntansi, pemetaan bagan akun (Chart of Accounts), serta validasi saldo buku besar sebelum tutup buku bulanan.",
-    metrics: [
-      { label: "Processing Speed", value: "5x Faster" },
-      { label: "Error Reduction", value: "99.5%" }
-    ],
-    highlights: ["Validasi debet/kredit otomatis", "Dashboard visualisasi rasio keuangan", "Templat rekonsiliasi bank"],
-    githubUrl: "https://github.com/dikarazan/sap-accounting-tools",
-    demoUrl: "#contact"
   }
 ];
 
