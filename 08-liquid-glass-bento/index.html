@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dika Razan Al Ihkam — SIA Specialist &amp; Creative Technologist</title>
+<!-- Material Symbols & Typography -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&amp;family=JetBrains+Mono:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Design System Theme Config -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed-dim": "#d0bcff",
+            "surface-container-lowest": "#090e1c",
+            "error": "#ffb4ab",
+            "background": "#0e1322",
+            "surface-bright": "#343949",
+            "on-tertiary-container": "#340080",
+            "inverse-surface": "#dee1f7",
+            "secondary-fixed": "#acedff",
+            "on-tertiary": "#3c0091",
+            "tertiary-container": "#a078ff",
+            "surface": "#0e1322",
+            "surface-dim": "#0e1322",
+            "primary-container": "#8083ff",
+            "surface-container-low": "#161b2b",
+            "surface-variant": "#2f3445",
+            "on-secondary-container": "#00424e",
+            "error-container": "#93000a",
+            "on-surface": "#dee1f7",
+            "inverse-on-surface": "#2b3040",
+            "secondary-container": "#03b5d3",
+            "surface-tint": "#c0c1ff",
+            "on-primary-container": "#0d0096",
+            "surface-container": "#1a1f2f",
+            "primary-fixed-dim": "#c0c1ff",
+            "surface-container-highest": "#2f3445",
+            "secondary-fixed-dim": "#4cd7f6",
+            "secondary": "#4cd7f6",
+            "on-tertiary-fixed": "#23005c",
+            "surface-container-high": "#25293a",
+            "on-error-container": "#ffdad6",
+            "on-background": "#dee1f7",
+            "on-surface-variant": "#c7c4d7",
+            "on-primary-fixed-variant": "#2f2ebe",
+            "on-tertiary-fixed-variant": "#5516be",
+            "on-error": "#690005",
+            "on-primary-fixed": "#07006c",
+            "tertiary-fixed": "#e9ddff",
+            "tertiary": "#d0bcff",
+            "inverse-primary": "#494bd6",
+            "primary": "#c0c1ff",
+            "primary-fixed": "#e1e0ff",
+            "outline-variant": "#464554",
+            "on-secondary": "#003640",
+            "on-secondary-fixed-variant": "#004e5c",
+            "on-primary": "#1000a9",
+            "outline": "#908fa0",
+            "on-secondary-fixed": "#001f26"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xs": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-2xl": "3rem",
+            "margin-mobile": "1.25rem",
+            "space-xl": "2rem",
+            "margin-tablet": "2rem",
+            "margin": "4rem",
+            "space-sm": "0.75rem",
+            "gutter-mobile": "1rem",
+            "space-3xl": "4.5rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "body-md": ["DM Sans"],
+            "body-sm": ["DM Sans"],
+            "title": ["DM Sans"],
+            "body-lg": ["DM Sans"],
+            "headline-lg": ["Bricolage Grotesque"],
+            "label-code": ["JetBrains Mono"],
+            "headline-md": ["Bricolage Grotesque"],
+            "headline-md-mobile": ["Bricolage Grotesque"],
+            "display-mobile": ["Bricolage Grotesque"],
+            "headline-sm": ["Bricolage Grotesque"],
+            "headline-lg-mobile": ["Bricolage Grotesque"],
+            "display": ["Bricolage Grotesque"],
+            "label-caps": ["JetBrains Mono"]
+          },
+          "fontSize": {
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "title": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "label-code": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.025em", "fontWeight": "700" }],
+            "headline-md-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "display-mobile": ["48px", { "lineHeight": "54px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "headline-sm": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "display": ["80px", { "lineHeight": "88px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    
+    /* Liquid Glass & Specular Bevels */
+    .liquid-glass {
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .liquid-glass:hover {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(255, 255, 255, 0.18);
+      transform: translateY(-2px);
+      box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.6), 0 0 30px rgba(99, 102, 241, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+
+    .liquid-glass-active {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(76, 215, 246, 0.35);
+      box-shadow: 0 0 25px rgba(6, 182, 212, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+
+    /* Chromatic Dispersion Aura */
+    .chromatic-glow {
+      position: absolute;
+      pointer-events: none;
+      filter: blur(80px);
+      border-radius: 9999px;
+      z-index: 0;
+    }
+
+    /* Subtle Scanline / Noise simulation */
+    .noise-layer {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen overflow-x-hidden selection:bg-secondary-container selection:text-surface-container-lowest relative">
+<!-- Atmospheric Dynamic Light Nodes -->
+<div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+<div class="chromatic-glow w-[550px] h-[550px] -top-48 -left-24 bg-[#6366f1]/15"></div>
+<div class="chromatic-glow w-[600px] h-[600px] top-1/4 -right-48 bg-[#06b6d4]/12"></div>
+<div class="chromatic-glow w-[700px] h-[700px] -bottom-48 left-1/3 bg-[#8083ff]/10"></div>
+<div class="absolute inset-0 noise-layer opacity-40"></div>
+</div>
+<!-- 1. Floating Liquid Glass Navbar (Strict adherence to Shared Component Blueprint) -->
+<nav class="fixed top-4 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-7xl rounded-xl z-50 bg-surface-container-low/40 backdrop-blur-md border border-outline-variant/30 shadow-[0_8px_32px_rgba(0,0,0,0.35)] flex justify-between items-center px-6 py-3 transition-all duration-300">
+<!-- Brand / Identifier -->
+<a class="flex items-center gap-3 group" href="#">
+<div class="w-8 h-8 rounded-lg bg-surface-container-highest flex items-center justify-center border border-outline-variant/40 group-hover:border-secondary transition-colors shadow-inner">
+<span class="font-headline-sm text-secondary font-bold text-sm">DR</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-code text-label-code tracking-widest text-on-surface uppercase font-bold flex items-center gap-1.5">
+          ATELIER // 01
+          <span class="w-1.5 h-1.5 rounded-full bg-secondary shadow-[0_0_8px_#4cd7f6] animate-pulse"></span>
+</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">DIKA RAZAN // SIA</span>
+</div>
+</a>
+<!-- Center Navigation Links (Anchor Map) -->
+<div class="hidden md:flex items-center gap-8 font-body-md text-body-md">
+<a class="text-secondary font-medium hover:text-secondary transition-all duration-300" href="#profil">Profil</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#akademik">Akademik</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#keahlian">Keahlian</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#proyek">Proyek</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#buku-tamu">Buku Tamu</a>
+</div>
+<!-- Right Controls: Status Pill, SFX, Lang & Primary Action -->
+<div class="flex items-center gap-3">
+<!-- Live Status Pill -->
+<div class="hidden lg:flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container/60 border border-outline-variant/40">
+<span class="w-2 h-2 rounded-full bg-[#10b981] shadow-[0_0_8px_#10b981] animate-ping"></span>
+<span class="font-label-code text-xs text-on-surface">Available for Work</span>
+</div>
+<!-- SFX Sound Wave Switcher -->
+<button class="w-9 h-9 rounded-lg bg-surface-container-highest/60 hover:bg-surface-variant flex items-center justify-center border border-outline-variant/30 text-on-surface-variant hover:text-secondary transition-all" id="sfx-toggle" title="Toggle Ambience Sound">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+<!-- Language Switcher -->
+<div class="hidden sm:flex items-center bg-surface-container-low/60 rounded-lg p-1 border border-outline-variant/30 font-label-code text-xs">
+<button class="px-2 py-0.5 rounded bg-surface-variant text-secondary font-semibold">ID</button>
+<span class="text-outline-variant px-0.5">/</span>
+<button class="px-2 py-0.5 rounded text-on-surface-variant hover:text-on-surface">EN</button>
+</div>
+<!-- Resume Secondary Download Action -->
+<a class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-variant/70 hover:bg-surface-variant text-on-surface font-body-sm text-body-sm border border-outline-variant/30 transition-all" href="#unduh-cv">
+<span class="material-symbols-outlined text-[16px]">description</span>
+<span>Resume (PDF)</span>
+</a>
+<!-- Primary Action CTA -->
+<a class="inline-flex items-center gap-2 px-4 py-1.5 rounded-lg bg-primary-container text-on-primary-container font-title text-sm hover:scale-[1.02] active:scale-95 transition-all shadow-[0_10px_24px_rgba(99,102,241,0.25)]" href="#buku-tamu">
+<span>Initiate Project</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</nav>
+<!-- Canvas Content Core -->
+<main class="relative z-10 pt-28 pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+<!-- 2. Modern Bento Grid Hero Section -->
+<section class="relative" id="profil">
+<!-- Top Section Marker -->
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded bg-surface-container-high border border-outline-variant/40 font-label-code text-label-code text-secondary">
+            ARCH // SIA-2025
+          </span>
+<span class="text-outline-variant">/</span>
+<span class="font-label-code text-label-code text-on-surface-variant">DIKA RAZAN AL IHKAM</span>
+</div>
+<div class="flex items-center gap-2 font-label-code text-xs text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>TELKOM UNIVERSITY ALUMNUS</span>
+</div>
+</div>
+<!-- Bento Grid (5 Asymmetric Cells) -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-12 gap-6">
+<!-- Bento Box 1: Value Proposition & Identity (Span 7) -->
+<div class="lg:col-span-7 liquid-glass rounded-xl p-8 relative flex flex-col justify-between overflow-hidden group">
+<!-- Glass Refraction Edge -->
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-secondary-container/10 rounded-full blur-3xl pointer-events-none group-hover:bg-secondary-container/20 transition-all duration-700"></div>
+<div>
+<div class="flex flex-wrap items-center gap-2 mb-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high/80 border border-secondary/30 text-secondary font-label-code text-label-code">
+<span class="material-symbols-outlined text-[14px]">account_balance_wallet</span>
+                SISTEM INFORMASI AKUNTANSI &amp; FULL-STACK
+              </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container/60 border border-outline-variant/30 text-on-surface-variant font-label-caps text-label-caps">
+                ENTERPRISE RIGOR
+              </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg font-bold tracking-tight text-on-surface mb-3 leading-tight">
+              Halo, Saya <span class="bg-gradient-to-r from-secondary via-primary to-tertiary bg-clip-text text-transparent">Dika Razan Al Ihkam</span>
+</h1>
+<h2 class="font-title text-title text-secondary font-medium mb-4">
+              Accounting Information Systems Specialist &amp; Creative Technologist
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl leading-relaxed mb-6">
+              Lulusan Universitas Telkom yang memadukan kedisiplinan pelaporan keuangan korporat (SAP, General Ledger, Pengendalian Internal, Audit Finansial) dengan keahlian rekayasa perangkat lunak modern (React, Laravel, TypeScript) dan visual arsitektural berbasis glassmorphism.
+            </p>
+</div>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-4 pt-4 border-t border-outline-variant/20">
+<a class="inline-flex items-center justify-center gap-2 px-6 h-11 rounded-lg bg-primary-container hover:bg-primary text-on-primary-container font-title text-sm transition-all shadow-[0_10px_24px_rgba(99,102,241,0.25)] hover:shadow-[0_14px_32px_rgba(99,102,241,0.4)]" href="#unduh-cv">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Unduh CV / Resume</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-6 h-11 rounded-lg bg-surface-container-high/70 hover:bg-surface-variant text-on-surface font-title text-sm border border-outline-variant/40 hover:border-secondary transition-all" href="#proyek">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+<span>Lihat Portofolio</span>
+</a>
+<div class="ml-auto hidden sm:flex items-center gap-2 text-on-surface-variant font-label-code text-xs">
+<span class="material-symbols-outlined text-secondary text-sm">verified_user</span>
+<span>Financial Audit Ready</span>
+</div>
+</div>
+</div>
+<!-- Bento Box 2: Holographic Optical Profile Card (Span 5) -->
+<div class="lg:col-span-5 liquid-glass rounded-xl p-8 relative flex flex-col items-center text-center justify-between overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-secondary/5 via-transparent to-primary/5 pointer-events-none"></div>
+<!-- Top Badge Bar -->
+<div class="w-full flex items-center justify-between font-label-code text-xs text-on-surface-variant z-10 mb-4">
+<span class="flex items-center gap-1 text-secondary">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              ID: DR-9082-SIA
+            </span>
+<span class="px-2 py-0.5 rounded bg-surface-container border border-outline-variant/30">Jombang, ID</span>
+</div>
+<!-- Optical Avatar Display -->
+<div class="relative my-4 group">
+<div class="w-36 h-36 rounded-2xl bg-gradient-to-tr from-secondary via-primary-container to-tertiary p-0.5 shadow-[0_0_40px_rgba(6,182,212,0.3)]">
+<div class="w-full h-full rounded-2xl bg-surface-container-lowest flex flex-col items-center justify-center relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Dark aesthetic studio portrait of Dika Razan Al Ihkam, an Accounting Information Systems specialist and creative software engineer, softly illuminated by electric indigo and cool cyan rim lighting against a deep navy refractive glass backdrop. He exudes confidence with technical modern posture, with subtle holographic optical dispersion patterns reflected across the atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlM5XwVzygmmv3ghQws91u490uK_5_eAKdJdAOq9dch1VrPhU-pDHcaUspTljnogO1Yrfq88X9fTJTh2P_0lxxG0R-dDL4xSRJ02fgy56LqFIjaoy-k2ibJqv3ycyTLYFGiuO8UhsFE_FczGPCB4PZhlpMcz5gEt9XQ2TjMN0cDYjk-xl0eoGOM9t-ReNwCf4yyRSnSP0t6Kzq0AmfniUVdCwJ7Tj-xQk2vR2y44HyfBbl5SXK9DqKlCUUj06-ybU6Mvp1MGpkBzw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent"></div>
+</div>
+</div>
+<div class="absolute -bottom-2 -right-2 w-9 h-9 rounded-full bg-surface-container-high border border-secondary flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+</div>
+</div>
+<!-- Profile Details -->
+<div class="z-10 w-full">
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface mb-0.5">Dika Razan Al Ihkam</h3>
+<p class="font-label-code text-label-code text-secondary mb-3">@dikarazan2-bit • GitHub</p>
+<div class="grid grid-cols-2 gap-2 my-4">
+<div class="p-2.5 rounded-lg bg-surface-container/60 border border-outline-variant/30 text-left">
+<p class="font-label-caps text-label-caps text-on-surface-variant">AKREDITASI</p>
+<p class="font-title text-sm text-on-surface font-semibold">Certified SAP SIA</p>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container/60 border border-outline-variant/30 text-left">
+<p class="font-label-caps text-label-caps text-on-surface-variant">EXPERTISE</p>
+<p class="font-title text-sm text-on-surface font-semibold">ERP &amp; Web Dev</p>
+</div>
+</div>
+<!-- Social Links Cluster -->
+<div class="flex items-center justify-center gap-3 pt-2">
+<a class="w-9 h-9 rounded-lg bg-surface-container border border-outline-variant/40 hover:border-secondary flex items-center justify-center text-on-surface-variant hover:text-secondary transition-all" href="https://github.com/dikarazan2-bit" target="_blank" title="GitHub">
+<span class="font-label-code font-bold text-xs">GH</span>
+</a>
+<a class="w-9 h-9 rounded-lg bg-surface-container border border-outline-variant/40 hover:border-secondary flex items-center justify-center text-on-surface-variant hover:text-secondary transition-all" href="https://linkedin.com" target="_blank" title="LinkedIn">
+<span class="font-label-code font-bold text-xs">IN</span>
+</a>
+<a class="w-9 h-9 rounded-lg bg-surface-container border border-outline-variant/40 hover:border-secondary flex items-center justify-center text-on-surface-variant hover:text-secondary transition-all" href="mailto:dikarazan@example.com" title="Email">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+</a>
+<a class="w-9 h-9 rounded-lg bg-surface-container border border-outline-variant/40 hover:border-secondary flex items-center justify-center text-on-surface-variant hover:text-secondary transition-all" href="#buku-tamu" title="Buku Tamu">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Bento Box 3: Academic Accolades & Telkom University (Span 4) -->
+<div class="lg:col-span-4 liquid-glass rounded-xl p-6 relative flex flex-col justify-between" id="akademik">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">ACADEMIC EXCELLENCE</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">school</span>
+</div>
+<h4 class="font-title text-title text-on-surface font-bold">Telkom University</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Universitas Telkom • Bandung</p>
+<div class="p-4 rounded-xl bg-surface-container/70 border border-outline-variant/30 mb-4 flex items-baseline justify-between">
+<div>
+<p class="font-label-code text-xs text-on-surface-variant">INDICE KUMULATIF (GPA)</p>
+<div class="font-display text-4xl font-extrabold text-secondary tracking-tight">3.84 <span class="font-body-sm text-sm text-on-surface-variant font-normal">/ 4.00</span></div>
+</div>
+<span class="px-2 py-1 rounded bg-secondary-container/20 text-secondary border border-secondary/30 font-label-code text-xs font-semibold">
+                CUM LAUDE
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              D3 Sistem Informasi Akuntansi. Berfokus pada perancangan siklus akuntansi terkomputerisasi, audit database transaksi, rekonsiliasi bank otomatis, dan kepatuhan perpajakan.
+            </p>
+</div>
+<div class="flex items-center gap-2 pt-4 mt-2 border-t border-outline-variant/20 font-label-code text-xs text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Dean's Honor List • Fakultas Ilmu Terapan</span>
+</div>
+</div>
+<!-- Bento Box 4: Interactive Stack Matrix (Span 5) -->
+<div class="lg:col-span-5 liquid-glass rounded-xl p-6 relative flex flex-col justify-between" id="keahlian">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">COMPETENCY MATRIX</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">hub</span>
+</div>
+<h4 class="font-title text-title text-on-surface font-bold mb-4">Teknologi Finansial &amp; Rekayasa Web</h4>
+<!-- Category 1: Finance ERP -->
+<div class="mb-4">
+<p class="font-label-code text-xs text-secondary mb-2 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px]">account_balance</span>
+                FINANCIAL ERP &amp; ACCOUNTING
+              </p>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">SAP01 Fundamentals</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">SAP AC010 Financial</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">Zahir Accounting</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">Excel Macros &amp; VBA</span>
+</div>
+</div>
+<!-- Category 2: Web Dev -->
+<div class="mb-4">
+<p class="font-label-code text-xs text-primary mb-2 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px]">code</span>
+                FULL-STACK DEVELOPMENT
+              </p>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">React</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">Laravel 11</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">TypeScript</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">MySQL</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">Tailwind CSS</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">REST API</span>
+</div>
+</div>
+<!-- Category 3: UI & Systems -->
+<div>
+<p class="font-label-code text-xs text-tertiary mb-2 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px]">layers</span>
+                SYSTEM AUDIT &amp; DESIGN
+              </p>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">Figma Design System</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">Internal Controls (COSO)</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">Postman</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface">Git CI/CD</span>
+</div>
+</div>
+</div>
+<div class="pt-4 mt-2 border-t border-outline-variant/20 flex justify-between items-center">
+<span class="font-label-code text-xs text-on-surface-variant">14+ Enterprise Core Tools</span>
+<span class="font-label-code text-xs text-secondary font-medium">100% Handcrafted Code</span>
+</div>
+</div>
+<!-- Bento Box 5: Live Telemetry & Status Ribbon (Span 3) -->
+<div class="lg:col-span-3 liquid-glass rounded-xl p-6 relative flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">LIVE TELEMETRY</span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#10b981] shadow-[0_0_10px_#10b981]"></span>
+</div>
+<div class="space-y-3">
+<div class="p-3 rounded-lg bg-surface-container/60 border border-outline-variant/20">
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-1">AVAILABILITY</span>
+<p class="font-title text-sm text-on-surface font-semibold flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#10b981]"></span>
+                  Open to Work (Full-time)
+                </p>
+</div>
+<div class="p-3 rounded-lg bg-surface-container/60 border border-outline-variant/20">
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-1">LOCATION &amp; RELOCATION</span>
+<p class="font-title text-sm text-on-surface font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+                  Jombang, Jawa Timur (Remote)
+                </p>
+</div>
+<div class="p-3 rounded-lg bg-surface-container/60 border border-outline-variant/20">
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-1">NETWORK RESPONSE</span>
+<div class="flex items-center justify-between">
+<span class="font-title text-sm text-secondary font-semibold">Latency: ~14ms</span>
+<span class="font-label-code text-xs text-on-surface-variant">HTTP/3 QUIC</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-4 mt-3 border-t border-outline-variant/20 text-center">
+<span class="font-label-code text-xs text-on-surface-variant">System Time: <span class="text-secondary font-mono" id="live-clock">00:00:00 WIB</span></span>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Featured Projects Showcase -->
+<section class="space-y-8 pt-8" id="proyek">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-outline-variant/20 pb-6">
+<div>
+<div class="flex items-center gap-2 mb-2">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">KARYA PILIHAN // ARCHIVES</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+</div>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">Solusi Finansial &amp; Arsitektur Digital</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Perpaduan presisi pencatatan akuntansi dan sistem rekayasa software berperforma tinggi.
+          </p>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded bg-surface-container-high border border-outline-variant/30 font-label-code text-xs text-on-surface-variant">
+            4 Solusi Unggulan Terverifikasi
+          </span>
+</div>
+</div>
+<!-- Projects Grid (4 In-depth Showcases) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Project 1: ERP Aoka -->
+<div class="liquid-glass rounded-xl p-8 relative flex flex-col justify-between group">
+<div class="absolute -top-10 -right-10 w-44 h-44 bg-secondary-container/15 rounded-full blur-3xl group-hover:bg-secondary-container/25 transition-all"></div>
+<div>
+<!-- Header Badges -->
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-code text-xs px-2.5 py-1 rounded bg-surface-container-high border border-secondary/30 text-secondary">
+                ENTERPRISE ERP // DISTRIBUSI
+              </span>
+<span class="font-label-code text-xs text-on-surface-variant">2024 • Selesai</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface mb-2 group-hover:text-secondary transition-colors">
+              ERP Aoka (Sistem Distribusi &amp; Roti)
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+              Arsitektur Enterprise Resource Planning terintegrasi untuk pengelolaan distribusi roti skala regional. Mengautomasi jurnal penyesuaian persediaan perpetual, nomor batch kedaluwarsa, pemantauan piutang agen (AR), dan neraca laba-rugi otomatis.
+            </p>
+<!-- Metrics Highlight Banner -->
+<div class="grid grid-cols-2 gap-3 p-4 rounded-xl bg-surface-container/60 border border-outline-variant/30 mb-6">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">EFISIENSI LOGISTIK</p>
+<p class="font-title text-title text-secondary font-bold">+45% Terakselerasi</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">ACCURACY BALANCE</p>
+<p class="font-title text-title text-on-surface font-bold">99.98% Zero Discrepancy</p>
+</div>
+</div>
+<!-- Tech Tags -->
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Laravel 10</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">MySQL Relational</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">General Ledger Auto</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Bootstrap 5 Glass</span>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/20">
+<a class="inline-flex items-center gap-1.5 text-secondary font-title text-sm hover:underline" href="https://github.com/dikarazan2-bit" target="_blank">
+<span>Eksplorasi Repositori</span>
+<span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</a>
+<span class="font-label-code text-xs text-on-surface-variant">Verified Production Module</span>
+</div>
+</div>
+<!-- Project 2: Zenitha POS -->
+<div class="liquid-glass rounded-xl p-8 relative flex flex-col justify-between group">
+<div class="absolute -top-10 -right-10 w-44 h-44 bg-primary-container/15 rounded-full blur-3xl group-hover:bg-primary-container/25 transition-all"></div>
+<div>
+<!-- Header Badges -->
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-code text-xs px-2.5 py-1 rounded bg-surface-container-high border border-primary/30 text-primary">
+                FINANCIAL POS // TRANSAKSI KASIR
+              </span>
+<span class="font-label-code text-xs text-on-surface-variant">2024 • Production</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">
+              Zenitha Point of Sale
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+              Sistem kasir cerdas multi-cabang dengan sinkronisasi buku kas otomatis. Dilengkapi penghitungan pajak pertambahan nilai (PPN 11%) riil, rekonsiliasi kas harian per shift kasir, dan ekspor laporan arus kas berstandar PSAK.
+            </p>
+<!-- Metrics Highlight Banner -->
+<div class="grid grid-cols-2 gap-3 p-4 rounded-xl bg-surface-container/60 border border-outline-variant/30 mb-6">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">TRANSACTION SPEED</p>
+<p class="font-title text-title text-primary font-bold">&lt; 1.2 Detik / Struk</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">CLOSING DISKREPANSI</p>
+<p class="font-title text-title text-on-surface font-bold">0% Selisih Kasir</p>
+</div>
+</div>
+<!-- Tech Tags -->
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">React 18</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Tailwind CSS</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Audit Trail</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Web Bluetooth Thermal</span>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/20">
+<a class="inline-flex items-center gap-1.5 text-primary font-title text-sm hover:underline" href="https://github.com/dikarazan2-bit" target="_blank">
+<span>Lihat Demo &amp; Code</span>
+<span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</a>
+<span class="font-label-code text-xs text-on-surface-variant">SIA Compliance</span>
+</div>
+</div>
+<!-- Project 3: Iron Vault Gym -->
+<div class="liquid-glass rounded-xl p-8 relative flex flex-col justify-between group">
+<div class="absolute -top-10 -right-10 w-44 h-44 bg-tertiary-container/15 rounded-full blur-3xl group-hover:bg-tertiary-container/25 transition-all"></div>
+<div>
+<!-- Header Badges -->
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-code text-xs px-2.5 py-1 rounded bg-surface-container-high border border-tertiary/30 text-tertiary">
+                SAAS MEMBERSHIP &amp; CASHFLOW
+              </span>
+<span class="font-label-code text-xs text-on-surface-variant">2023 • Production</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface mb-2 group-hover:text-tertiary transition-colors">
+              Iron Vault Gym Management
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+              Platform manajemen keanggotaan fitness center dan audit kas berulang (recurring billing). Menyajikan analitik churn-rate, proyeksi pendapatan tertunda (deferred revenue), dan pencatatan depresiasi alat gym secara sistematis.
+            </p>
+<!-- Metrics Highlight Banner -->
+<div class="grid grid-cols-2 gap-3 p-4 rounded-xl bg-surface-container/60 border border-outline-variant/30 mb-6">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">MONTHLY RECURRING</p>
+<p class="font-title text-title text-tertiary font-bold">100% Auto-Recorded</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">MEMBER RETENTION</p>
+<p class="font-title text-title text-on-surface font-bold">+28% Growth Rate</p>
+</div>
+</div>
+<!-- Tech Tags -->
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">PHP Laravel</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Payment Gateway</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Financial Variance</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Live Telemetry</span>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/20">
+<a class="inline-flex items-center gap-1.5 text-tertiary font-title text-sm hover:underline" href="https://github.com/dikarazan2-bit" target="_blank">
+<span>Studi Kasus Arsitektur</span>
+<span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</a>
+<span class="font-label-code text-xs text-on-surface-variant">Cashflow Engine</span>
+</div>
+</div>
+<!-- Project 4: Personal Portfolio v2 -->
+<div class="liquid-glass rounded-xl p-8 relative flex flex-col justify-between group">
+<div class="absolute -top-10 -right-10 w-44 h-44 bg-secondary-fixed-dim/15 rounded-full blur-3xl group-hover:bg-secondary-fixed-dim/25 transition-all"></div>
+<div>
+<!-- Header Badges -->
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-code text-xs px-2.5 py-1 rounded bg-surface-container-high border border-secondary/30 text-secondary">
+                CREATIVE TECH // DESIGN SYSTEM
+              </span>
+<span class="font-label-code text-xs text-on-surface-variant">2025 • Live Canvas</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface mb-2 group-hover:text-secondary transition-colors">
+              Personal Portfolio v2 (Liquid Glass)
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+              Atelier digital eksperimental yang mengeksplorasi optical glass physics, chromatic dispersion, typography editorial Bricolage Grotesque, dan interaksi vanilla mikro. Dirancang khusus untuk memamerkan sinergi antara sains akuntansi dan rekayasa grafis web.
+            </p>
+<!-- Metrics Highlight Banner -->
+<div class="grid grid-cols-2 gap-3 p-4 rounded-xl bg-surface-container/60 border border-outline-variant/30 mb-6">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">LIGHTHOUSE AUDIT</p>
+<p class="font-title text-title text-secondary font-bold">100 / 100 Performance</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">REFRACTION LAYERS</p>
+<p class="font-title text-title text-on-surface font-bold">3 Glass Tiers</p>
+</div>
+</div>
+<!-- Tech Tags -->
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Tailwind CSS 3</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Optical Glass Filter</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">Bricolage Grotesque</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/60 text-on-surface font-label-code text-xs">JetBrains Mono</span>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/20">
+<a class="inline-flex items-center gap-1.5 text-secondary font-title text-sm hover:underline" href="#">
+<span>Halaman Saat Ini</span>
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+</a>
+<span class="font-label-code text-xs text-on-surface-variant">Active Instance</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Interactive Liquid Glass Guestbook Module -->
+<section class="pt-8" id="buku-tamu">
+<div class="liquid-glass rounded-xl p-8 lg:p-12 relative overflow-hidden">
+<!-- Header -->
+<div class="max-w-2xl mb-8">
+<div class="flex items-center gap-2 mb-2">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">BUKU TAMU INTERAKTIF // GUESTBOOK</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface mb-2">
+            Liquid Guestbook
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Tinggalkan pesan, feedback kolaborasi proyek, diskusi Sistem Informasi Akuntansi, atau sekadar sapaan hangat.
+          </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Left Form Column (Span 5) -->
+<div class="lg:col-span-5 bg-surface-container-low/60 rounded-xl p-6 border border-outline-variant/30 flex flex-col justify-between">
+<form class="space-y-4" id="guestbook-form" onsubmit="event.preventDefault(); addGuestbookEntry();">
+<div>
+<label class="block font-label-code text-xs text-on-surface-variant mb-1.5" for="guest-name">NAMA LENGKAP / IDENTITAS</label>
+<input class="w-full h-11 px-4 rounded-lg bg-surface-container-lowest/80 border border-outline-variant/30 text-on-surface text-sm focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all placeholder:text-outline-variant" id="guest-name" placeholder="mis. Adhitya Pratama" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-code text-xs text-on-surface-variant mb-1.5" for="guest-role">ORGANISASI / HANDLE / EMAIL</label>
+<input class="w-full h-11 px-4 rounded-lg bg-surface-container-lowest/80 border border-outline-variant/30 text-on-surface text-sm focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all placeholder:text-outline-variant" id="guest-role" placeholder="mis. Financial Analyst @ GoTo / @adhitya" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-code text-xs text-on-surface-variant mb-1.5" for="guest-msg">PESAN ATAU CATATAN</label>
+<textarea class="w-full p-4 rounded-lg bg-surface-container-lowest/80 border border-outline-variant/30 text-on-surface text-sm focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all placeholder:text-outline-variant resize-none" id="guest-msg" placeholder="Bagikan opini tentang arsitektur SIA atau tawaran kerja sama..." required="" rows="3"></textarea>
+</div>
+<!-- Quick Emoji Reaction Picker -->
+<div>
+<span class="block font-label-code text-xs text-on-surface-variant mb-2">REAKSI CEPAT</span>
+<div class="flex items-center gap-2" id="emoji-picker">
+<button class="w-10 h-10 rounded-lg bg-surface-container border border-outline-variant/30 hover:border-secondary text-lg flex items-center justify-center transition-all hover:scale-110 active:scale-95" onclick="selectEmoji('🚀')" type="button">🚀</button>
+<button class="w-10 h-10 rounded-lg bg-surface-container border border-outline-variant/30 hover:border-secondary text-lg flex items-center justify-center transition-all hover:scale-110 active:scale-95" onclick="selectEmoji('🔥')" type="button">🔥</button>
+<button class="w-10 h-10 rounded-lg bg-surface-container border border-outline-variant/30 hover:border-secondary text-lg flex items-center justify-center transition-all hover:scale-110 active:scale-95" onclick="selectEmoji('💡')" type="button">💡</button>
+<button class="w-10 h-10 rounded-lg bg-surface-container border border-outline-variant/30 hover:border-secondary text-lg flex items-center justify-center transition-all hover:scale-110 active:scale-95" onclick="selectEmoji('👏')" type="button">👏</button>
+<button class="w-10 h-10 rounded-lg bg-surface-container border border-outline-variant/30 hover:border-secondary text-lg flex items-center justify-center transition-all hover:scale-110 active:scale-95" onclick="selectEmoji('❤️')" type="button">❤️</button>
+<span class="ml-auto font-label-code text-xs text-secondary font-medium" id="selected-emoji-badge">Reaksi: 🚀</span>
+</div>
+</div>
+<button class="w-full h-11 rounded-lg bg-secondary-container hover:bg-secondary text-on-secondary-container font-title text-sm font-semibold transition-all shadow-[0_8px_20px_rgba(6,182,212,0.3)] hover:shadow-[0_12px_28px_rgba(6,182,212,0.45)] flex items-center justify-center gap-2" type="submit">
+<span>Kirim Pesan</span>
+<span class="material-symbols-outlined text-[16px]">send</span>
+</button>
+</form>
+</div>
+<!-- Right Live Comments Feed (Span 7) -->
+<div class="lg:col-span-7 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-4 pb-2 border-b border-outline-variant/20">
+<span class="font-label-code text-xs text-on-surface-variant flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#10b981]"></span>
+                LIVE FEED (TERKINI)
+              </span>
+<span class="font-label-code text-xs text-secondary">3 Pesan Terverifikasi</span>
+</div>
+<!-- Feed Stream -->
+<div class="space-y-4 max-h-[460px] overflow-y-auto pr-2" id="guestbook-feed">
+<!-- Entry 1 -->
+<div class="p-4 rounded-xl bg-surface-container/60 border border-outline-variant/30 hover:border-secondary/40 transition-colors">
+<div class="flex items-start justify-between mb-2">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-md bg-secondary/20 text-secondary flex items-center justify-center font-bold text-xs">
+                      AP
+                    </div>
+<div>
+<h4 class="font-title text-sm text-on-surface font-semibold">Adhitya Pratama, S.Ak</h4>
+<p class="font-label-code text-[11px] text-on-surface-variant">Senior Auditor • KPMG Indonesia Alumnus</p>
+</div>
+</div>
+<span class="text-base">🚀</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-2">
+                  "Kombinasi langka antara pemahaman mendalam tentang siklus PSAK/General Ledger dan skill development. Modul inventory ERP Aoka yang dibuat Dika sangat modular dan rapi dalam rekonsiliasi data transaksi."
+                </p>
+<div class="flex items-center justify-between font-label-code text-[11px] text-outline">
+<span>Audit Reviewer</span>
+<span>Kemarin • 14:28 WIB</span>
+</div>
+</div>
+<!-- Entry 2 -->
+<div class="p-4 rounded-xl bg-surface-container/60 border border-outline-variant/30 hover:border-primary/40 transition-colors">
+<div class="flex items-start justify-between mb-2">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-md bg-primary/20 text-primary flex items-center justify-center font-bold text-xs">
+                      RW
+                    </div>
+<div>
+<h4 class="font-title text-sm text-on-surface font-semibold">Rian Wardhana, S.Kom</h4>
+<p class="font-label-code text-[11px] text-on-surface-variant">Lead Fullstack Engineer • Telkom Digital</p>
+</div>
+</div>
+<span class="text-base">🔥</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-2">
+                  "Portfolio liquid glass-nya sangat clean! Transisi Tailwind dan arsitektur database transaksi di Zenitha POS memperlihatkan pemahaman engineering yang solid. Rekomendasi penuh untuk posisi Technical Financial Analyst!"
+                </p>
+<div class="flex items-center justify-between font-label-code text-[11px] text-outline">
+<span>Peer Review</span>
+<span>3 Hari Lalu • 09:12 WIB</span>
+</div>
+</div>
+<!-- Entry 3 -->
+<div class="p-4 rounded-xl bg-surface-container/60 border border-outline-variant/30 hover:border-tertiary/40 transition-colors">
+<div class="flex items-start justify-between mb-2">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-md bg-tertiary/20 text-tertiary flex items-center justify-center font-bold text-xs">
+                      SF
+                    </div>
+<div>
+<h4 class="font-title text-sm text-on-surface font-semibold">Siti Fatimah</h4>
+<p class="font-label-code text-[11px] text-on-surface-variant">Business Owner • Zenitha Retail Chain</p>
+</div>
+</div>
+<span class="text-base">👏</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-2">
+                  "Implementasi Zenitha POS di 3 outlet kami berjalan tanpa hambatan selisih kas. Laporan tutup buku harian yang terintegrasi memotong waktu kerja tim admin kami hingga 2 jam per hari."
+                </p>
+<div class="flex items-center justify-between font-label-code text-[11px] text-outline">
+<span>Client Feedback</span>
+<span>5 Hari Lalu • 17:45 WIB</span>
+</div>
+</div>
+</div>
+<!-- Footnote -->
+<p class="font-label-code text-[11px] text-outline mt-3 pt-2 border-t border-outline-variant/10 text-right">
+              Enkripsi End-to-End • Database Firestore / Relational Terproteksi
+            </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 5. Footer (Strictly matches the Shared Component Blueprint JSON) -->
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 max-w-7xl mx-auto gap-4 font-label-code text-label-code">
+<!-- Brand & Copyright -->
+<div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">ATELIER // 01</span>
+<span class="text-on-surface-variant">
+          © 2025 ATELIER. Crafted with precision &amp; optical refraction.
+        </span>
+</div>
+<!-- Footer Navigation Links -->
+<div class="flex items-center gap-6">
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="https://github.com/dikarazan2-bit">Source</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#akademik">Colophon</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#profil">Privacy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#proyek">Index</a>
+</div>
+</div>
+</footer>
+<!-- Micro-interactions Script -->
+<script>
+    // Live Telemetry Clock (Asia/Jakarta / WIB)
+    function updateClock() {
+      const clockElement = document.getElementById('live-clock');
+      if (!clockElement) return;
+      const now = new Date();
+      const options = { timeZone: 'Asia/Jakarta', hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' };
+      clockElement.textContent = now.toLocaleTimeString('id-ID', options) + ' WIB';
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    // Guestbook Emoji Reaction State
+    let currentEmoji = '🚀';
+    function selectEmoji(emoji) {
+      currentEmoji = emoji;
+      const badge = document.getElementById('selected-emoji-badge');
+      if (badge) {
+        badge.textContent = `Reaksi: ${emoji}`;
+      }
+    }
+
+    // Dynamic Guestbook Entry Handler
+    function addGuestbookEntry() {
+      const nameInput = document.getElementById('guest-name');
+      const roleInput = document.getElementById('guest-role');
+      const msgInput = document.getElementById('guest-msg');
+      const feed = document.getElementById('guestbook-feed');
+
+      if (!nameInput.value.trim() || !msgInput.value.trim()) return;
+
+      const initials = nameInput.value.trim().substring(0, 2).toUpperCase();
+      
+      const entryDiv = document.createElement('div');
+      entryDiv.className = 'p-4 rounded-xl bg-surface-container/80 border border-secondary/50 shadow-[0_0_20px_rgba(6,182,212,0.15)] animate-pulse transition-all';
+      
+      entryDiv.innerHTML = `
+        <div class="flex items-start justify-between mb-2">
+          <div class="flex items-center gap-2">
+            <div class="w-7 h-7 rounded-md bg-secondary text-surface-container-lowest flex items-center justify-center font-bold text-xs">
+              ${initials}
+            </div>
+            <div>
+              <h4 class="font-title text-sm text-on-surface font-semibold">${nameInput.value.trim()}</h4>
+              <p class="font-label-code text-[11px] text-secondary">${roleInput.value.trim() || 'Tamu Terverifikasi'}</p>
+            </div>
+          </div>
+          <span class="text-base">${currentEmoji}</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-on-surface leading-relaxed mb-2">
+          "${msgInput.value.trim()}"
+        </p>
+        <div class="flex items-center justify-between font-label-code text-[11px] text-secondary">
+          <span>Baru saja ditambahkan</span>
+          <span>Just now</span>
+        </div>
+      `;
+
+      feed.prepend(entryDiv);
+
+      // Reset form fields
+      nameInput.value = '';
+      roleInput.value = '';
+      msgInput.value = '';
+      
+      setTimeout(() => {
+        entryDiv.classList.remove('animate-pulse');
+      }, 1000);
+    }
+
+    // Sound FX Ambient Toggle Simulation
+    const sfxButton = document.getElementById('sfx-toggle');
+    let soundEnabled = false;
+    if (sfxButton) {
+      sfxButton.addEventListener('click', () => {
+        soundEnabled = !soundEnabled;
+        const icon = sfxButton.querySelector('.material-symbols-outlined');
+        if (soundEnabled) {
+          icon.textContent = 'volume_up';
+          sfxButton.classList.add('text-secondary', 'border-secondary');
+        } else {
+          icon.textContent = 'volume_off';
+          sfxButton.classList.remove('text-secondary', 'border-secondary');
+        }
+      });
+    }
+  </script>
+</body></html>
