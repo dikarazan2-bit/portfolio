@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowUpRight, Download, Github, Volume2, VolumeX, Sparkles } from 'lucide-react';
+import { Menu, X, Download, Github, Volume2, VolumeX } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { personalInfo } from '../data/portfolioData';
 import { useLanguage } from '../context/LanguageContext';
@@ -7,7 +7,6 @@ import { soundEngine } from '../utils/audio';
 
 export default function Navbar({ onDownloadCv }) {
   const { language, toggleLanguage, t } = useLanguage();
-  const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('hero');
   const [soundActive, setSoundActive] = useState(!soundEngine.isMuted);
@@ -21,9 +20,7 @@ export default function Navbar({ onDownloadCv }) {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 40);
-
-      const sections = ['hero', 'academic', 'skills-matrix', 'projects', 'experience', 'guestbook'];
+      const sections = ['hero', 'projects', 'skills-matrix', 'guestbook', 'contact'];
       const scrollPosition = window.scrollY + 200;
 
       for (const section of sections) {
@@ -59,46 +56,38 @@ export default function Navbar({ onDownloadCv }) {
   };
 
   const navLinks = [
-    { name: t.nav.profile, href: '#hero', id: 'hero' },
-    { name: t.nav.academic, href: '#academic', id: 'academic' },
-    { name: t.nav.skills, href: '#skills-matrix', id: 'skills-matrix' },
+    { name: t.nav.about, href: '#hero', id: 'hero' },
     { name: t.nav.projects, href: '#projects', id: 'projects' },
-    { name: t.nav.experience, href: '#experience', id: 'experience' },
+    { name: t.nav.skills, href: '#skills-matrix', id: 'skills-matrix' },
     { name: t.nav.guestbook, href: '#guestbook', id: 'guestbook' },
+    { name: t.nav.contact, href: '#contact', id: 'contact' },
   ];
 
   return (
-    <header className="fixed top-3 sm:top-4 left-1/2 -translate-x-1/2 w-[calc(100%-1.25rem)] sm:w-[calc(100%-2rem)] max-w-7xl rounded-2xl z-50 transition-all duration-300 bg-[#0a0f1e]/75 backdrop-blur-2xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.5),inset_0_1px_0_rgba(255,255,255,0.14)]">
+    <header className="fixed top-3 sm:top-4 left-1/2 -translate-x-1/2 w-[calc(100%-1.5rem)] sm:w-[calc(100%-2.5rem)] max-w-6xl rounded-2xl z-50 transition-all duration-300 bg-[#0a0f1e]/80 backdrop-blur-2xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.5),inset_0_1px_0_rgba(255,255,255,0.12)]">
       <div className="flex justify-between items-center px-4 sm:px-6 py-2.5 sm:py-3 w-full">
         
-        {/* Brand Logo Anchor */}
+        {/* ================= BRAND LOGO (CLEAN & CLICKABLE) ================= */}
         <a 
           href="#hero" 
           onClick={() => soundEngine.playClick()}
           className="flex items-center gap-2.5 group"
+          title="Ke Beranda"
         >
-          <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-br from-indigo-500 via-cyan-400 to-purple-500 p-[1px] shadow-[0_0_15px_rgba(6,182,212,0.4)] group-hover:scale-105 transition-transform">
+          <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-cyan-400 via-indigo-500 to-purple-500 p-[1px] shadow-[0_0_15px_rgba(6,182,212,0.35)] group-hover:scale-105 transition-transform">
             <div className="w-full h-full bg-[#0a0f1e] rounded-[11px] flex items-center justify-center">
-              <span className="font-headline font-extrabold text-xs sm:text-sm tracking-tighter text-white">
+              <span className="font-headline font-extrabold text-xs tracking-tight text-white">
                 DR<span className="text-cyan-400">.</span>
               </span>
             </div>
           </div>
-          <div className="flex flex-col">
-            <div className="flex items-center gap-1.5">
-              <span className="font-headline font-bold text-sm sm:text-base tracking-tight text-white group-hover:text-cyan-300 transition-colors">
-                DIKA RAZAN
-              </span>
-              <span className="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-cyan-400 shadow-[0_0_8px_#4cd7f6] animate-pulse"></span>
-            </div>
-            <span className="hidden sm:inline-block font-label-code text-[10px] tracking-widest text-slate-400 uppercase -mt-0.5">
-              ATELIER // SIA-2025
-            </span>
-          </div>
+          <span className="font-headline font-bold text-sm sm:text-base tracking-tight text-white group-hover:text-cyan-300 transition-colors">
+            Dika Razan
+          </span>
         </a>
 
-        {/* Center Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center space-x-6 lg:space-x-8 font-body text-xs lg:text-sm font-medium">
+        {/* ================= CENTER NAV LINKS (SPACIOUS & CLEAN) ================= */}
+        <nav className="hidden md:flex items-center space-x-7 font-body text-xs lg:text-sm font-medium">
           {navLinks.map((link) => {
             const isActive = activeSection === link.id;
             return (
@@ -121,41 +110,31 @@ export default function Navbar({ onDownloadCv }) {
           })}
         </nav>
 
-        {/* Right Trailing Controls */}
+        {/* ================= RIGHT CONTROLS (100% CLICKABLE & FUNCTIONAL) ================= */}
         <div className="flex items-center gap-2 sm:gap-2.5">
           
-          {/* Live Status Pill */}
-          <div className="hidden xl:flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500 shadow-[0_0_8px_#10b981]"></span>
-            </span>
-            <span className="font-label-code text-[11px] text-slate-300">
-              {t.nav.status}
-            </span>
-          </div>
-
-          {/* Sound SFX Ambient Switcher */}
+          {/* Sound Toggle (Ambient Pad & Tactile Click) */}
           <button
             onClick={handleToggleSound}
-            className={`w-8 h-8 sm:w-9 sm:h-9 rounded-xl border flex items-center justify-center transition-all duration-200 active:scale-95 ${
+            className={`w-8 h-8 sm:w-8.5 sm:h-8.5 rounded-xl border flex items-center justify-center transition-all duration-200 active:scale-95 ${
               soundActive
-                ? 'bg-cyan-400/20 border-cyan-400/80 text-cyan-300 shadow-[0_0_15px_rgba(6,182,212,0.4)]'
+                ? 'bg-cyan-400/20 border-cyan-400/80 text-cyan-300 shadow-[0_0_15px_rgba(6,182,212,0.35)]'
                 : 'bg-white/[0.04] border-white/10 text-slate-400 hover:text-slate-200 hover:bg-white/[0.08]'
             }`}
-            title={soundActive ? 'Matikan Suara Ambience & SFX' : 'Nyalakan Suara Ambience & SFX'}
+            title={soundActive ? 'Suara Aktif (Klik untuk Mematikan)' : 'Suara Mati (Klik untuk Menyalakan)'}
+            aria-label="Toggle Sound"
           >
             {soundActive ? (
               <div className="flex items-center gap-0.5">
-                <Volume2 className="w-4 h-4 text-cyan-400" />
-                <span className="w-1 h-2.5 bg-cyan-400 rounded-full animate-pulse"></span>
+                <Volume2 className="w-3.5 h-3.5 text-cyan-400" />
+                <span className="w-0.5 h-2 bg-cyan-400 rounded-full animate-pulse"></span>
               </div>
             ) : (
-              <VolumeX className="w-4 h-4" />
+              <VolumeX className="w-3.5 h-3.5" />
             )}
           </button>
 
-          {/* Language Switcher (ID / EN) */}
+          {/* Language Switcher (ID | EN) */}
           <div className="flex items-center bg-white/[0.04] rounded-xl p-0.5 border border-white/10 font-label-code text-xs">
             <button
               onClick={() => {
@@ -164,15 +143,16 @@ export default function Navbar({ onDownloadCv }) {
                   toggleLanguage();
                 }
               }}
-              className={`px-2 py-1 rounded-lg transition-all ${
+              className={`px-2 py-0.5 rounded-lg transition-all ${
                 language === 'id'
                   ? 'bg-cyan-400/20 text-cyan-300 font-bold shadow-sm'
                   : 'text-slate-400 hover:text-white'
               }`}
+              title="Bahasa Indonesia"
             >
               ID
             </button>
-            <span className="text-white/20 px-0.5">/</span>
+            <span className="text-white/20 px-0.5 text-[10px]">/</span>
             <button
               onClick={() => {
                 if (language !== 'en') {
@@ -180,11 +160,12 @@ export default function Navbar({ onDownloadCv }) {
                   toggleLanguage();
                 }
               }}
-              className={`px-2 py-1 rounded-lg transition-all ${
+              className={`px-2 py-0.5 rounded-lg transition-all ${
                 language === 'en'
                   ? 'bg-cyan-400/20 text-cyan-300 font-bold shadow-sm'
                   : 'text-slate-400 hover:text-white'
               }`}
+              title="English"
             >
               EN
             </button>
@@ -196,32 +177,22 @@ export default function Navbar({ onDownloadCv }) {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => soundEngine.playClick()}
-            className="p-2 sm:px-2.5 sm:py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 text-slate-300 hover:text-white transition-all active:scale-95 flex items-center gap-1.5"
-            title="GitHub dikarazan2-bit"
+            className="w-8 h-8 sm:w-8.5 sm:h-8.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-cyan-400/40 text-slate-300 hover:text-white transition-all active:scale-95 flex items-center justify-center"
+            title="Kunjungi GitHub @dikarazan2-bit"
+            aria-label="GitHub Profile"
           >
-            <Github className="w-4 h-4 text-slate-200" />
-            <span className="hidden lg:inline text-xs font-label-code">GitHub</span>
+            <Github className="w-3.5 h-3.5 text-slate-200" />
           </a>
 
-          {/* Download Resume Button */}
+          {/* Single Primary Action: Resume Button (Triggers CV Modal) */}
           <button
             onClick={triggerDownloadConfetti}
-            className="hidden sm:inline-flex items-center gap-1.5 font-label-code text-xs text-slate-300 hover:text-white px-3 py-2 rounded-xl bg-white/[0.04] border border-white/10 hover:bg-white/[0.08] hover:border-cyan-400/40 transition-all duration-200 active:scale-95"
-            title="Unduh Curriculum Vitae (PDF)"
+            className="inline-flex items-center gap-1.5 font-headline font-semibold text-xs text-white px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-500 hover:to-cyan-500 shadow-[0_0_15px_rgba(99,102,241,0.35)] hover:shadow-[0_0_22px_rgba(6,182,212,0.5)] border border-cyan-400/30 transition-all duration-200 active:scale-95"
+            title="Lihat / Unduh Resume PDF"
           >
-            <Download className="w-3.5 h-3.5 text-cyan-400" />
-            <span>CV</span>
+            <Download className="w-3.5 h-3.5 text-cyan-200" />
+            <span>{t.nav.resume}</span>
           </button>
-
-          {/* Contact / Guestbook CTA */}
-          <a
-            href="#guestbook"
-            onClick={() => soundEngine.playClick()}
-            className="hidden sm:inline-flex items-center gap-1.5 border border-indigo-500/50 hover:border-indigo-400 text-white font-headline font-semibold text-xs px-3.5 py-2 rounded-xl bg-gradient-to-r from-indigo-600/90 to-indigo-700 hover:shadow-[0_0_20px_rgba(99,102,241,0.5)] transition-all duration-300 active:scale-95 group"
-          >
-            <span>{t.nav.letsTalk}</span>
-            <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-          </a>
 
           {/* Mobile Menu Hamburger Toggle */}
           <button
@@ -229,17 +200,17 @@ export default function Navbar({ onDownloadCv }) {
               soundEngine.playClick();
               setMobileMenuOpen(!mobileMenuOpen);
             }}
-            className="md:hidden p-2 rounded-xl bg-white/[0.05] border border-white/10 text-slate-300 hover:text-white focus:outline-none"
+            className="md:hidden p-1.5 rounded-xl bg-white/[0.05] border border-white/10 text-slate-300 hover:text-white focus:outline-none"
             aria-label="Toggle menu"
           >
-            {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            {mobileMenuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
           </button>
         </div>
       </div>
 
-      {/* Mobile Menu Dropdown */}
+      {/* ================= MOBILE MENU DROPDOWN ================= */}
       {mobileMenuOpen && (
-        <div className="md:hidden px-5 pt-3 pb-5 border-t border-white/10 flex flex-col gap-2 animate-fadeIn bg-[#0a0f1e]/95 rounded-b-2xl">
+        <div className="md:hidden px-4 pt-3 pb-4 border-t border-white/10 flex flex-col gap-1.5 animate-fadeIn bg-[#0a0f1e]/95 rounded-b-2xl">
           {navLinks.map((link) => (
             <a
               key={link.id}
@@ -248,17 +219,17 @@ export default function Navbar({ onDownloadCv }) {
                 soundEngine.playClick();
                 setMobileMenuOpen(false);
               }}
-              className="py-2 px-3 rounded-xl text-slate-200 hover:text-cyan-400 hover:bg-white/[0.05] font-medium text-sm transition-all"
+              className="py-2 px-3 rounded-xl text-slate-200 hover:text-cyan-400 hover:bg-white/[0.05] font-medium text-xs transition-all"
             >
               {link.name}
             </a>
           ))}
-          <div className="pt-3 border-t border-white/10 flex items-center gap-2">
+          <div className="pt-2 border-t border-white/10 flex items-center gap-2">
             <a
               href={personalInfo.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 py-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs font-label-code text-slate-200 flex items-center justify-center gap-1.5"
+              className="flex-1 py-2 rounded-xl bg-white/[0.06] border border-white/10 text-xs font-label-code text-slate-200 flex items-center justify-center gap-1.5"
             >
               <Github className="w-3.5 h-3.5 text-white" />
               GitHub
@@ -268,22 +239,11 @@ export default function Navbar({ onDownloadCv }) {
                 setMobileMenuOpen(false);
                 triggerDownloadConfetti(e);
               }}
-              className="flex-1 py-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs font-label-code text-slate-200 flex items-center justify-center gap-1.5"
+              className="flex-1 py-2 rounded-xl bg-indigo-600 text-xs font-semibold text-white flex items-center justify-center gap-1 shadow-md"
             >
-              <Download className="w-3.5 h-3.5 text-cyan-400" />
-              CV (PDF)
+              <Download className="w-3.5 h-3.5" />
+              Resume
             </button>
-            <a
-              href="#guestbook"
-              onClick={() => {
-                soundEngine.playClick();
-                setMobileMenuOpen(false);
-              }}
-              className="flex-1 py-2.5 rounded-xl bg-indigo-600 text-xs font-semibold text-white flex items-center justify-center gap-1 shadow-lg shadow-indigo-600/30"
-            >
-              Buku Tamu
-              <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
           </div>
         </div>
       )}

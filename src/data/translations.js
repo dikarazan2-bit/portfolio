@@ -1,16 +1,12 @@
 export const translations = {
   id: {
     nav: {
-      profile: "Profil",
-      academic: "Akademik",
-      skills: "Keahlian",
+      about: "Tentang",
       projects: "Proyek",
-      experience: "Pengalaman",
+      skills: "Keahlian",
       guestbook: "Buku Tamu",
-      status: "Available for Work",
-      open: "TERSEDIA",
-      downloadCv: "Resume (PDF)",
-      letsTalk: "Hubungi",
+      contact: "Kontak",
+      resume: "Resume",
       github: "GitHub"
     },
     hero: {
@@ -108,16 +104,12 @@ export const translations = {
   },
   en: {
     nav: {
-      profile: "Profile",
-      academic: "Academic",
-      skills: "Skills",
+      about: "About",
       projects: "Projects",
-      experience: "Experience",
+      skills: "Skills",
       guestbook: "Guestbook",
-      status: "Available for Work",
-      open: "OPEN",
-      downloadCv: "Resume (PDF)",
-      letsTalk: "Let's Talk",
+      contact: "Contact",
+      resume: "Resume",
       github: "GitHub"
     },
     hero: {
