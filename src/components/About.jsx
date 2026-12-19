@@ -219,13 +219,13 @@ export default function About() {
             </div>
 
             {/* Venn Visual Stage */}
-            <div className="relative w-full h-[330px] flex items-center justify-center my-2 select-none">
+            <div className="relative w-full h-[360px] flex items-center justify-center my-2 select-none">
               
               {/* IT & Systems Circle (Top Left) */}
               <button
                 type="button"
                 onClick={() => setActiveCircle('systems')}
-                className={`absolute -translate-x-12 -translate-y-9 w-44 h-44 sm:w-52 sm:h-52 rounded-full border backdrop-blur-md flex flex-col items-center justify-start pt-5 sm:pt-7 text-center transition-all duration-300 ${
+                className={`absolute -translate-x-24 -translate-y-10 w-48 h-48 sm:w-56 sm:h-56 rounded-full border backdrop-blur-md flex flex-col items-center justify-start pt-6 sm:pt-8 pr-6 text-center transition-all duration-300 ${
                   activeCircle === 'systems'
                     ? 'bg-[#6366f1]/35 border-[#6366f1] shadow-[0_0_35px_rgba(99,102,241,0.5)] scale-105 z-10'
                     : 'bg-[#6366f1]/15 border-[#6366f1]/40 hover:bg-[#6366f1]/25 hover:border-[#6366f1]/70'
@@ -235,7 +235,7 @@ export default function About() {
                 <span className="font-label-code text-xs sm:text-sm font-bold text-primary tracking-wide uppercase">
                   IT &amp; Systems
                 </span>
-                <span className="font-body text-[11px] text-slate-300 mt-1 px-3">
+                <span className="font-body text-[11px] text-slate-300 mt-1 px-4">
                   Web Dev, DOM, Logic
                 </span>
               </button>
@@ -244,7 +244,7 @@ export default function About() {
               <button
                 type="button"
                 onClick={() => setActiveCircle('finance')}
-                className={`absolute translate-x-12 -translate-y-9 w-44 h-44 sm:w-52 sm:h-52 rounded-full border backdrop-blur-md flex flex-col items-center justify-start pt-5 sm:pt-7 text-center transition-all duration-300 ${
+                className={`absolute translate-x-24 -translate-y-10 w-48 h-48 sm:w-56 sm:h-56 rounded-full border backdrop-blur-md flex flex-col items-center justify-start pt-6 sm:pt-8 pl-6 text-center transition-all duration-300 ${
                   activeCircle === 'finance'
                     ? 'bg-[#06b6d4]/35 border-[#06b6d4] shadow-[0_0_35px_rgba(6,182,212,0.5)] scale-105 z-10'
                     : 'bg-[#06b6d4]/15 border-[#06b6d4]/40 hover:bg-[#06b6d4]/25 hover:border-[#06b6d4]/70'
@@ -254,7 +254,7 @@ export default function About() {
                 <span className="font-label-code text-xs sm:text-sm font-bold text-secondary tracking-wide uppercase">
                   Finance &amp; Data
                 </span>
-                <span className="font-body text-[11px] text-slate-300 mt-1 px-3">
+                <span className="font-body text-[11px] text-slate-300 mt-1 px-4">
                   SAP, Excel, AR, Ledger
                 </span>
               </button>
@@ -263,13 +263,13 @@ export default function About() {
               <button
                 type="button"
                 onClick={() => setActiveCircle('design')}
-                className={`absolute translate-y-16 w-44 h-44 sm:w-52 sm:h-52 rounded-full border backdrop-blur-md flex flex-col items-center justify-end pb-5 sm:pb-7 text-center transition-all duration-300 ${
+                className={`absolute translate-y-20 w-48 h-48 sm:w-56 sm:h-56 rounded-full border backdrop-blur-md flex flex-col items-center justify-end pb-6 sm:pb-8 text-center transition-all duration-300 ${
                   activeCircle === 'design'
                     ? 'bg-[#8b5cf6]/35 border-[#8b5cf6] shadow-[0_0_35px_rgba(139,92,246,0.5)] scale-105 z-10'
                     : 'bg-[#8b5cf6]/15 border-[#8b5cf6]/40 hover:bg-[#8b5cf6]/25 hover:border-[#8b5cf6]/70'
                 }`}
               >
-                <span className="font-body text-[11px] text-slate-300 mb-1 px-3">
+                <span className="font-body text-[11px] text-slate-300 mb-1 px-4">
                   Figma, Google UX, Flows
                 </span>
                 <span className="font-label-code text-xs sm:text-sm font-bold text-purple-300 tracking-wide uppercase">
