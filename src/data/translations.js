@@ -38,11 +38,11 @@ export const translations = {
       location: "Fakultas Ilmu Terapan • Bandung",
       degree: "D3 Sistem Informasi Akuntansi",
       gpaLabel: "INDEKS PRESTASI KUMULATIF (IPK)",
-      gpa: "3.84",
+      gpa: "3.21",
       gpaMax: "/ 4.00",
-      cumlaude: "CUM LAUDE",
-      desc: "Berfokus pada perancangan siklus akuntansi terkomputerisasi, audit database transaksi, rekonsiliasi bank otomatis, dan kepatuhan sistem informasi akuntansi.",
-      honor: "Dean's Honor List • Telkom University"
+      cumlaude: "SANGAT MEMUASKAN",
+      desc: "Berfokus pada perancangan siklus akuntansi terkomputerisasi, sistem informasi akuntansi, ERP (SAP), basis data relasional, dan pengembangan aplikasi web bisnis.",
+      honor: "Akreditasi Unggul • A.Md.S.I.Ak."
     },
     bentoStack: {
       eyebrow: "COMPETENCY MATRIX",
@@ -68,7 +68,7 @@ export const translations = {
       eyebrow: "KARYA PILIHAN // ARCHIVES",
       title: "Solusi Finansial & Arsitektur Digital",
       subtitle: "Perpaduan presisi pencatatan akuntansi dan sistem rekayasa software berperforma tinggi.",
-      verifiedCount: "4 Solusi Unggulan Terverifikasi",
+      verifiedCount: "5 Proyek Nyata & Terverifikasi",
       exploreRepo: "Eksplorasi Repositori",
       viewDemo: "Lihat Demo & Code",
       verifiedBadge: "Verified Production Module",
@@ -141,11 +141,11 @@ export const translations = {
       location: "School of Applied Science • Bandung",
       degree: "D3 Accounting Information Systems",
       gpaLabel: "CUMULATIVE GRADE POINT AVERAGE (GPA)",
-      gpa: "3.84",
+      gpa: "3.21",
       gpaMax: "/ 4.00",
-      cumlaude: "CUM LAUDE",
-      desc: "Specialized in computerized accounting cycles, transactional database auditing, automated bank reconciliation, and business accounting software engineering.",
-      honor: "Dean's Honor List • Telkom University"
+      cumlaude: "VERY SATISFACTORY",
+      desc: "Specialized in computerized accounting cycles, accounting information systems, ERP (SAP), relational databases, and web-based business application engineering.",
+      honor: "Accredited Unggul • A.Md.S.I.Ak."
     },
     bentoStack: {
       eyebrow: "COMPETENCY MATRIX",
@@ -171,7 +171,7 @@ export const translations = {
       eyebrow: "SELECTED WORK // ARCHIVES",
       title: "Financial Solutions & Digital Architecture",
       subtitle: "Bridging the accuracy of accounting ledgers with high-performance software engineering.",
-      verifiedCount: "4 Verified Production Solutions",
+      verifiedCount: "5 Verified Real Projects",
       exploreRepo: "Explore Repository",
       viewDemo: "View Demo & Code",
       verifiedBadge: "Verified Production Module",

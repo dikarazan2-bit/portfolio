@@ -2,10 +2,10 @@ export const personalInfo = {
   name: "Dika Razan Al Ihkam",
   shortName: "Dika Razan",
   initials: "DR",
-  title: "Financial Systems & UI/UX Specialist",
+  title: "Accounting Information Systems, ERP & Web Developer",
   subTitle: "D3 Sistem Informasi Akuntansi — Telkom University",
   tagline: "Bridging the gap between financial systems, people & pixels.",
-  bio: "Lulusan Sistem Informasi Akuntansi Universitas Telkom yang menggabungkan ketelitian pemodelan keuangan (SAP & Excel) dengan estetika dan rekayasa antarmuka digital (UI/UX & Web Programming). Mampu menerjemahkan proses bisnis yang kompleks menjadi sistem yang intuitif, akurat, dan berdaya guna tinggi.",
+  bio: "Lulusan D3 Sistem Informasi Akuntansi Universitas Telkom (IPK 3.21/4.00) yang memadukan ketelitian administrasi keuangan & ERP (SAP, Excel, Accurate) dengan kemampuan teknis Web Development (React, TypeScript, PHP/Laravel) dan UI/UX Design.",
   location: "Jombang, Jawa Timur, Indonesia",
   email: "dikarazan2@gmail.com",
   phone: "08123166173",
@@ -13,11 +13,11 @@ export const personalInfo = {
   whatsappUrl: "https://wa.me/628123166173?text=Halo%20Dika,%20saya%20tertarik%20untuk%20berkolaborasi%20mengenai...",
   githubUrl: "https://github.com/dikarazan2-bit",
   githubUsername: "dikarazan2-bit",
-  linkedinUrl: "https://linkedin.com/in/dikarazan",
+  linkedinUrl: "https://www.linkedin.com/in/dikarazan/",
   status: "Available for opportunities",
-  experienceYears: "3+",
-  projectsCompleted: "15+",
-  accuracyRate: "99.9%"
+  experienceYears: "1+",
+  projectsCompleted: "5+",
+  accuracyRate: "3.21 GPA"
 };
 
 export const tripleIntersection = [
@@ -55,199 +55,204 @@ export const tripleIntersection = [
 
 export const workExperience = [
   {
-    role: "Admin Gudang Roti",
+    role: "Warehouse & Inventory Administrator",
     company: "Arra Niaga",
-    period: "Jan 2026 — Sekarang",
-    location: "Indonesia",
+    period: "Jan 2026 — Present",
+    location: "Jombang, Jawa Timur",
     type: "Current Role",
     bullets: [
-      "Mengelola pencatatan keluar-masuk barang dengan verifikasi inventori real-time.",
-      "Memperbarui dan menjaga integritas database stok barang secara rutin.",
-      "Memimpin proses stock opname periodik untuk meminimalkan deviasi pencatatan fisik dan sistem."
+      "Manage daily inbound and outbound bakery inventory recording to maintain accurate and up-to-date stock movement data.",
+      "Maintain inventory records using Microsoft Excel and support routine stock opname reconciliations to minimize stock discrepancies.",
+      "Prepare structured stock tracking summaries and inventory status reports for daily operational needs."
     ],
-    tech: ["Inventory Management", "Excel Advanced", "Stock Opname", "Data Integrity"]
+    tech: ["Inventory Management", "Microsoft Excel", "Stock Opname", "Data Accuracy"]
   },
   {
-    role: "Internship Staff Keuangan",
-    company: "PT Pelabuhan Tanjung Priok Branch Cirebon",
+    role: "Junior Accountant Internship (Accounts Receivable)",
+    company: "PT Pelabuhan Tanjung Priok (PTP) — Cirebon",
     period: "Jan 2025 — Jun 2025",
     location: "Cirebon, Jawa Barat",
     type: "Internship",
     bullets: [
-      "Memverifikasi keabsahan data transaksi keuangan sebelum diproses ke sistem akuntansi pusat.",
-      "Melakukan input transaksi operasional secara akurat menggunakan SAP dan aplikasi web pelabuhan.",
-      "Mendukung pengelolaan administrasi Account Receivable (AR) serta pengarsipan bukti potong faktur."
+      "Operated SAP ERP and internal web-based applications to enter and verify hundreds of Accounts Receivable (AR) invoice and pro-forma transaction records.",
+      "Validated transaction accuracy and document completeness prior to system posting to prevent recording errors.",
+      "Supported monthly invoice recapitulation, digital document archiving, and cross-team data coordination within the finance unit."
     ],
-    tech: ["SAP ERP", "Account Receivable", "Transaction Verification", "Web Portal Pelabuhan"]
+    tech: ["SAP ERP", "Accounts Receivable (AR)", "Microsoft Excel", "Transaction Verification"]
   },
   {
-    role: "Asisten Praktikum Web Programming",
-    company: "Telkom University",
+    role: "Web Programming Practicum Assistant",
+    company: "Lab Fakultas Ilmu Terapan, Telkom University",
     period: "Sep 2024 — Jan 2025",
     location: "Bandung, Jawa Barat",
     type: "Academic Staff",
     bullets: [
-      "Membimbing mahasiswa selama sesi praktikum pemrograman web dari dasar hingga implementasi dinamis.",
-      "Menjelaskan materi logika web, debugging error kode peserta, dan memastikan standar tugas terpenuhi.",
-      "Melakukan review dan penilaian objektif terhadap hasil proyek praktikum mahasiswa."
+      "Guided university students through hands-on web development lab sessions with real-time technical troubleshooting for code errors, local setup, and database connectivity.",
+      "Ensured smooth laboratory execution according to curriculum schedules and practical procedures.",
+      "Supported lecturers in reviewing and evaluating student practical assignments and performance."
     ],
-    tech: ["Web Programming", "Code Review", "Pedagogy", "Debugging", "JavaScript/PHP"]
+    tech: ["Web Development", "PHP", "MySQL", "Debugging", "Teaching"]
   },
   {
-    role: "Asisten Praktikum User Interface Design",
-    company: "Telkom University",
-    period: "Feb 2024 — Mei 2024",
+    role: "User Interface Design Practicum Assistant",
+    company: "Lab Fakultas Ilmu Terapan, Telkom University",
+    period: "Feb 2024 — May 2024",
     location: "Bandung, Jawa Barat",
     type: "Academic Staff",
     bullets: [
-      "Mendampingi mahasiswa dalam eksplorasi prinsip desain antarmuka, ergonomi, dan usability testing.",
-      "Memberikan arahan teknis penyusunan design system dan prototipe interaktif di Figma.",
-      "Membantu dosen mengoordinasikan jalannya ujian praktikum dan evaluasi portofolio desain mahasiswa."
+      "Mentored university students in UI/UX prototyping workflows and interface design principles during laboratory sessions.",
+      "Resolved tool and software technical issues during practical sessions in Figma.",
+      "Assisted lecturers with lab coordination, assignment reviews, and student performance assessments."
     ],
-    tech: ["UI/UX Design", "Figma", "Design Critique", "Usability Testing"]
+    tech: ["UI/UX Design", "Figma", "Prototyping", "Teaching"]
   },
   {
-    role: "Anggota Aktif Organisasi",
+    role: "Active Member",
     company: "Mahasiswa Pecinta Alam – PERIMATRIK",
-    period: "Okt 2022 — Sep 2025",
+    period: "Oct 2022 — Aug 2025",
     location: "Telkom University",
-    type: "Leadership & Organization",
+    type: "Organization",
     bullets: [
-      "Berpartisipasi aktif dalam perencanaan dan pelaksanaan program kerja ekspedisi alam dan sosial.",
-      "Mengembangkan kemampuan koordinasi tim lapangan, komunikasi krisis, dan manajemen logistik."
+      "Actively participated in organizational programs focused on leadership development, teamwork, and environmental stewardship.",
+      "Collaborated with fellow members to plan and execute work programs and field logistics."
     ],
-    tech: ["Team Leadership", "Risk Management", "Field Logistics", "Public Communication"]
+    tech: ["Teamwork", "Leadership", "Field Logistics", "Communication"]
   }
 ];
 
 export const education = {
-  degree: "Diploma 3 (D3) Sistem Informasi Akuntansi",
+  degree: "Diploma III (D3) Accounting Information System (A.Md.S.I.Ak.)",
   institution: "Telkom University",
-  period: "Sep 2022 — Agu 2025",
-  focus: "Integrasi sistem informasi korporat, perancangan database akuntansi, sistem ERP, dan pengembangan aplikasi web bisnis."
+  period: "Aug 2022 — Aug 2025",
+  gpa: "3.21 / 4.00 (Sangat Memuaskan)",
+  focus: "School of Applied Sciences (Accredited Unggul). Relevant coursework: ERP/SAP, Accounting Information Systems, Intermediate Accounting, Advanced Taxation, Web & Framework Programming, UI Design, Relational Databases & SQL. Final Project: Integrated POS & Accounting System for Zenitha Beauty Care."
 };
 
 export const certifications = [
   {
-    name: "Google Coursera — UI/UX Design Specialization",
-    issuer: "Google / Coursera",
-    category: "Design",
-    color: "#8b5cf6",
-    details: "Foundations of UX Design, Wireframing, High-Fidelity Prototyping, and Design Sprint Methodology."
-  },
-  {
     name: "SAP AC010 — Business Processes in Financial Accounting",
-    issuer: "SAP",
+    issuer: "SAP University Partnership (EDUGATE)",
+    date: "Jan 2025",
+    credentialId: "550173414",
     category: "Enterprise ERP",
     color: "#4cd7f6",
-    details: "General Ledger, Accounts Payable, Accounts Receivable, Bank Accounting, and Asset Accounting."
+    details: "General Ledger, Accounts Payable, Accounts Receivable, Bank Accounting, and financial reporting workflows in SAP."
   },
   {
-    name: "SAP01 — SAP Overview & Fundamentals",
-    issuer: "SAP",
+    name: "SAP01 — SAP Overview",
+    issuer: "SAP University Partnership (EDUGATE)",
+    date: "May 2024",
+    credentialId: "550166418",
     category: "Enterprise ERP",
     color: "#4cd7f6",
-    details: "End-to-end overview of SAP ERP business suite, system navigation, and organizational units."
+    details: "End-to-end overview of SAP ERP business suite, core modules, system navigation, and enterprise organizational structures."
   },
   {
-    name: "Zahir Accounting Certification",
-    issuer: "Zahir",
-    category: "Finance Software",
+    name: "Google UX Design Professional Certificate",
+    issuer: "Google / Coursera",
+    date: "Mar 2023",
+    credentialId: "ML46UR8W2FWX",
+    verifyUrl: "https://coursera.org/verify/professional-cert/ML46UR8W2FWX",
+    category: "UI/UX Design",
+    color: "#8b5cf6",
+    details: "7-course specialization covering UX research, wireframing, low- and high-fidelity prototyping in Figma, and responsive web design."
+  },
+  {
+    name: "Google IT Support Professional Certificate",
+    issuer: "Google / Coursera",
+    date: "Nov 2022",
+    credentialId: "HF9844B2TQDX",
+    verifyUrl: "https://coursera.org/verify/professional-cert/HF9844B2TQDX",
+    category: "IT Support",
     color: "#6366f1",
-    details: "Automated general ledger posting, balance sheet generation, tax calculations, and cash flow reports."
+    details: "5-course specialization covering technical support fundamentals, computer networking, operating systems, system administration, and IT security."
+  },
+  {
+    name: "English Proficiency Test (EPrT) — Score 457",
+    issuer: "Telkom University Language Center",
+    date: "Nov 2024",
+    credentialId: "28442/SPI3-A/BHS/2024",
+    category: "Language",
+    color: "#10b981",
+    details: "Official Telkom University English Proficiency Test — Listening: 51, Grammar: 41, Reading: 45 (Total Score: 457)."
   }
 ];
 
 export const projects = [
   {
     id: "proj-1",
-    title: "Aoka Distribution & FIFO ERP System",
-    subtitle: "Enterprise Bakery Distribution & Inventory Management",
+    title: "Aoka Distribution — Cloud Inventory & Distribution App",
+    subtitle: "Bakery Distribution, Stock Tracking & Store Operations",
     category: "finance",
-    tags: ["Laravel 12", "FIFO Batch", "Stock Opname", "AR Receivables", "Tailwind"],
-    description: "Sistem ERP komprehensif untuk distribusi roti Aoka (Arra Niaga). Mengelola antrean batch FIFO otomatis, harga tiering toko mitra, monitoring piutang, retur barang, stock opname nir-selisih, hingga katalog e-commerce terintegrasi Midtrans.",
+    tags: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "Supabase"],
+    description: "Cloud-ready web application for managing bakery product distribution, inbound/outbound inventory tracking, store sales transactions with category pricing & printable receipts, product returns, and daily operational expenses.",
     metrics: [
-      { label: "Batch Accuracy", value: "100% FIFO" },
-      { label: "Stock Opname", value: "<0.1% Discrepancy" }
+      { label: "Core Modules", value: "8 Pages" },
+      { label: "Backend", value: "Supabase" }
     ],
-    highlights: ["Otomasi alur batch First-In First-Out", "Manajemen plafon piutang toko mitra", "Laporan laba bersih & biaya operasional"],
-    githubUrl: "https://github.com/dikarazan2-bit/aoka-distribution-erp",
-    demoUrl: "#contact"
+    highlights: ["Real-time dashboard & inventory tracking", "Category pricing & printable receipt modals", "Store directory, returns & expense logging"],
+    githubUrl: "https://github.com/dikarazan2-bit/aoka-distribution",
+    demoUrl: "https://aoka-distribution-two.vercel.app"
   },
   {
     id: "proj-2",
-    title: "Iron Vault Gym — Management & Booking System",
-    subtitle: "Modern Fitness Club Platform & Member Portal",
+    title: "Iron Vault Gym — Management & Membership Portal",
+    subtitle: "Modern Fitness Club Platform & Staff Admin Console",
     category: "systems",
-    tags: ["Next.js 14", "TypeScript", "Tailwind CSS", "Midtrans Payment", "Portal Member"],
-    description: "Platform web manajemen gym terpadu bergaya brutalist modern. Dilengkapi live telemetry stats fasilitas, modul booking kelas terjadwal, portal profil & perpanjangan member, serta konsol staf command dashboard.",
+    tags: ["Next.js 14", "TypeScript", "Tailwind CSS", "Member Portal", "Admin Console"],
+    description: "Modern gym management platform featuring a public landing page, interactive Member Portal for profile & membership management, and a Staff Admin Console built with Next.js 14 App Router and TypeScript.",
     metrics: [
-      { label: "Architecture", value: "Next.js 14" },
-      { label: "Routes Built", value: "24/24 Routes" }
+      { label: "Framework", value: "Next.js 14" },
+      { label: "Deployment", value: "Live on Vercel" }
     ],
-    highlights: ["Sistem reservasi kelas mingguan realtime", "Staff admin live capacity tracker", "Integrasi payment gateway Midtrans"],
+    highlights: ["Public landing page & class overview", "Dedicated Member Portal dashboard", "Staff Admin Console for daily gym operations"],
     githubUrl: "https://github.com/dikarazan2-bit/iron-vault-gym",
-    demoUrl: "#contact"
+    demoUrl: "https://iron-vault-gym.vercel.app"
   },
   {
     id: "proj-3",
-    title: "Zenitha — POS, Reservation & Ledger System",
-    subtitle: "Point of Sales & Comprehensive Business Bookkeeping",
+    title: "Zenitha — Integrated POS & Accounting System",
+    subtitle: "D3 Final Project • Telkom University (Zenitha Beauty Care)",
     category: "finance",
-    tags: ["Laravel", "Point of Sale", "Ledger Accounting", "Reservation", "Analytics"],
-    description: "Aplikasi kasir (POS), pencatatan transaksi pembelian/penjualan, manajemen reservasi pelanggan, serta pembukuan laporan pendapatan dan pengeluaran operasional dengan kalkulasi laba rugi otomatis.",
+    tags: ["PHP", "Laravel", "MySQL", "SDLC Waterfall", "UML / ERD"],
+    description: "Diploma III Final Project designing and building an integrated Point of Sales and accounting transaction system for Zenitha Beauty Care (Jombang) to digitize manual bookkeeping and automate financial reports.",
     metrics: [
-      { label: "Financial Log", value: "Realtime" },
-      { label: "Audit Precision", value: "99.9%" }
+      { label: "Reports", value: "4 Auto Reports" },
+      { label: "Testing", value: "Black Box" }
     ],
-    highlights: ["Pencatatan kas masuk & kas keluar otomatis", "Alur reservasi & penjadwalan layanan", "Laporan keuangan komparatif bulanan"],
+    highlights: ["General Journal, General Ledger, Purchase & Cash Expenditure reports", "Full SDLC Waterfall analysis (Rich Picture, BPMN, UML & ERD)", "Built with PHP (Laravel) & MySQL database"],
     githubUrl: "https://github.com/dikarazan2-bit/zenitha-pos-system",
-    demoUrl: "#contact"
+    demoUrl: ""
   },
   {
     id: "proj-4",
-    title: "Luminous Editorial — Glassmorphism Portfolio",
-    subtitle: "Modern Digital Atelier Design Implementation",
-    category: "design",
-    tags: ["React 18", "Vite", "Tailwind CSS", "Optical Physics", "Mobile First"],
-    description: "Website portofolio yang menerapkan prinsip optical glass physics, diffuse midnight gradient orbs, font Bricolage Grotesque, diagram konvergensi tri-axis responsif, dan layout asimetris editorial.",
+    title: "Split-Bill — Group Expense & Bill Splitter",
+    subtitle: "Lightweight Shared Expense Calculator Web App",
+    category: "systems",
+    tags: ["HTML5", "CSS3", "JavaScript", "Node.js", "Vercel"],
+    description: "Clean and lightweight web application for dividing shared restaurant, hangout, or group bills quickly and accurately with instant per-person breakdowns.",
     metrics: [
-      { label: "Performance Score", value: "100" },
-      { label: "Design System", value: "Luminous Editorial" }
+      { label: "UX Focus", value: "Fast Split" },
+      { label: "Deployment", value: "Live on Vercel" }
     ],
-    highlights: ["Dynamic blur & ambient light canvas", "Interactive Tri-Axis Venn Diagram", "Seamless touch-optimized mobile flow"],
-    githubUrl: "https://github.com/dikarazan2-bit/portfolio",
-    demoUrl: "#hero"
+    highlights: ["Split shared bills quickly across group members", "Clear per-person total calculation", "Responsive layout for mobile & desktop"],
+    githubUrl: "https://github.com/dikarazan2-bit/Split-Bill",
+    demoUrl: "https://split-bill-eight-sandy.vercel.app"
   },
   {
     id: "proj-5",
-    title: "Financial Ledger & AR Management Portal",
-    subtitle: "Enterprise Account Receivable Reconciliation Module",
-    category: "finance",
-    tags: ["SAP Integration", "Account Receivable", "Excel Advanced", "Data Validation"],
-    description: "Modul digital pencatatan dan verifikasi data transaksi piutang (AR). Menjamin rekonsiliasi faktur tanpa selisih angka dengan alur validasi multi-step yang diadopsi dari pengalaman operasional di PT Pelabuhan Tanjung Priok.",
-    metrics: [
-      { label: "Audit Accuracy", value: "99.9%" },
-      { label: "Cycle Time", value: "-45%" }
-    ],
-    highlights: ["Verifikasi invoice otomatis", "Laporan AR Aging real-time", "Ekspor format akuntansi terstandar"],
-    githubUrl: "https://github.com/dikarazan2-bit/financial-ar-ledger",
-    demoUrl: "#contact"
-  },
-  {
-    id: "proj-6",
-    title: "Academic UI/UX Practicum Design System",
-    subtitle: "Design System & Figma Component Library",
+    title: "Luminous Editorial — Glassmorphism Portfolio",
+    subtitle: "Personal Portfolio Web Application (ID / EN)",
     category: "design",
-    tags: ["Figma", "Design System", "WCAG Contrast", "Interaction Design"],
-    description: "Komprehensif design system yang dirancang selama menjadi Asisten Praktikum UI/UX Telkom University. Meliputi 50+ token warna, aturan typography hierarkis, serta komponen modular dengan interaksi mikro.",
+    tags: ["React 18", "Vite", "Tailwind CSS", "Glassmorphism", "Bilingual"],
+    description: "Interactive personal portfolio applying liquid glass bento cards, 3D holographic profile tilt, interactive Tri-Axis convergence diagram, bilingual ID/EN switcher, and built-in printable CV modal.",
     metrics: [
-      { label: "Figma Components", value: "120+" },
-      { label: "Students Guided", value: "200+" }
+      { label: "Stack", value: "React + Vite" },
+      { label: "Languages", value: "ID / EN" }
     ],
-    highlights: ["Sistem auto-layout fleksibel", "Variabel dark/light mode", "Dokumentasi usability guidelines"],
-    githubUrl: "https://github.com/dikarazan2-bit/telkom-uiux-design-system",
-    demoUrl: "#projects"
+    highlights: ["3D interactive Holographic Profile Card", "Bilingual Indonesian & English language toggle", "Interactive Tri-Axis Venn diagram & CV preview"],
+    githubUrl: "https://github.com/dikarazan2-bit/portfolio",
+    demoUrl: "https://portfolio-dikarazan2-bit.vercel.app"
   }
 ];
 
@@ -278,15 +283,15 @@ export const skillCategories = {
     ]
   },
   tech: {
-    name: "Web Programming & Tools",
+    name: "Web Programming & IT Support",
     icon: "code",
     color: "#6366f1",
     skills: [
-      { name: "Modern HTML5 & Semantic Web", level: 95, note: "Accessible & clean markup" },
-      { name: "CSS3 / Tailwind CSS", level: 92, note: "Utility-first, responsive layouts" },
-      { name: "JavaScript (ES6+) & React", level: 86, note: "State hooks, modular components" },
-      { name: "Stock Opname & Inventory Tools", level: 94, note: "Physical to digital sync" },
-      { name: "Git & GitHub Version Control", level: 85, note: "Repository management & branching" }
+      { name: "React, Next.js, TypeScript & Tailwind CSS", level: 88, note: "Modern frontend & responsive apps" },
+      { name: "PHP, Laravel & MySQL / SQL", level: 86, note: "Web accounting & POS systems" },
+      { name: "Supabase & REST API Integration", level: 84, note: "Cloud database & state management" },
+      { name: "IT Support & Troubleshooting", level: 88, note: "Google IT Support certified (OS, Networking, Security)" },
+      { name: "Git & GitHub Version Control", level: 85, note: "Repository management & deployment" }
     ]
   },
   soft: {

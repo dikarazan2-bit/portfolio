@@ -202,6 +202,18 @@ export default function Projects() {
                     <span>Repo</span>
                   </a>
                 )}
+                {project.demoUrl && project.demoUrl.startsWith('http') && (
+                  <a
+                    href={project.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => soundEngine.playClick()}
+                    className="flex-1 py-2 px-3 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/30 text-xs font-label-code text-cyan-200 hover:text-white flex items-center justify-center gap-1.5 transition-all active:scale-98"
+                  >
+                    <ExternalLink className="w-3.5 h-3.5 text-cyan-300" />
+                    <span>Live</span>
+                  </a>
+                )}
                 <button
                   onClick={() => handleOpenModal(project)}
                   className="flex-1 py-2 px-3 rounded-xl bg-gradient-to-r from-indigo-600/80 to-indigo-700/80 hover:from-indigo-500 hover:to-indigo-600 text-xs font-label-code text-white flex items-center justify-center gap-1.5 transition-all active:scale-98 shadow-md"
@@ -298,19 +310,33 @@ export default function Projects() {
 
             {/* Modal Footer */}
             <div className="mt-8 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-              {selectedProject.githubUrl && (
-                <a
-                  href={selectedProject.githubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => soundEngine.playClick()}
-                  className="px-4 py-2 rounded-xl bg-white/[0.08] hover:bg-white/[0.15] text-xs font-label-code text-white flex items-center gap-2 transition-all"
-                >
-                  <Github className="w-4 h-4 text-white" />
-                  <span>View Repository on GitHub</span>
-                  <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
-                </a>
-              )}
+              <div className="flex flex-wrap items-center gap-2.5">
+                {selectedProject.githubUrl && (
+                  <a
+                    href={selectedProject.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => soundEngine.playClick()}
+                    className="px-4 py-2 rounded-xl bg-white/[0.08] hover:bg-white/[0.15] text-xs font-label-code text-white flex items-center gap-2 transition-all"
+                  >
+                    <Github className="w-4 h-4 text-white" />
+                    <span>GitHub Repo</span>
+                    <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
+                  </a>
+                )}
+                {selectedProject.demoUrl && selectedProject.demoUrl.startsWith('http') && (
+                  <a
+                    href={selectedProject.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => soundEngine.playClick()}
+                    className="px-4 py-2 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/40 text-xs font-label-code text-cyan-200 flex items-center gap-2 transition-all"
+                  >
+                    <ExternalLink className="w-3.5 h-3.5 text-cyan-300" />
+                    <span>Open Live Demo</span>
+                  </a>
+                )}
+              </div>
               <button
                 onClick={handleCloseModal}
                 className="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs font-label-code text-white transition-all ml-auto"

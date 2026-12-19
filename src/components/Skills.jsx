@@ -150,7 +150,7 @@ export default function Skills() {
               Verified Credentials
             </h3>
             <span className="font-label-code text-xs text-slate-400">
-              4 VERIFIED
+              {certifications.length} VERIFIED
             </span>
           </div>
 
@@ -192,6 +192,25 @@ export default function Skills() {
                 <p className="font-body text-xs text-slate-300/80 leading-relaxed mt-2 pl-0.5">
                   {cert.details}
                 </p>
+
+                {(cert.date || cert.credentialId || cert.verifyUrl) && (
+                  <div className="mt-3 pt-2.5 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 font-label-code text-[11px] text-slate-400">
+                    <span>
+                      {cert.date}{cert.credentialId ? ` • ID: ${cert.credentialId}` : ''}
+                    </span>
+                    {cert.verifyUrl && (
+                      <a
+                        href={cert.verifyUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-cyan-300 hover:text-cyan-200 transition-colors"
+                      >
+                        <span>Verify</span>
+                        <ExternalLink className="w-3 h-3" />
+                      </a>
+                    )}
+                  </div>
+                )}
               </div>
             ))}
           </div>

@@ -240,7 +240,7 @@ export default function HeroBento({ onDownloadCv }) {
                 {t.bentoStack.catFinance}
               </p>
               <div className="flex flex-wrap gap-1.5">
-                {["SAP01 Fundamentals", "SAP AC010 Financial", "Zahir Accounting", "Excel Advanced & Macros"].map((chip) => (
+                {["SAP01 Overview", "SAP AC010 Financial", "Accurate Accounting", "Microsoft Excel"].map((chip) => (
                   <button
                     key={chip}
                     onClick={() => handleChipClick(chip)}
@@ -286,7 +286,7 @@ export default function HeroBento({ onDownloadCv }) {
                 {t.bentoStack.catDesign}
               </p>
               <div className="flex flex-wrap gap-1.5">
-                {["Figma Design System", "Internal Controls (COSO)", "Postman", "Git CI/CD"].map((chip) => (
+                {["Figma Design System", "Google UX Certified", "Google IT Support", "Git & Vercel"].map((chip) => (
                   <button
                     key={chip}
                     onClick={() => handleChipClick(chip)}

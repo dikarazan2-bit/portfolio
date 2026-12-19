@@ -78,15 +78,15 @@ export default function CvModal({ isOpen, onClose }) {
               <GraduationCap className="w-4 h-4 text-cyan-400" />
               PENDIDIKAN
             </h3>
-            <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 flex justify-between items-start">
+            <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 flex justify-between items-start gap-4">
               <div>
                 <h4 className="font-headline font-bold text-white text-sm sm:text-base">
-                  Diploma 3 (D3) Sistem Informasi Akuntansi
+                  {education.degree}
                 </h4>
-                <p className="text-xs text-indigo-300">Telkom University</p>
+                <p className="text-xs text-indigo-300">{education.institution} • GPA {education.gpa}</p>
               </div>
-              <span className="font-label-code text-xs text-slate-400">
-                Sep 2022 — Agu 2025
+              <span className="font-label-code text-xs text-slate-400 whitespace-nowrap">
+                {education.period}
               </span>
             </div>
           </div>
@@ -129,16 +129,16 @@ export default function CvModal({ isOpen, onClose }) {
               </h3>
               <div className="flex flex-wrap gap-1.5">
                 {[
-                  "Microsoft Excel (Advanced)",
                   "SAP AC010 / SAP01",
+                  "Microsoft Excel",
                   "Accurate Accounting",
-                  "Zahir",
-                  "Administrasi Keuangan",
-                  "Account Receivable",
-                  "Verifikasi Data",
-                  "Data Entry",
+                  "Accounts Receivable (AR)",
+                  "Financial Accounting",
+                  "Data Verification",
+                  "React / TypeScript",
+                  "PHP / Laravel / MySQL",
                   "UI/UX Design (Figma)",
-                  "Web Programming (HTML/CSS/JS/React)"
+                  "Google IT Support"
                 ].map((s, idx) => (
                   <span key={idx} className="font-label-code text-[11px] px-2.5 py-1 rounded bg-black/40 text-slate-300 border border-white/10">
                     {s}

@@ -27,14 +27,14 @@ export default function About() {
       title: "Finance & Accounting Systems",
       subtitle: "Enterprise Ledger Logic & Reconciliation",
       color: "#4cd7f6",
-      desc: "Menguasai siklus transaksi keuangan, pencatatan Account Receivable, audit trail dokumen, serta pelaporan manajerial menggunakan SAP, Accurate, dan Zahir dengan tingkat akurasi 99.9%.",
-      tags: ["SAP AC010 / SAP01", "Account Receivable", "Accurate & Zahir", "Data Validation"]
+      desc: "Menguasai siklus transaksi keuangan, pencatatan Accounts Receivable (AR), verifikasi dokumen transaksi, serta pelaporan menggunakan SAP, Accurate, dan Microsoft Excel dengan ketelitian tinggi.",
+      tags: ["SAP AC010 / SAP01", "Accounts Receivable", "Accurate & Excel", "Data Validation"]
     },
     design: {
       title: "UI/UX & Product Ergonomics",
       subtitle: "Human-Centric Interface Architecture",
       color: "#8b5cf6",
-      desc: "Tersertifikasi Google Coursera UX dan berpengalaman melatih 200+ mahasiswa praktikum dalam perancangan user journey, wireframing interaktif, serta implementasi design system yang konsisten di Figma.",
+      desc: "Tersertifikasi Google UX Design Professional dan berpengalaman mendampingi mahasiswa praktikum dalam perancangan user journey, wireframing interaktif, serta implementasi design system di Figma.",
       tags: ["Google UX Certified", "Figma Design System", "User Research", "Wireframing"]
     },
     systems: {
